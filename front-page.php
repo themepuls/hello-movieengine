@@ -103,11 +103,13 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					if ( ! empty( $hero_ids ) ) {
 						$hero_extra .= sprintf( ' ids="%s"', esc_attr( $hero_ids ) );
 					}
-					if ( ! empty( $hero_genre ) ) {
-						$hero_extra .= sprintf( ' genre="%s"', esc_attr( $hero_genre ) );
-					}
-					if ( ! empty( $hero_year ) ) {
-						$hero_extra .= sprintf( ' year="%s"', esc_attr( $hero_year ) );
+					if ( empty( $hero_query['extra'] ) ) {
+						if ( ! empty( $hero_genre ) ) {
+							$hero_extra .= sprintf( ' genre="%s"', esc_attr( $hero_genre ) );
+						}
+						if ( ! empty( $hero_year ) ) {
+							$hero_extra .= sprintf( ' year="%s"', esc_attr( $hero_year ) );
+						}
 					}
 					$hero_extra .= $hero_query['extra'];
 
@@ -246,14 +248,16 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					if ( ! empty( $ids ) ) {
 						$lib_extra .= sprintf( ' ids="%s"', esc_attr( $ids ) );
 					}
-					if ( ! empty( $genre ) ) {
-						$lib_extra .= sprintf( ' genre="%s"', esc_attr( $genre ) );
-					}
-					if ( ! empty( $year ) ) {
-						$lib_extra .= sprintf( ' year="%s"', esc_attr( $year ) );
-					}
-					if ( ! empty( $language ) ) {
-						$lib_extra .= sprintf( ' language="%s"', esc_attr( $language ) );
+					if ( empty( $lib_query['tmdb_attr'] ) ) {
+						if ( ! empty( $genre ) ) {
+							$lib_extra .= sprintf( ' genre="%s"', esc_attr( $genre ) );
+						}
+						if ( ! empty( $year ) ) {
+							$lib_extra .= sprintf( ' year="%s"', esc_attr( $year ) );
+						}
+						if ( ! empty( $language ) ) {
+							$lib_extra .= sprintf( ' language="%s"', esc_attr( $language ) );
+						}
 					}
 
 					echo do_shortcode( sprintf(

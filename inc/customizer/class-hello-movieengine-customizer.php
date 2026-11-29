@@ -190,3 +190,18 @@ function hello_movieengine_previewable_devices( $devices ) {
 	return $ordered;
 }
 add_filter( 'customize_previewable_devices', 'hello_movieengine_previewable_devices' );
+
+/**
+ * Flush Movie Engine query cache when Customizer settings are published
+ * so saved frontend builder changes never show stale transient results.
+ */
+function hello_movieengine_customize_save_flush_cache() {
+	if ( class_exists( '\MovieEngine\Core\Cache' ) ) {
+		if ( method_exists( '\MovieEngine\Core\Cache', 'flush' ) ) {
+			\MovieEngine\Core\Cache::flush();
+		} elseif ( method_exists( '\MovieEngine\Core\Cache', 'bump_generation' ) ) {
+			\MovieEngine\Core\Cache::bump_generation();
+		}
+	}
+}
+add_action( 'customize_save_after', 'hello_movieengine_customize_save_flush_cache' );

@@ -128,6 +128,29 @@ function hello_movieengine_inline_custom_css() {
 	$root_vars .= '--hello-movieengine-header-pb:' . $pb . $pu . ';';
 	$root_vars .= '--hello-movieengine-header-pl:' . $pl . $pu . ';';
 
+	$sec_pad_default = wp_json_encode( array( 'top' => '50', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px' ) );
+	$sec_pad_data    = json_decode( (string) get_theme_mod( 'hello_movieengine_feed_section_padding', $sec_pad_default ), true );
+	if ( ! is_array( $sec_pad_data ) ) {
+		$sec_pad_data = array( 'top' => '50', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px' );
+	}
+	$sec_pu = isset( $sec_pad_data['unit'] ) && in_array( $sec_pad_data['unit'], array( 'px', 'rem', 'em', '%' ), true ) ? $sec_pad_data['unit'] : 'px';
+
+	$sec_mar_default = wp_json_encode( array( 'top' => '30', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px' ) );
+	$sec_mar_data    = json_decode( (string) get_theme_mod( 'hello_movieengine_feed_section_margin', $sec_mar_default ), true );
+	if ( ! is_array( $sec_mar_data ) ) {
+		$sec_mar_data = array( 'top' => '30', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px' );
+	}
+	$sec_mu = isset( $sec_mar_data['unit'] ) && in_array( $sec_mar_data['unit'], array( 'px', 'rem', 'em', '%' ), true ) ? $sec_mar_data['unit'] : 'px';
+
+	$root_vars .= '--hello-me-section-pt:' . ( isset( $sec_pad_data['top'] ) ? floatval( $sec_pad_data['top'] ) : 50 ) . $sec_pu . ';';
+	$root_vars .= '--hello-me-section-pr:' . ( isset( $sec_pad_data['right'] ) ? floatval( $sec_pad_data['right'] ) : 0 ) . $sec_pu . ';';
+	$root_vars .= '--hello-me-section-pb:' . ( isset( $sec_pad_data['bottom'] ) ? floatval( $sec_pad_data['bottom'] ) : 0 ) . $sec_pu . ';';
+	$root_vars .= '--hello-me-section-pl:' . ( isset( $sec_pad_data['left'] ) ? floatval( $sec_pad_data['left'] ) : 0 ) . $sec_pu . ';';
+	$root_vars .= '--hello-me-section-mt:' . ( isset( $sec_mar_data['top'] ) ? floatval( $sec_mar_data['top'] ) : 30 ) . $sec_mu . ';';
+	$root_vars .= '--hello-me-section-mr:' . ( isset( $sec_mar_data['right'] ) ? floatval( $sec_mar_data['right'] ) : 0 ) . $sec_mu . ';';
+	$root_vars .= '--hello-me-section-mb:' . ( isset( $sec_mar_data['bottom'] ) ? floatval( $sec_mar_data['bottom'] ) : 0 ) . $sec_mu . ';';
+	$root_vars .= '--hello-me-section-ml:' . ( isset( $sec_mar_data['left'] ) ? floatval( $sec_mar_data['left'] ) : 0 ) . $sec_mu . ';';
+
 	if ( '' !== $header_bg ) {
 		$root_vars .= '--hello-movieengine-header-bg:' . esc_attr( $header_bg ) . ';';
 	}

@@ -16,10 +16,14 @@
 .movie-engine-library-container,
 .movie-engine-taxonomies-wrapper,
 .movie-engine-single-movie-wrapper .movie-engine-section {
-	padding-top: 50px;
-	padding-bottom: 0px;
-	margin-top: 30px;
-	margin-bottom: 0px;
+	padding-top: var(--hello-me-section-pt, 50px);
+	padding-right: var(--hello-me-section-pr, 0px);
+	padding-bottom: var(--hello-me-section-pb, 0px);
+	padding-left: var(--hello-me-section-pl, 0px);
+	margin-top: var(--hello-me-section-mt, 30px);
+	margin-right: var(--hello-me-section-mr, 0px);
+	margin-bottom: var(--hello-me-section-mb, 0px);
+	margin-left: var(--hello-me-section-ml, 0px);
 }
 
 /* Single movie cinema: 50px hero → rows, and 50px between each section */
@@ -1129,45 +1133,37 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 	}
 }
 
-/* 2. Studios / Taxonomies Grid Mode */
-.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid {
+/* 2. Studios / Taxonomies Grid Mode (grid layout only; slider stays horizontal flex) */
+.hmestyle-style-two .movie-engine-taxonomies-wrapper .me-grid-layout .movie-engine-items-grid.me-term-grid {
 	display: grid !important;
-	grid-template-columns: repeat(var(--grid-columns, 6), minmax(0, 1fr)) !important;
+	grid-template-columns: repeat(var(--me-grid-columns-desktop, var(--grid-columns, 6)), minmax(0, 1fr)) !important;
 	flex-wrap: wrap !important;
 	overflow-x: visible !important;
-	gap: clamp(10px, 1.5vw, 20px) !important;
+	gap: var(--me-slider-gap, clamp(10px, 1.5vw, 20px)) !important;
 }
 
-@media (max-width: 1200px) {
-	.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid {
-		grid-template-columns: repeat(var(--grid-columns-laptop, 4), minmax(0, 1fr)) !important;
+@media (max-width: 1440px) and (min-width: 1025px) {
+	.hmestyle-style-two .movie-engine-taxonomies-wrapper .me-grid-layout .movie-engine-items-grid.me-term-grid {
+		grid-template-columns: repeat(var(--me-grid-columns-laptop, var(--grid-columns-laptop, 5)), minmax(0, 1fr)) !important;
 	}
 }
 
-@media (max-width: 768px) {
-	.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid {
-		grid-template-columns: repeat(var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3)), minmax(0, 1fr)) !important;
-		gap: 12px !important;
-		padding: 0 16px !important;
+@media (max-width: 1024px) {
+	.hmestyle-style-two .movie-engine-taxonomies-wrapper .me-grid-layout .movie-engine-items-grid.me-term-grid {
+		grid-template-columns: repeat(var(--me-grid-columns-tablet, var(--grid-columns-tablet, 3)), minmax(0, 1fr)) !important;
+		gap: var(--me-slider-gap, 12px) !important;
+		padding: 0 20px !important;
 	}
 }
 
-@media (max-width: 767px) {
-	.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid {
-		grid-template-columns: repeat(var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)), minmax(0, 1fr)) !important;
-		gap: 10px !important;
-		padding: 0 16px !important;
-	}
-}
-
-@media (max-width: 480px) {
-	.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid {
-		grid-template-columns: repeat(var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)), minmax(0, 1fr)) !important;
-		gap: 10px !important;
+@media (max-width: 600px) {
+	.hmestyle-style-two .movie-engine-taxonomies-wrapper .me-grid-layout .movie-engine-items-grid.me-term-grid {
+		grid-template-columns: repeat(var(--me-grid-columns-mobile, var(--grid-columns-mobile, 2)), minmax(0, 1fr)) !important;
+		gap: var(--me-slider-gap, 10px) !important;
 		padding: 0 16px !important;
 	}
 
-	.hmestyle-style-two .movie-engine-taxonomies-wrapper .movie-engine-items-grid.me-term-grid .me-term-card {
+	.hmestyle-style-two .movie-engine-taxonomies-wrapper .me-grid-layout .movie-engine-items-grid.me-term-grid .me-term-card {
 		width: 100% !important;
 		max-width: 100% !important;
 		flex: initial !important;
@@ -1183,6 +1179,19 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 	width: 100% !important;
 	box-sizing: border-box !important;
 	padding: 0 var(--hm-ott-row-inset, 56px) !important;
+}
+
+@media (max-width: 1024px) {
+	.hmestyle-style-two .movie-engine-genres-widget {
+		padding: 0 20px !important;
+	}
+}
+
+@media (max-width: 600px) {
+	.hmestyle-style-two .movie-engine-genres-widget {
+		padding: 0 16px !important;
+		gap: 6px !important;
+	}
 }
 
 .hmestyle-style-two .movie-engine-genres-widget .me-genre-tag {

@@ -119,7 +119,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 		}
 
 		return array(
-			'type'  => 'trending',
+			'type'  => '',
 			'extra' => sprintf( ' tmdb_type="%s"', esc_attr( $tmdb_type ) ),
 		);
 	}

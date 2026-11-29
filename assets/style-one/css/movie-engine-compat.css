@@ -1220,3 +1220,16 @@
 	}
 }
 
+/* Front Page Builder global section spacing (controlled via Front Page -> Design tab) */
+.hello-me-home-feed .movie-engine-library-container,
+.hello-me-home-feed .movie-engine-taxonomies-wrapper {
+	padding-top: var(--hello-me-section-pt, 50px);
+	padding-right: var(--hello-me-section-pr, 0px);
+	padding-bottom: var(--hello-me-section-pb, 0px);
+	padding-left: var(--hello-me-section-pl, 0px);
+	margin-top: var(--hello-me-section-mt, 30px);
+	margin-right: var(--hello-me-section-mr, 0px);
+	margin-bottom: var(--hello-me-section-mb, 0px);
+	margin-left: var(--hello-me-section-ml, 0px);
+}
+

@@ -66,7 +66,7 @@ class Hello_Movie_Engine_Front_Page_Section {
 		// Drag & Drop Section Builder Control
 		$wp_customize->add_setting( 'hello_movieengine_home_sections', array(
 			'default'           => wp_json_encode( Hello_Movie_Engine_Customize_Section_Builder_Control::get_default_sections() ),
-			'sanitize_callback' => 'sanitize_text_field',
+			'sanitize_callback' => 'hello_movieengine_sanitize_sections_json',
 			'transport'         => 'refresh',
 		) );
 		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Section_Builder_Control( $wp_customize, 'hello_movieengine_home_sections', array(
@@ -129,5 +129,31 @@ class Hello_Movie_Engine_Front_Page_Section {
 			'input_attrs' => array( 'min' => 0, 'max' => 1920, 'step' => 10 ),
 			'priority'    => 26,
 		) );
+
+		$wp_customize->add_setting( 'hello_movieengine_feed_section_padding', array(
+			'default'           => wp_json_encode( array(
+				'top' => '50', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px', 'linked' => false,
+			) ),
+			'sanitize_callback' => 'hello_movieengine_sanitize_spacing',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Spacing_Control( $wp_customize, 'hello_movieengine_feed_section_padding', array(
+			'label'    => esc_html__( 'Section Padding', 'hello-movieengine' ),
+			'section'  => $section_id,
+			'priority' => 28,
+		) ) );
+
+		$wp_customize->add_setting( 'hello_movieengine_feed_section_margin', array(
+			'default'           => wp_json_encode( array(
+				'top' => '30', 'right' => '0', 'bottom' => '0', 'left' => '0', 'unit' => 'px', 'linked' => false,
+			) ),
+			'sanitize_callback' => 'hello_movieengine_sanitize_spacing',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Spacing_Control( $wp_customize, 'hello_movieengine_feed_section_margin', array(
+			'label'    => esc_html__( 'Section Margin', 'hello-movieengine' ),
+			'section'  => $section_id,
+			'priority' => 30,
+		) ) );
 	}
 }

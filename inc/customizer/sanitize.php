@@ -180,6 +180,52 @@ function hello_movieengine_sanitize_page_select( $value ) {
 	return wp_json_encode( array_values( $clean ) );
 }
 
+/**
+ * Recursively sanitize values inside the homepage section builder JSON.
+ *
+ * @param mixed $item Value to sanitize.
+ * @return mixed
+ */
+function hello_movieengine_sanitize_section_value( $item ) {
+	if ( is_array( $item ) ) {
+		$clean = array();
+		foreach ( $item as $k => $v ) {
+			$clean_key           = is_string( $k ) ? sanitize_text_field( $k ) : (int) $k;
+			$clean[ $clean_key ] = hello_movieengine_sanitize_section_value( $v );
+		}
+		return $clean;
+	}
+	if ( is_bool( $item ) || is_int( $item ) || is_float( $item ) || is_null( $item ) ) {
+		return $item;
+	}
+	return sanitize_text_field( (string) $item );
+}
+
+/**
+ * Sanitize the homepage section builder JSON setting.
+ *
+ * @param mixed $value Raw JSON string or array.
+ * @return string Valid JSON string, or empty string if invalid.
+ */
+function hello_movieengine_sanitize_sections_json( $value ) {
+	if ( is_string( $value ) ) {
+		$decoded = json_decode( $value, true );
+		if ( ! is_array( $decoded ) ) {
+			$decoded = json_decode( wp_unslash( $value ), true );
+		}
+	} elseif ( is_array( $value ) ) {
+		$decoded = $value;
+	} else {
+		$decoded = null;
+	}
+
+	if ( ! is_array( $decoded ) ) {
+		return '';
+	}
+
+	return wp_json_encode( array_values( hello_movieengine_sanitize_section_value( $decoded ) ) );
+}
+
 function hello_movieengine_get_copyright_text() {
 	$custom = get_theme_mod( 'hello_movieengine_footer_copyright', '' );
 	if ( $custom ) {
