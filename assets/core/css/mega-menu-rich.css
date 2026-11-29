@@ -144,11 +144,13 @@
 }
 
 .hello-movieengine-header-mega__sub a::after {
-	content: "›";
+	content: "\f105";
+	font-family: "Font Awesome 7 Free";
+	font-weight: 900;
 	flex: 0 0 auto;
 	margin-left: auto;
 	padding-left: 8px;
-	font-size: 15px;
+	font-size: 12px;
 	line-height: 1;
 	opacity: 0.45;
 	border: none;
@@ -377,9 +379,12 @@
 		color: var(--hm-mega-link-hover);
 	}
 
-	/* Text chevron on the right — override header.css border chevrons */
+	/* Font Awesome chevron on the right — override header.css border chevrons */
 	.hello-movieengine-nav-menu > li.mega-menu > ul.hello-movieengine-header-mega--rich .hello-movieengine-header-mega__sub a::after {
-		content: "›" !important;
+		content: "\f105" !important;
+		font-family: "Font Awesome 7 Free" !important;
+		font-weight: 900 !important;
+		font-size: 12px !important;
 		display: block !important;
 		border: none !important;
 		width: auto !important;
@@ -450,35 +455,66 @@
 		list-style: none;
 		margin: 0;
 		padding: 4px 0 12px;
+		width: 100%;
+		max-width: 100%;
+		box-sizing: border-box;
+		overflow: hidden;
 	}
 
 	.hello-movieengine-nav-menu > li.mega-menu > ul.hello-movieengine-header-mega--rich {
 		padding: 0 0 8px 0;
 		max-height: none;
-		overflow: visible;
+		width: 100%;
+		max-width: 100%;
+		box-sizing: border-box;
+		overflow: hidden;
 	}
 
 	.hello-movieengine-nav-menu li.is-submenu-open > ul.hello-movieengine-header-mega--rich {
 		max-height: none;
-		overflow: visible;
+		overflow: hidden;
 	}
 
-	.hello-movieengine-nav-menu li.is-submenu-open > ul .hello-movieengine-mega-panel {
-		grid-template-columns: 1fr !important;
+	.hello-movieengine-mega-panel {
+		grid-template-columns: minmax(0, 1fr) !important;
 		gap: 14px;
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.hello-movieengine-mega-panel__banner,
+	.hello-movieengine-mega-panel__main,
+	.hello-movieengine-mega-banner,
+	.hello-movieengine-mega-banner--fixed,
+	.hello-movieengine-mega-banner--stretch {
+		width: 100% !important;
+		max-width: 100% !important;
+		min-width: 0 !important;
+		box-sizing: border-box;
 	}
 
 	.hello-movieengine-mega-banner--fixed,
 	.hello-movieengine-mega-banner--stretch {
-		width: 100%;
-		max-width: 100%;
-		min-height: 200px;
+		min-height: 180px;
 		height: auto;
 	}
 
 	.hello-movieengine-mega-panel__cols.hello-movieengine-header-mega__cols {
-		grid-template-columns: 1fr;
-		gap: 0;
+		grid-template-columns: minmax(0, 1fr) !important;
+		gap: 12px;
+		width: 100%;
+	}
+
+	.hello-movieengine-header-mega__col {
+		padding-left: 0;
+		border-left: 0;
+		padding-top: 12px;
+		border-top: 1px solid rgba(255, 255, 255, 0.08);
+	}
+
+	.hello-movieengine-header-mega__cols > .hello-movieengine-header-mega__col:first-child {
+		padding-top: 0;
+		border-top: 0;
 	}
 }
 
@@ -640,4 +676,51 @@
 	margin: 0;
 	font-size: 12px;
 	color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 1024px) {
+	.hello-movieengine-nav-menu li.is-submenu-open > ul.hello-movieengine-header-mega--rich .hello-movieengine-mega-panel__cols,
+	.hello-movieengine-nav-menu li.is-submenu-open > ul.hello-movieengine-header-mega--rich .hello-movieengine-header-mega__sub {
+		display: grid !important;
+		position: static !important;
+		opacity: 1 !important;
+		visibility: visible !important;
+		max-height: none !important;
+		width: 100% !important;
+		min-width: 0 !important;
+		background: transparent !important;
+		border: 0 !important;
+		box-shadow: none !important;
+		padding: 0 !important;
+	}
+
+	.hello-movieengine-nav-menu li.is-submenu-open > ul.hello-movieengine-header-mega--rich .hello-movieengine-header-mega__sub {
+		display: flex !important;
+		flex-direction: column;
+		gap: 2px;
+	}
+
+	.hello-movieengine-mega-movies__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+		gap: 12px !important;
+	}
+
+	.hello-movieengine-mega-movies__card {
+		padding: 0 !important;
+		border: none !important;
+	}
+
+	.hello-movieengine-mega-movies__thumb,
+	.hello-movieengine-mega-movies--poster .hello-movieengine-mega-movies__thumb {
+		width: 100% !important;
+		display: block !important;
+		aspect-ratio: 2 / 3 !important;
+		min-height: 150px;
+	}
+
+	.hello-movieengine-mega-movies__sub,
+	.hello-movieengine-mega-movies--poster .hello-movieengine-mega-movies__sub {
+		flex-wrap: wrap;
+		gap: 4px 8px;
+	}
 }

@@ -382,11 +382,11 @@
 	}
 }
 
-/* Home builder Cast & Stars — slider on; laptop breakpoint only above 1024px (Customizer tablet = 720px) */
-.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
-.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
-.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
-.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
+/* Person / Cast & Stars — slider on (works inside home builder and standalone shortcodes); laptop breakpoint only above 1024px (Customizer tablet = 720px) */
+.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
+.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
+.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
+.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
 	flex: 0 0 calc((100% - (var(--grid-columns, var(--me-grid-columns-desktop, 6)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns, var(--me-grid-columns-desktop, 6))) !important;
 	width: calc((100% - (var(--grid-columns, var(--me-grid-columns-desktop, 6)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns, var(--me-grid-columns-desktop, 6))) !important;
 	max-width: none !important;
@@ -395,30 +395,30 @@
 }
 
 @media (max-width: 1440px) and (min-width: 1025px) {
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
 		width: calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
 	}
 }
 
 @media (max-width: 1024px) {
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 4)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 4))) !important;
 		width: calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 4)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 4))) !important;
 	}
 }
 
 @media (max-width: 600px) {
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
-	.hello-me-home-person-wrap .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-person-card,
+	.movie-engine-section.movie-engine-slider-enabled .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card,
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card.movie-engine-person-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;
 		width: calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;
 	}
@@ -454,6 +454,46 @@
 	min-height: clamp(440px, var(--me-watch-series-hero-height, 100vh), 1080px);
 	height: var(--me-watch-series-hero-height, 100vh);
 	max-height: 1080px;
+}
+
+@media (max-width: 768px) {
+	.movie-engine-single-movie-wrapper .movie-engine-movie-hero,
+	.movie-engine-single-movie-wrapper.me-single-series .movie-engine-movie-hero,
+	.movie-engine-single-series-wrapper .movie-engine-movie-hero {
+		min-height: 52svh;
+		height: auto;
+		max-height: none;
+		padding: 100px 0 28px;
+		background-position: center top;
+	}
+
+	.movie-engine-single-movie-wrapper .movie-engine-hero-actions,
+	.movie-engine-single-series-wrapper .movie-engine-hero-actions {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 14px;
+	}
+
+	.movie-engine-single-movie-wrapper .me-primary-actions,
+	.movie-engine-single-series-wrapper .me-primary-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+	}
+
+	.movie-engine-single-movie-wrapper .me-primary-actions .movie-engine-btn,
+	.movie-engine-single-series-wrapper .me-primary-actions .movie-engine-btn {
+		flex: 1 1 calc(50% - 5px);
+		justify-content: center;
+		min-width: 0;
+	}
+
+	.movie-engine-single-movie-wrapper .me-icon-actions,
+	.movie-engine-single-series-wrapper .me-icon-actions {
+		display: flex;
+		align-items: center;
+		gap: 12px;
+	}
 }
 
 /* Homepage hero (all styles): backdrop/overlay flush to slide edges & height stabilization */
@@ -1125,9 +1165,9 @@
 	}
 
 	.me-slider-layout .movie-engine-items-grid > .me-term-card,
-	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
 		width: calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
@@ -1147,9 +1187,9 @@
 	}
 
 	.me-slider-layout .movie-engine-items-grid > .me-term-card,
-	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3))) !important;
 		width: calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3))) !important;
@@ -1169,9 +1209,9 @@
 	}
 
 	.me-slider-layout .movie-engine-items-grid > .me-term-card,
-	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.movie-engine-library-container.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex: 0 0 calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;
 		width: calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;

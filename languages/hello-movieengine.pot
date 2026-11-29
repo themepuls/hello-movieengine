@@ -1,27 +1,38 @@
-# SOME DESCRIPTIVE TITLE.
-# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
-# This file is distributed under the same license as the PACKAGE package.
-# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
-#
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: Hello Movie Engine 1.2.0\n"
+"Project-Id-Version: Hello MovieEngine\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24 11:38+0600\n"
-"PO-Revision-Date: 2026-11-24 11:38+0600\n"
-"Last-Translator: Cine Movie Engine Team\n"
-"Language-Team: Cine Movie Engine\n"
+"POT-Creation-Date: 2026-11-29 02:48+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
 "Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.10; wp-7.1.5; php-8.4.18\n"
+"X-Domain: hello-movieengine"
 
-#: movie-engine/taxonomy-studio.php:97
-msgid "Studio"
+#. %d: number of columns
+#: inc/mega-menu-blocks.php:494 inc/mega-menu.php:156
+msgid "%d column"
+msgid_plural "%d columns"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/menu-icons.php:277
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:340
+msgid "%d icons"
 msgstr ""
 
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:64
+msgid "%d selected"
+msgstr ""
+
+#. %s: title count
 #: movie-engine/taxonomy-studio.php:107
 #, php-format
 msgid "%s Title"
@@ -29,303 +40,24 @@ msgid_plural "%s Titles"
 msgstr[0] ""
 msgstr[1] ""
 
-#: movie-engine/taxonomy-studio.php:167
-msgid "Pagination"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:171
-msgid "Load more movies"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:171
-msgid "Load More"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:179 index.php:36 archive.php:36
-#: search.php:36
-msgid "Previous"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:180 index.php:37 archive.php:37
-#: search.php:37
-msgid "Next"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:184
-msgid "Previous Page"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:185
-msgid "Next Page"
-msgstr ""
-
-#: movie-engine/taxonomy-studio.php:198
+#. 1: current year, 2: site name
+#: inc/customizer/sanitize.php:190
 #, php-format
-msgid "No content found for this %s."
+msgid "&copy; %1$s %2$s. All rights reserved."
 msgstr ""
 
-#: 404.php:18 inc/template-functions.php:454
-msgid "Page Not Found"
+#: inc/template-tags.php:41
+msgid ", "
 msgstr ""
 
-#: 404.php:21
-msgid ""
-"The page you are looking for might have been removed, had its name changed, "
-"or is temporarily unavailable."
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:362
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:366
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:370
+msgid "0 = auto"
 msgstr ""
 
-#: 404.php:24
-msgid "Back to Home"
-msgstr ""
-
-#: inc/movie-engine-compat.php:102
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:61
-#: inc/class-hello-movieengine-bottom-nav.php:271 inc/mega-menu-blocks.php:471
-#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:28
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:71
-msgid "Movies"
-msgstr ""
-
-#: inc/movie-engine-compat.php:104 inc/mega-menu-blocks.php:472
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:72
-msgid "TV Series"
-msgstr ""
-
-#: inc/movie-engine-compat.php:106
-msgid "People"
-msgstr ""
-
-#: inc/widgets.php:15
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:98
-msgid "Sidebar"
-msgstr ""
-
-#: inc/widgets.php:17
-msgid "Main sidebar widget area."
-msgstr ""
-
-#: inc/widgets.php:27
-#, php-format
-msgid "Footer Column %d"
-msgstr ""
-
-#: inc/widgets.php:31
-#, php-format
-msgid "Footer widget area column %d."
-msgstr ""
-
-#: inc/theme-setup.php:49 inc/templates/header/style-two/solid.php:39
-#: inc/templates/header/style-two/transparent.php:40
-#: inc/templates/header/style-one/solid.php:39
-#: inc/templates/header/style-one/transparent.php:40
-msgid "Primary Menu"
-msgstr ""
-
-#: inc/theme-setup.php:50 inc/templates/footer/style-two/default.php:50
-#: inc/templates/footer/style-one/default.php:50
-msgid "Footer Menu"
-msgstr ""
-
-#: inc/customizer/class-hello-movieengine-customizer.php:60
-msgid "General Options"
-msgstr ""
-
-#: inc/customizer/class-hello-movieengine-customizer.php:73
-msgid "Movie & OTT Streaming"
-msgstr ""
-
-#: inc/customizer/class-hello-movieengine-customizer.php:88
-msgid "Post Types & Pages"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:20
-msgid "Sidebar & Layout"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:38
-msgid "Container"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:49
-msgid "Container Width (px)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:50
-msgid ""
-"Max width of the main content area and the boxed header (unless Header → "
-"Header Max Width is set)."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:61
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:34
-msgid "Content"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:72
-msgid "Content Style"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:75
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:74
-msgid "Boxed"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:76
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:75
-msgid "Full Width"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:89
-msgid "Content Padding"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:109
-msgid "Enable Sidebar"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:110
-msgid "Show sidebar on blog and archive pages."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:121
-msgid "Sidebar Position"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:122
-msgid "Select sidebar position for archive and single post pages."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:126
-msgid "Left Sidebar"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:130
-msgid "Right Sidebar"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:143
-msgid "Sidebar Width (px)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:154
-msgid "Blog Grid"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:165
-msgid "Blog Columns (Desktop)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:169
-msgid "1 Column"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:170
-msgid "2 Columns"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:171
-msgid "3 Columns"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-layout-section.php:172
-msgid "4 Columns"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:25
-msgid "Footer"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:45
-msgid "Copyright Text"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:55
-msgid "Social Links"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:60
-msgid "Facebook URL"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:61
-msgid "Twitter / X URL"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:62
-msgid "Instagram URL"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-footer-section.php:63
-msgid "YouTube URL"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:28
-msgid "Front Page (Homepage Builder)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:29
-msgid ""
-"Configure your homepage layout, drag-and-drop feed rows, and content source."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:55
-msgid "Homepage Content Source"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:56
-msgid ""
-"Choose how your homepage feed is built. \"Page Content\" preserves your "
-"Elementor / Block Editor page."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:60
-msgid "Page Content"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:61
-msgid "OTT Builder"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:62
-msgid "Hybrid"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:73
-msgid "Homepage Section Manager"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:74
-msgid ""
-"Drag and drop rows to reorder. Toggle visibility (👁️) or expand (▾) to "
-"configure parameters."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:89
-msgid "Hide page title on front page"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:90
-msgid "Hides the default page heading bar on the homepage."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:101
-msgid "Hide footer on front page"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:102
-msgid "Clean infinite streaming look without footer widgets."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:113
-msgid "Remove main content padding"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:114
-msgid "Allows hero banners and full-width rows to touch screen edges."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:125
-msgid "Content max width (px)"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:376
+msgid "0 = default"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-front-page-section.php:126
@@ -334,32 +66,34 @@ msgid ""
 "width."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:20
-msgid "Blog Posts"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:862
+msgid "0 = theme default"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:38
-msgid "Post Image"
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:327
+msgid "0 = Transparent, 1 = Black"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:49
-msgid "Show Featured Image"
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:246
+msgid "0% = Transparent, 100% = Pure Black"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:60
-msgid "Image Height"
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:169
+msgid "1 Column"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:61
-msgid "Use \"Auto\" to keep natural image proportions."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-blog-section.php:65
-msgid "Auto (natural height)"
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:69
+msgid ""
+"100 = fully visible image. Lower values fade the image into the background "
+"color."
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-blog-section.php:66
 msgid "180px"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:170
+msgid "2 Columns"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-blog-section.php:67
@@ -370,66 +104,12 @@ msgstr ""
 msgid "260px"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:20
-msgid "Page Title"
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:171
+msgid "3 Columns"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:29
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:289
-msgid "Visibility"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:41
-msgid "Show Page Title On"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:42
-msgid "Select where the page title banner appears."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:45
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:105
-msgid "Front Page"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:46
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:109
-#: inc/template-functions.php:376
-msgid "Blog"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:47
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:110
-msgid "Single Post"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:48
-msgid "Single Page"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:49
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:112
-#: inc/template-functions.php:410
-msgid "Archives"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:50
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:113
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:65
-#: inc/class-hello-movieengine-bottom-nav.php:323
-#: inc/class-hello-movieengine-bottom-nav.php:831
-#: inc/templates/header/style-two/solid.php:55
-#: inc/templates/header/style-two/transparent.php:56
-#: inc/templates/header/style-one/solid.php:55
-#: inc/templates/header/style-one/transparent.php:56
-#: inc/template-functions.php:451
-msgid "Search"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:51
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:114
-#: inc/template-functions.php:401
-msgid "Author"
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:172
+msgid "4 Columns"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-page-title-section.php:52
@@ -437,9 +117,411 @@ msgstr ""
 msgid "404"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:63
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:126
-msgid "Select Pages"
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:20
+msgid "404 Page"
+msgstr ""
+
+#. Description of the theme
+msgid ""
+"A lightweight, cinematic dark theme built as the official companion for the "
+"Movie Engine plugin. Delivers a modern OTT streaming experience with "
+"responsive layouts, dual header styles, and seamless plugin integration."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:320
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:64
+msgid "Account"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1193
+msgid "Account / Profile"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1028
+msgid "Acting (Actors)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1272
+msgid "Action & Adventure"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:985
+msgid "Action Buttons & Badges"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:179
+msgid "Active & Accent Color"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:915
+msgid "Activity / Live Feed"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:326
+msgid "Add Menu Item"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1265
+msgid "Add Section Row"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1004
+msgid "Add to Queue"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:258
+msgid ""
+"Adds large rank numbers on rows that use the top-10 CSS class (add "
+"custom_class on library shortcodes)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:925
+msgid "Adjust / Advanced Filters"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:711
+msgid "AirPlay"
+msgstr ""
+
+#: inc/menu-icons.php:289
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:352
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:23
+msgid "All"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1027
+msgid "All Roles (Actors, Directors, etc.)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:114
+msgid "Allows hero banners and full-width rows to touch screen edges."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:89
+msgid "Allows users to switch between multiple streaming sources/mirrors."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:994
+msgid "Already Watched"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:151
+msgid "Always show menu labels"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:74
+msgid "Ambient Glow Lighting"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:127
+msgid "Animates each poster when a row appears. Turn off on slow devices."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:26
+msgid "Animation"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1144
+msgid "API Key / Access Code"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:204
+msgid "Applies to solid headers and initial transparent header state."
+msgstr ""
+
+#: inc/template-functions.php:423 inc/template-functions.php:425
+msgid "Archive"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:950
+msgid "Archive / Past Seasons"
+msgstr ""
+
+#: inc/template-functions.php:420
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:49
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:112
+msgid "Archives"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:474
+msgid "Ascending"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:778
+msgid "Ascending (Low to High)"
+msgstr ""
+
+#: inc/template-functions.php:411
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:51
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:114
+msgid "Author"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:430
+msgid "Auto"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:65
+msgid "Auto (natural height)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:106
+msgid "Auto (Recommended)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:127
+msgid "Auto Preload Video"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1074
+msgid "Auto-slide"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:415
+msgid "Auto-slide carousel"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:60
+msgid "Autoplay Video on Page Load"
+msgstr ""
+
+#: inc/movie-engine-compat.php:232 inc/movie-engine-compat.php:254
+#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:72
+msgid "Back"
+msgstr ""
+
+#: 404.php:24
+msgid "Back to Home"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:858
+msgid ""
+"Backdrop stays edge-to-edge; this controls title, text, and buttons only."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:34
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:135
+msgid "Background"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:44
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:146
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:212
+msgid "Background Color"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:216
+msgid "Background color and opacity when header is fixed/scrolled down."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:228
+msgid ""
+"Background for submenu dropdowns, mega menu panels, and side-rail flyouts."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:55
+msgid "Background Image"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:68
+msgid "Background Image Opacity (%)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:81
+msgid "Balanced"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:440
+msgid "Banner description"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:392
+msgid "Banner eyebrow (e.g. TV SERIES)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:420
+msgid "Banner height (px)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:461
+msgid "Banner image"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:406
+msgid "Banner width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:135
+msgid "Bar Background Color"
+msgstr ""
+
+#: inc/template-functions.php:386
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:46
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:109
+msgid "Blog"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:165
+msgid "Blog Columns (Desktop)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:154
+msgid "Blog Grid"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:20
+msgid "Blog Posts"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:989
+msgid "Bookmark / Saved"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:207
+msgid "Border Color"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:280
+msgid "Border Radius (px)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:923
+msgid "Both"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:739
+msgid "Both Movies & TV Series"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:61
+msgid "Bottom"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:160
+msgid "Bottom Border"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:955
+msgid "Box Office / Bundles"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:75
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:74
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:856
+msgid "Boxed"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:71
+msgid ""
+"Boxed keeps the logo and menu inside a max width. Full Width spans the "
+"screen with side padding only."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:850
+msgid "Browse / Grid"
+msgstr ""
+
+#. %s: section name
+#: inc/mega-menu-blocks.php:236
+#, php-format
+msgid "Browse All %s"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:691
+msgid "Camera / Photos"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:809
+msgid "Card Badges & Meta"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:126
+msgid "Card entrance stagger"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1042
+msgid "Card Style"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:503
+msgid "Card style"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:35
+msgid "Cast & Stars (Celebrities)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1022
+msgid "Cast & Stars Query"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:342
+msgid "Cast Items Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:171
+msgid "Cast Row Title"
+msgstr ""
+
+#: inc/template-functions.php:414
+msgid "Category"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:114
+msgid "Center"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1014
+msgid "Checkmark"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:208
+msgid "Choose a border color for your website."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:218
+msgid "Choose a color for boxes, side rail, and cards."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:203
+msgid "Choose a color for secondary elements, table, cards etc."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:213
+msgid "Choose a main background color."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:188
+msgid "Choose a primary brand color."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:193
+msgid "Choose a primary hover color."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:198
+msgid "Choose a text color for your website."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:56
+msgid ""
+"Choose how your homepage feed is built. \"Page Content\" preserves your "
+"Elementor / Block Editor page."
+msgstr ""
+
+#: inc/menu-icons.php:98
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:263
+msgid "Choose Icon…"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:62
+msgid "Choose screen sizes where navigation should be visible."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:127
+msgid ""
+"Choose specific pages for the fixed header. These are in addition to the "
+"locations above."
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-page-title-section.php:64
@@ -448,64 +530,143 @@ msgid ""
 "Page above, not this list."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:73
-msgid "Style"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:84
-msgid "Min Height (px)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:99
-msgid "Padding"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:110
-msgid "Text Alignment"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:113
-#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:62
-msgid "Left"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:114
-msgid "Center"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:115
-#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:60
-msgid "Right"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:124
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:192
-msgid "Background"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:135
-msgid "Background Color"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:146
-msgid "Default Background Image"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:147
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:102
 msgid ""
-"Used as fallback. Pages can override this with their own featured image."
+"Choose where the header is fixed (overlay). Unselected pages use a normal "
+"solid header."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:158
-msgid "Image Overlay Color"
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:24
+msgid ""
+"Choose which design pack loads. Only the selected style's CSS, templates, "
+"and Movie Engine overrides are used."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:159
-msgid "Dark overlay on top of the background image for readability."
+#: inc/class-hello-movieengine-bottom-nav.php:706
+msgid "Chromecast / Cast"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:38
-msgid "Movie & Series Archive"
+#: inc/class-hello-movieengine-bottom-nav.php:671
+msgid "Cinema Ticket"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:82
+msgid "Cinematic"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:666
+msgid "Clapperboard"
+msgstr ""
+
+#: inc/styles/class-hello-movieengine-style-registry.php:27
+msgid "Classic (Style One)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:102
+msgid "Clean infinite streaming look without footer widgets."
+msgstr ""
+
+#: inc/menu-icons.php:89
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:254
+msgid "Click to change icon"
+msgstr ""
+
+#: inc/menu-icons.php:279
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:342
+msgid "Close"
+msgstr ""
+
+#: inc/templates/header/style-two/solid.php:57
+#: inc/templates/header/style-two/transparent.php:58
+#: inc/templates/header/style-one/solid.php:57
+#: inc/templates/header/style-one/transparent.php:58
+msgid "Close search"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1054
+msgid "Cloud Download"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:880
+msgid "Collections / Library"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:163
+msgid "Color Preset"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:180
+msgid "Color used for active item icon, label, and indicator dot."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:192
+msgid "Colors & Background"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:136
+msgid "Colors & Branding"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:124
+msgid "Colors & Styling"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:488
+msgid "Columns"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:792
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1055
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1119
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1162
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1192
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1231
+msgid "Columns (Desktop)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:361
+msgid "Columns (Laptop)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:369
+msgid "Columns (Mobile)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:365
+msgid "Columns (Tablet)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1287
+msgid "Comedy / Feel Good"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:224
+msgid "Coming Soon to Theaters"
+msgstr ""
+
+#: comments.php:53
+msgid "Comments are closed."
+msgstr ""
+
+#. 1: comment count, 2: title
+#: comments.php:28
+#, php-format
+msgctxt "comments title"
+msgid "%1$s comment on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s comments on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1213
+msgid "Community / Friends"
+msgstr ""
+
+#: inc/mega-menu.php:172
+msgid "Compact (640px)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1019
+msgid "Completed / Done"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:39
@@ -514,44 +675,631 @@ msgid ""
 "branding."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:65
-msgid "Show Quality Badge (HD / 4K)"
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:38
+msgid ""
+"Configure playback behavior, ambient glow lighting, and server switching."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:77
-msgid "Show IMDb Star Rating"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:661
+msgid "Configure section"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:89
-msgid "Show Release Year"
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:29
+msgid ""
+"Configure your homepage layout, drag-and-drop feed rows, and content source."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:102
-msgid "Show Archive Filter Bar"
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:38
+msgid "Container"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:114
-msgid "Filter Bar: Search Input"
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:265
+msgid "Container Max Width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:49
+msgid "Container Width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:61
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:136
+msgid "Content"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:861
+msgid "Content box width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:125
+msgid "Content max width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:89
+msgid "Content Padding"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:691
+msgid "Content Query & Filters"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:877
+msgid "Content Source & Query"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:72
+msgid "Content Style"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:469
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:53
+msgid "Content type"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:853
+msgid "Content width"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:38
+msgid "Continue Watching (User History)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1181
+msgid "Continue Watching Settings"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:38
+msgid ""
+"Control watch page layout, action buttons, and recommendation rows for "
+"single movies."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:147
+msgid "Copyright Text"
+msgstr ""
+
+#: inc/github-theme-updater.php:179
+msgid "Could not rename the theme update package folder."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:75
+msgid ""
+"Creates an immersive colored glow effect behind the video player matching "
+"the video scene."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1282
+msgid "Crime / Mystery / Thriller"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:171
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:491
+msgid "Custom"
+msgstr ""
+
+#: inc/mega-menu.php:177
+msgid "Custom (px)"
+msgstr ""
+
+#: inc/menu-icons.php:295
+msgid "Custom / Upload"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:358
+msgid "Custom Class"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:246
+msgid "Custom Label"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:68
+msgid "Custom Link"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:180
+msgid "Custom Palette"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:101
+msgid "Custom rail logo / icon mark"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:498
+msgid "Custom ratio (W/H)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:41
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1245
+msgid "Custom Shortcode"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:284
+msgid "Custom URL (Optional)"
+msgstr ""
+
+#: inc/mega-menu.php:187
+msgid "Custom width (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:21
+msgid "Customize the \"Page Not Found\" error page."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:970
+msgid "Dark Mode / Night"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:170
+msgid "Dark overlay on top of the background image for readability."
+msgstr ""
+
+#: inc/mega-menu.php:173
+msgid "Default (860px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:157
+msgid "Default Background Image"
+msgstr ""
+
+#: inc/styles/class-hello-movieengine-style-registry.php:28
+msgid "Default Hello MovieEngine layout and spacing."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:139
+msgid "Default Icon"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:247
+msgid "Default is based on type"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:102
+msgid "Default Video Quality"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:392
+msgid "Default: View All"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1025
+msgid "Department / Role"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:475
+msgid "Descending"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:777
+msgid "Descending (High to Low)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:45
+msgid "Description"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:31
+msgid "DESIGN"
+msgstr ""
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:46
+msgid "Design Pack Selection"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1223
+msgid "Diamond / Exclusive"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1029
+msgid "Directing (Directors)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:741
+msgid "Disc / CD / DVD"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1099
+msgid "Discussion / Comments"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1039
+msgid "Dislike"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:61
+msgid "Display On"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:78
+msgid "Display text labels underneath item icons."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:50
+msgid "Display the fixed bottom navigation bar."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1317
+msgid "Documentary / Biography"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:980
+msgid "Dot Indicators"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:74
+msgid ""
+"Drag and drop rows to reorder. Toggle visibility (👁️) or expand (▾) to "
+"configure parameters."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:113
+msgid ""
+"Drag items to reorder. Expand an item to configure type, label, icon, and "
+"visibility."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:650
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:216
+msgid "Drag to reorder"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1292
+msgid "Drama / Emotional"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:227
+msgid "Dropdown & Mega Menu Background"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:745
+msgid "e.g. 101, 204, 315 (leave blank for dynamic query)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:881
+msgid "e.g. 101, 204, 315 (leave blank for preset)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:684
+msgid "e.g. Trending Now"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:481
+msgid "e.g. warner-bros, 42"
+msgstr ""
+
+#. %s: post title
+#: inc/template-tags.php:71 template-parts/content-page.php:37
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:224
+msgid "Edit item"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1322
+msgid "Educational / Academy"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:99
+msgid "Effect layers"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:946
+msgid "Enable Autoplay"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:49
+msgid "Enable Bottom Navigation"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:142
+msgid "Enable Comments / Reviews"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1063
+msgid "Enable Horizontal Slider Carousel"
+msgstr ""
+
+#: inc/mega-menu.php:138
+msgid "Enable Mega Menu"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:109
+msgid "Enable Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:54
+msgid "Enable site animations"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:300
+msgid "Enable this menu item"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:379
+msgid ""
+"Enter any FontAwesome 6 class name (e.g. fa-solid fa-sparkles, fa-regular fa-"
+"bell) or custom class:"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:99
+msgid "Episode 1 First (ASC)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:275
+msgid "Episodes Count Per Season"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:261
+msgid "Episodes Grid Columns (Desktop)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:94
+msgid "Episodes Sorting Order"
+msgstr ""
+
+#: inc/template-functions.php:392
+msgid "Error 404"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:291
+msgid "Everyone"
+msgstr ""
+
+#: inc/menu-icons.php:314
+msgid "Examples: fa-solid fa-film, fa-regular fa-user, fa-thin fa-house"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:484
+msgid "Exclude (term IDs or slugs)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:89
+msgid "Exclude Pages"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:826
+msgid "Exit Fullscreen"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:840
+msgid "Explore / Discover"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1074
+msgid "External Website"
+msgstr ""
+
+#: inc/mega-menu.php:175
+msgid "Extra wide (1280px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:162
+msgid "Facebook URL"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:109
+msgid "Fade rows in as you scroll. Uses one lightweight IntersectionObserver."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:158
+msgid ""
+"Fallback when a page has no banner image. Per-page: Page title banner "
+"sidebar, else featured image."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1302
+msgid "Fantasy / Sci-Magic"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:751
+msgid "Fast Forward"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1149
+msgid "Fast Play / Energy"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1024
+msgid "Favorites / Heart"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1044
+msgid "Featured / Recommendations"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:138
+msgid "Featured Spotlight"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:631
+msgid "Filmstrip / Reel"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:920
+msgid "Filter / Sort Movies"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:126
 msgid "Filter Bar: Genre Dropdown"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:138
-msgid "Filter Bar: Year Dropdown"
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:114
+msgid "Filter Bar: Search Input"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:150
 msgid "Filter Bar: Sorting Dropdown"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:163
-msgid "Show Studio/Taxonomy Hero Banner"
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:138
+msgid "Filter Bar: Year Dropdown"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:175
-msgid "Show Studio Brand Logo"
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:215
+msgid "Fixed / Scrolled Header Background"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:101
+msgid "Fixed Header On"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:74
+msgid "Fixed left navigation (all pages)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:945
+msgid "Folder / Category"
+msgstr ""
+
+#: inc/menu-icons.php:313
+msgid "Font Awesome / thin icon class"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:25
+msgid "Footer"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:45
+msgid "Footer area fill. Supports transparency."
+msgstr ""
+
+#. %d: footer column number
+#: inc/widgets.php:27
+msgid "Footer Column %d"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:113
+msgid "Footer Margin"
+msgstr ""
+
+#: inc/theme-setup.php:50 inc/templates/footer/style-two/default.php:50
+#: inc/templates/footer/style-one/default.php:50
+msgid "Footer Menu"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:126
+msgid "Footer Padding"
+msgstr ""
+
+#. %d: footer column number
+#: inc/widgets.php:31
+msgid "Footer widget area column %d."
+msgstr ""
+
+#: inc/mega-menu.php:213
+msgid ""
+"For items nested under a mega menu parent. Styles this link as a column "
+"title."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1238
+msgid "Free Trial / Gift Code"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:45
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:105
+msgid "Front Page"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:28
+msgid "Front Page (Homepage Builder)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:76
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:75
+msgid "Full Width"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:855
+msgid "Full width"
+msgstr ""
+
+#: inc/styles/class-hello-movieengine-style-registry.php:32
+msgid ""
+"Full-width home rows and streaming-style sections (themoviestime-style)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:821
+msgid "Fullscreen / Theater"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:68
+msgid "Fullwidth"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:153
+msgid "Fullwidth Cinema"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:855
+msgid "Gallery Layout"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:375
+msgid "Gap between items (px)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:28
+msgid "GENERAL"
+msgstr ""
+
+#: inc/customizer/class-hello-movieengine-customizer.php:61
+msgid "General Options"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:38
+msgid "General Settings"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1144
+msgid "Genre Bar Settings"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:37
+msgid "Genre Category Bar"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:751
+msgid "Genre Slug"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:931
+msgid "Genre Slug (optional)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:339
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:66
+msgid "Genres"
+msgstr ""
+
+#: inc/menu-icons.php:294
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:357
+msgid "Genres & Moods"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:870
+msgid "Genres / Tags"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:52
+msgid "Global Left Navigation"
+msgstr ""
+
+#: inc/templates/navigation/style-two/side-rail.php:34
+msgid "Global navigation"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:139
+msgid "Global website colors and branding palette for your theme."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1114
+msgid "Grid"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1152
+msgid "Grid Cards"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:191
@@ -562,424 +1310,76 @@ msgstr ""
 msgid "Grid Columns: Laptop (992px - 1199px)"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:219
-msgid "Grid Columns: Tablet (768px - 991px)"
-msgstr ""
-
 #: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:233
 msgid "Grid Columns: Mobile (<768px)"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:37
-msgid "Video Player Settings"
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:219
+msgid "Grid Columns: Tablet (768px - 991px)"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:38
-msgid ""
-"Configure playback behavior, ambient glow lighting, and server switching."
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:82
+msgid "Grid View"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:60
-msgid "Autoplay Video on Page Load"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:61
-msgid "Note: Most modern browsers require muted audio for autoplay."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:74
-msgid "Ambient Glow Lighting"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:75
-msgid ""
-"Creates an immersive colored glow effect behind the video player matching "
-"the video scene."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:88
-msgid "Show Server Switcher Pills"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:89
-msgid "Allows users to switch between multiple streaming sources/mirrors."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:102
-msgid "Default Video Quality"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:106
-msgid "Auto (Recommended)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:122
-msgid "Video Preload Strategy"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:126
-msgid "Metadata Only (Fast)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:127
-msgid "Auto Preload Video"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-player-section.php:128
-msgid "None (Save Bandwidth)"
+#: inc/mega-menu-blocks.php:134
+msgid "HD"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-header-section.php:25
 msgid "Header"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:43
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:655
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:688
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:737
-msgid "Layout"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:54
-msgid "Header Style"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:55
-msgid ""
-"Transparent uses a fixed overlay on selected pages. Solid is always a normal "
-"header."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:58
-msgid "Solid"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:59
-msgid "Transparent"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:70
-msgid "Header Width"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:71
-msgid ""
-"Boxed keeps the logo and menu inside a max width. Full Width spans the "
-"screen with side padding only."
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:203
+msgid "Header Background (Default)"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-header-section.php:85
 msgid "Header Max Width (px)"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:86
-msgid ""
-"Used when Header Width is Boxed. Set 0 to match Layout → Container Width."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:101
-msgid "Fixed Header On"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:102
-msgid ""
-"Choose where the header is fixed (overlay). Unselected pages use a normal "
-"solid header."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:106
-msgid "Single Movie"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:107
-msgid "Single Series"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:108
-msgid "Single Episode"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:111
-msgid "Pages"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:127
-msgid ""
-"Choose specific pages for the fixed header. These are in addition to the "
-"locations above."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:138
-msgid "Show Search"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:149
-msgid "Show User Menu"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:160
-msgid "Bottom Border"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:161
-msgid "Show primary-color border at the bottom of the header."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:170
-msgid "Spacing"
-msgstr ""
-
 #: inc/customizer/sections/class-hello-movieengine-header-section.php:183
 msgid "Header Padding"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:203
-msgid "Header Background"
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:54
+msgid "Header Style"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:204
-msgid "Applies to both solid and transparent (scrolled) headers."
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:70
+msgid "Header Width"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:37
-msgid "TV Series & Episodes"
+#: inc/class-hello-movieengine-bottom-nav.php:771
+msgid "Headphones"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:38
-msgid ""
-"Manage season tabs, episode grids, and recommendation rows for web series "
-"and TV shows."
+#. Name of the theme
+msgid "Hello MovieEngine"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:64
-msgid "Show Seasons & Episodes"
+#: inc/class-hello-movieengine-bottom-nav.php:1164
+msgid "Help / FAQ"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:77
-msgid "Seasons Layout"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:81
-msgid "Tabs View"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:82
-#: inc/class-hello-movieengine-bottom-nav.php:861
-msgid "List View"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:94
-msgid "Episodes Sorting Order"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:98
-msgid "Latest First (DESC)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:99
-msgid "Episode 1 First (ASC)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:111
-msgid "Series Like Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:123
-msgid "Series Watchlist Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:135
-msgid "Series Share Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:148
-msgid "Single Episode Page Layout"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:152
-msgid "Player with Sidebar"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:153
-msgid "Fullwidth Cinema"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:164
-msgid "Show Episode Views Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:176
-msgid "Show Episode Comments"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:189
-msgid "Show Series Cast Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:201
-msgid "Show Trending Series Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:213
-msgid "Show New Series Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:230
-msgid "Series Hero Backdrop Opacity"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:231
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:312
-msgid "0 = Transparent, 1 = Black"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:246
-msgid "Episodes Grid Columns (Desktop)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:260
-msgid "Episodes Count Per Season"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-colors-section.php:25
-msgid "Colors"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-colors-section.php:34
-msgid "Brand"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-colors-section.php:45
-msgid "Primary Color"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:40
-#: inc/styles/class-hello-movieengine-style-registry.php:31
-msgid "OTT Feed (Style Two)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:41
-msgid ""
-"Style Two is a full-site OTT streaming look (home, Movies/Series pages, "
-"singles, account). The left rail is global. Row, card, and hero options "
-"apply across those pages."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:52
-msgid "Global Left Navigation"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:74
-msgid "Fixed left navigation (all pages)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:75
-msgid ""
-"Uses Appearance → Menus (Primary Menu by default). If no menu is assigned, "
-"falls back to Mobile Bottom Navigation items."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:88
-msgid "Show logo in left rail"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:101
-msgid "Custom rail logo / icon mark"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:102
-msgid ""
-"Upload a compact square/monogram logo or icon for the left rail. If empty, "
-"falls back to the default site logo."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:115
-msgid "Show default top header on specific pages"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:116
-msgid ""
-"Selected pages will disable the left rail and display the classic top header/"
-"menu instead (e.g. Blog, Contact, etc.)."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:136
-msgid "Menu location for left rail"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:151
-msgid "Always show menu labels"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:152
-msgid "Off = icons only until you hover the left bar (recommended)."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:165
-msgid "Rail logo height (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:179
-msgid "Rail width on large screens (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:193
-msgid "Icon column width (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:194
-msgid "How far content is inset. Labels expand over the hero on hover."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:208
-msgid "Left scrim width — layer 1 (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:222
-msgid "Left scrim width — layer 2 on hover (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:236
-msgid "Rows & Cards"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:257
-msgid "Top 10 row styling"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:258
-msgid ""
-"Adds large rank numbers on rows that use the top-10 CSS class (add "
-"custom_class on library shortcodes)."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:270
-msgid "Studio chip bar styling"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:271
-msgid ""
-"Styles [movie_engine_studios] / taxonomy chip rows wherever they appear."
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:284
-msgid "Space between rows (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:298
-msgid "Row side padding (px)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:312
-msgid "Section title size (rem)"
-msgstr ""
-
-#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:326
-msgid "Minimum card width in sliders (px)"
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:326
+msgid "Hero Backdrop Overlay Opacity"
 msgstr ""
 
 #: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:340
 msgid "Hero Banner"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:841
+msgid "Hero Banner Style"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:32
+msgid "Hero Billboard / Banner"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:872
+msgid "Hero Height (vh or px)"
 msgstr ""
 
 #: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:352
@@ -990,969 +1390,286 @@ msgstr ""
 msgid "Hero overlay color"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:23
-msgid "Site Style"
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:310
+msgid "Hero section height (vh)"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:24
-msgid ""
-"Choose which design pack loads. Only the selected style's CSS, templates, "
-"and Movie Engine overrides are used."
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:838
+msgid "Hero Style & Layout"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:30
-msgid "Style One (Classic Cinema)"
+#: inc/class-hello-movieengine-bottom-nav.php:965
+msgid "Hide / Unseen"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:34
-msgid "Style Two (OTT Streaming)"
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:101
+msgid "Hide footer on front page"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:46
-msgid "Design Pack Selection"
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:89
+msgid "Hide page title on front page"
 msgstr ""
 
-#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:47
-msgid ""
-"Select your site layout style. Style Two enables the global OTT left "
-"navigation and cinema features."
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:90
+msgid "Hides the default page heading bar on the homepage."
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:26
-msgid "Mobile Bottom Navigation"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:27
-msgid ""
-"Menu items here power Style One mobile bottom navigation and Style Two fixed "
-"left navigation on all pages."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:38
-msgid "General Settings"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:49
-msgid "Enable Bottom Navigation"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:50
-msgid "Display the fixed bottom navigation bar."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:61
-msgid "Display On"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:62
-msgid "Choose screen sizes where navigation should be visible."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:65
-msgid "Mobile (≤ 767px)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:66
-msgid "Mobile + Tablet"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:77
-msgid "Show Text Labels"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:78
-msgid "Display text labels underneath item icons."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:89
-msgid "Exclude Pages"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:90
-msgid "Select pages where bottom navigation should be hidden."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:101
-msgid "Navigation Items"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:112
-msgid "Menu Items (3–5 recommended)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:113
-msgid ""
-"Drag items to reorder. Expand an item to configure type, label, icon, and "
-"visibility."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:124
-msgid "Colors & Styling"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:135
-msgid "Bar Background Color"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:146
-msgid "Top Border Color"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:157
-msgid "Icon Color (Default)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:168
-msgid "Label Text Color (Default)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:179
-msgid "Active & Accent Color"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:180
-msgid "Color used for active item icon, label, and indicator dot."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:37
-msgid "Single Movie (Watch Page)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:38
-msgid ""
-"Control watch page layout, action buttons, and recommendation rows for "
-"single movies."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:64
-msgid "Single Movie Layout"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:68
-msgid "Fullwidth"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:69
-msgid "Inline Cinema"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:81
-msgid "Like Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:93
-msgid "Watchlist Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:105
-msgid "Playlist Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:117
-msgid "Share Button"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:130
-msgid "Show Title in Content"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:142
-msgid "Enable Comments / Reviews"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:159
-msgid "Show Cast Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:166
-msgid "Cast"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:171
-msgid "Cast Row Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:185
-msgid "Show Trending Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:192
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:296
-#: inc/templates/movie-engine/style-two/single-movie/section-trending.php:19
-msgid "Trending Now"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:197
-msgid "Trending Row Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:211
-msgid "Show New Releases Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:218
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:118
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:297
-#: inc/templates/movie-engine/style-two/single-movie/section-new-releases.php:18
-msgid "New Releases"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:223
-msgid "New Releases Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:237
-msgid "Show Upcoming Movies Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:244
-msgid "Upcoming Movies"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:249
-msgid "Upcoming Movies Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:263
-msgid "Show Related Movies Row"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:270
-msgid "Related Movies"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:275
-msgid "Related Movies Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:288
-msgid "Related Movies Logic"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:292
-msgid "By Same Genre"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:293
-msgid "By Same Tag"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:294
-msgid "Random Movies"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:311
-msgid "Hero Backdrop Overlay Opacity"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:327
-msgid "Cast Items Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:341
-msgid "Trending Items Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:355
-msgid "New Releases Items Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:369
-msgid "Upcoming Items Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:383
-msgid "Related Movies Count"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:20
-msgid "404 Page"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:21
-msgid "Customize the \"Page Not Found\" error page."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:32
-msgid "Title"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:33
-msgid "Leave blank for default: \"Page Not Found\"."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:45
-msgid "Description"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:46
-msgid "Leave blank for the default message."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:58
-msgid "Show Search Form"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:69
-msgid "Show Back to Home Button"
+#: inc/class-hello-movieengine-bottom-nav.php:268
+#: inc/class-hello-movieengine-bottom-nav.php:621
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:60
+msgid "Home"
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-404-section.php:80
 msgid "Home Button Text"
 msgstr ""
 
-#: inc/customizer/sections/class-hello-movieengine-404-section.php:81
-msgid "Leave blank for default: \"Back to Home\"."
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:55
+msgid "Homepage Content Source"
 msgstr ""
 
-#: inc/customizer/sanitize.php:145
-#, php-format
-msgid "&copy; %1$s %2$s. All rights reserved."
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:73
+msgid "Homepage Section Manager"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:32
-msgid "Hero Billboard / Banner"
+#: inc/class-hello-movieengine-bottom-nav.php:1277
+msgid "Horror / Paranormal"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:33
-msgid "Movie / Series Carousel (Slider)"
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:194
+msgid "How far content is inset. Labels expand over the hero on hover."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:34
-msgid "Top 10 (Rank Numbers)"
+#. URI of the theme
+#. Author URI of the theme
+msgid "https://movieengine.pro/"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:35
-msgid "Cast & Stars (Celebrities)"
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:62
+msgid "Hybrid"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:36
-msgid "Studio / Brand Chips"
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:157
+msgid "Icon Color (Default)"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:37
-msgid "Genre Category Bar"
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:193
+msgid "Icon column width (px)"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:38
-msgid "Continue Watching (User History)"
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:60
+msgid "Image Height"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:39
-msgid "Release Years Filter"
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:81
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:169
+msgid "Image Overlay Color"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:40
-msgid "Interactive Live Search Bar"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:41
-msgid "Page Content (From Editor)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:42
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:773
-msgid "Custom Shortcode"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:57
-msgid "Featured Spotlight"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:76
-msgid "Popular Studios"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:85
-msgid "Trending Movies"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:97
-msgid "Top 10 in Movies Today"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:106
-msgid "Trending TV Shows"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:130
-msgid "Coming Soon to Theaters"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:249
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:216
-msgid "Drag to reorder"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:252
-msgid "Toggle Visibility"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:260
-msgid "Configure section"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:263
-msgid "Remove section"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:271
-msgid "Section Type"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:282
-msgid "Section Title / Heading"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:283
-msgid "e.g. Trending Now"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:290
-msgid "Content Query & Filters"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:294
-msgid "Content Query Source"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:298
-msgid "Upcoming Releases"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:299
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:490
-msgid "Most Popular"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:300
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:491
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:116
-msgid "Top Rated"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:306
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:496
-msgid "Post Type"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:308
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:499
-msgid "Movies Only"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:309
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:500
-msgid "TV Series Only"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:310
-msgid "Both Movies & TV Series"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:315
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:479
-msgid "Specific Post IDs (optional)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:316
-msgid "e.g. 101, 204, 315 (leave blank for dynamic query)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:322
-msgid "Genre Slug"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:326
-msgid "Year"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:330
-msgid "Language"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:337
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:610
-msgid "Order By"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:339
-msgid "Release Date"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:340
-msgid "Views Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:341
-msgid "Title (Alphabetical)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:342
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:614
-msgid "Random"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:346
-msgid "Sort Direction"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:348
-msgid "Descending (High to Low)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:349
-msgid "Ascending (Low to High)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:355
-msgid "Layout & Display"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:359
-msgid "Items Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:363
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:662
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:723
-msgid "Columns (Desktop)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:372
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:658
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:691
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:740
-msgid "Slider Carousel"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:379
-msgid "Show \"View All\" link"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:385
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:516
-msgid "Slider & Carousel Options"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:391
-msgid "Auto-slide carousel"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:395
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:526
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:641
-msgid "Speed (ms)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:404
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:535
-msgid "Infinite Loop"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:410
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:541
-msgid "Pause on Hover"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:418
-msgid "Show Dot Indicators"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:423
-msgid "Card Badges & Meta"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:429
-msgid "Rating Badge"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:435
-msgid "Release Year"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:441
-msgid "Quality (4K/HD)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:452
-msgid "Hero Style & Layout"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:455
-msgid "Hero Banner Style"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:457
-msgid "Style 1 — Classic Fullwidth Billboard"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:458
-msgid "Style 2 — Bottom Thumbnail Slider"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:459
-msgid "Style 3 — Compact Thumbnail Strip"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:460
-msgid "Style 4 — Cinema Poster Cards"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:461
-msgid "Style 5 — Arc / Curved Thumbnails Rail"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:467
-msgid "Slides Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:471
-msgid "Hero Height (vh or px)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:476
-msgid "Content Source & Query"
+#: inc/class-hello-movieengine-bottom-nav.php:1253
+msgid "Inbox / Contact"
 msgstr ""
 
 #: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:480
-msgid "e.g. 101, 204, 315 (leave blank for preset)"
+msgid "Include only (term IDs or slugs)"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:481
-msgid "Overrides preset below when entered."
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:427
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:959
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1086
+msgid "Infinite Loop"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:486
-msgid "Preset Source"
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:69
+msgid "Inline Cinema"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:488
-msgid "Trending Spotlight"
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:127
+msgid "Inner space inside the footer wrapper (outside widget columns)."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:489
-msgid "Latest Releases"
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:164
+msgid "Instagram URL"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:492
-msgid "Upcoming"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:498
-msgid "Both"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:507
-msgid "Genre Slug (optional)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:511
-msgid "Year (optional)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:522
-msgid "Enable Autoplay"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:550
-msgid "Prev/Next Arrows"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:556
-msgid "Dot Indicators"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:561
-msgid "Action Buttons & Badges"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:567
-msgid "Show Trailer Button"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:573
-msgid "Show Watchlist Button"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:582
-msgid "Show IMDb Rating"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:588
-msgid "Show Synopsis Text"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:598
-msgid "Cast & Stars Query"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:601
-msgid "Department / Role"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:603
-msgid "All Roles (Actors, Directors, etc.)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:604
-msgid "Acting (Actors)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:605
-msgid "Directing (Directors)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:606
-msgid "Writing (Writers)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:612
-msgid "Name (A to Z)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:613
-msgid "Recently Added"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:619
-msgid "Stars Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:623
-#: inc/mega-menu-blocks.php:488
-msgid "Columns"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:630
-msgid "Enable Horizontal Slider Carousel"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:637
-msgid "Auto-slide"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:651
-msgid "Studio Display & Layout"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:657
-msgid "Grid"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:668
-msgid "Max Studios Limit"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:674
-msgid "Show Name Text"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:684
-msgid "Genre Bar Settings"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:690
-msgid "Pill Buttons"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:692
-msgid "Grid Cards"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:696
-msgid "Max Genres Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:703
-msgid "Show Title Counts (e.g. Action (42))"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:712
-msgid "Continue Watching Settings"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:715
+#: template-parts/content-none.php:33
 msgid ""
-"Shows unfinished movies/episodes with progress bar for logged-in users. "
-"Automatically hidden if user is a guest or history is empty."
+"It seems we can't find what you're looking for. Perhaps searching can help."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:719
-msgid "Max History Items"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:733
-msgid "Release Years Settings"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:739
-msgid "Pills (Buttons)"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:744
-msgid "Years Count"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:754
-msgid "Live Search Bar Settings"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:757
-msgid "Search Input Placeholder"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:758
-msgid "Search movies & TV series..."
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:763
-msgid "Show Search Icon"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:783
-msgid ""
-"This block will render any text, Gutenberg blocks, or Elementor content "
-"written inside your homepage editor."
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:793
-msgid "Add Section Row"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:795
-msgid "Reset to standard OTT feed layout"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:796
-msgid "Reset Default"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:46
-msgid "Search pages…"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:58
-msgid "No pages found."
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:64
-#, php-format
-msgid "%d selected"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:28
-msgid "GENERAL"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:31
-msgid "DESIGN"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:59
-msgid "Top"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:61
-msgid "Bottom"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:69
-msgid "Link / Unlink values"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:60
-#: inc/class-hello-movieengine-bottom-nav.php:264
-#: inc/class-hello-movieengine-bottom-nav.php:617
-msgid "Home"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:62
-#: inc/class-hello-movieengine-bottom-nav.php:287 inc/mega-menu-blocks.php:270
-#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:33
-msgid "Series"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:63
-#: inc/class-hello-movieengine-bottom-nav.php:303
-#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:130
-msgid "Watchlist"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:64
-#: inc/class-hello-movieengine-bottom-nav.php:316
-msgid "Account"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:66
-#: inc/class-hello-movieengine-bottom-nav.php:335
-msgid "Genres"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:67
-msgid "Subscription"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:68
-msgid "Custom Link"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:139
-msgid "Default Icon"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:224
-msgid "Edit item"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:227
-msgid "Remove item"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:235
-msgid "Item Type"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:246
-msgid "Custom Label"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:247
-msgid "Default is based on type"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:466
+msgid "Item count"
 msgstr ""
 
 #: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:252
 msgid "Item Icon"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:254
-#: inc/menu-icons.php:89
-msgid "Click to change icon"
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:235
+msgid "Item Type"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:263
-#: inc/menu-icons.php:98
-msgid "Choose Icon…"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:788
+msgid "Items Count"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:272
-msgid "Page Override (Optional)"
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:168
+msgid "Label Text Color (Default)"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:274
-msgid "— Use Default Resolution —"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:492
+msgid "Landscape"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:284
-msgid "Custom URL (Optional)"
+#: inc/mega-menu-blocks.php:505
+msgid "Landscape (title on poster)"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:285
-msgid "or /custom-link"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:759
+msgid "Language"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:291
-msgid "Everyone"
+#: inc/customizer/class-hello-movieengine-customizer.php:177
+msgid "Laptop"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:480
+msgid "Latest"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:98
+msgid "Latest First (DESC)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:898
+msgid "Latest Releases"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:43
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1112
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1148
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1218
+msgid "Layout"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:784
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1048
+msgid "Layout & Display"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:249
+msgid "Layout & Style Tokens"
+msgstr ""
+
+#. %s: post title
+#: inc/template-tags.php:58
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:388
+msgid "Leave blank for default archive"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:81
+msgid "Leave blank for default: \"Back to Home\"."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:33
+msgid "Leave blank for default: \"Page Not Found\"."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:46
+msgid "Leave blank for the default message."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:113
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:62
+msgid "Left"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:208
+msgid "Left scrim width — layer 1 (px)"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:222
+msgid "Left scrim width — layer 2 on hover (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:126
+msgid "Left Sidebar"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:975
+msgid "Light Mode / Day"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1034
+msgid "Like / Thumbs Up"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:81
+msgid "Like Button"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:93
+msgid ""
+"Line above the footer. Leave empty to use the global border color from "
+"Colors."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:354
+msgid "Link"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:69
+msgid "Link / Unlink values"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:379
+msgid "Link column (default)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:699
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:886
+msgid "List data source"
+msgstr ""
+
+#: inc/template-tags.php:46
+msgctxt "list item separator"
+msgid ", "
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:865
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:81
+msgid "List View"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:701
+msgid "Live Broadcast / Stream"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1104
+msgid "Live Chat"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:890
+msgid "Location / Regions"
+msgstr ""
+
+#: inc/templates/header/style-two/solid.php:74
+#: inc/templates/header/style-two/transparent.php:75
+#: inc/templates/header/style-one/solid.php:74
+#: inc/templates/header/style-one/transparent.php:75
+msgid "Log In"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1179
+msgid "Log In / Sign In"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1184
+msgid "Log Out"
 msgstr ""
 
 #: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:292
@@ -1963,868 +1680,56 @@ msgstr ""
 msgid "Logged Out Only"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:300
-msgid "Enable this menu item"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:489
+msgid "Logo / card aspect ratio"
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:307
-msgid "Move Up"
+#: inc/widgets.php:17
+msgid "Main sidebar widget area."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:311
-msgid "Move Down"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:315
-msgid "Remove Item"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:326
-msgid "Add Menu Item"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:339
-#: inc/menu-icons.php:276
-msgid "Select Icon"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:340
-#: inc/menu-icons.php:277
-#, php-format
-msgid "%d icons"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:342
-#: inc/menu-icons.php:279
-msgid "Close"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:348
-msgid "Search modern streaming, media, watchlist & UI icons..."
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:352
-#: inc/menu-icons.php:289
-#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:23
-msgid "All"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:353
-#: inc/menu-icons.php:290
-msgid "Streaming & Cinema"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:354
-#: inc/menu-icons.php:291
-msgid "Navigation"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:355
-#: inc/menu-icons.php:292
-msgid "Watchlist & Actions"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:356
-#: inc/menu-icons.php:293
-msgid "User & Account"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:357
-#: inc/menu-icons.php:294
-msgid "Genres & Moods"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:358
-msgid "Custom Class"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:378
-msgid "Use Custom Icon Class"
-msgstr ""
-
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:379
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:38
 msgid ""
-"Enter any FontAwesome 6 class name (e.g. fa-solid fa-sparkles, fa-regular fa-"
-"bell) or custom class:"
+"Manage season tabs, episode grids, and recommendation rows for web series "
+"and TV shows."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:382
-msgid "Set Custom Icon"
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:55
+msgid "Master switch. Off = no motion.css / motion.js loaded (best for speed)."
 msgstr ""
 
-#: inc/customizer/controls/class-hello-movieengine-alpha-color-control.php:72
-msgid "Opacity"
+#: inc/mega-menu.php:176
+msgid "Match hero / content column"
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:316
-msgid "Sign In"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1156
+msgid "Max Genres Count"
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:342
-msgid "Subscribe"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1188
+msgid "Max History Items"
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:350
-msgid "Link"
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1125
+msgid "Max Studios Limit"
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:622
-msgid "Movies / Film"
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:50
+msgid ""
+"Max width of the main content area and the boxed header (unless Header → "
+"Header Max Width is set)."
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:627
-msgid "Filmstrip / Reel"
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:266
+msgid "Maximum width for the main content container."
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:632
-msgid "Series / TV"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:637
-msgid "Retro TV / Shows"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:642
-msgid "Play"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:647
-msgid "Play Circle"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:652
-msgid "Pause"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:657
-msgid "Pause Circle"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:662
-msgid "Clapperboard"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:667
-msgid "Cinema Ticket"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:672
-msgid "Popcorn / Snacks"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:677
-msgid "Video Camera"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:682
-msgid "Video Off"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:687
-msgid "Camera / Photos"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:692
-msgid "Projector / Cinema"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:697
-msgid "Live Broadcast / Stream"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:702
-msgid "Chromecast / Cast"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:707
-msgid "AirPlay"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:712
-msgid "Screen Share"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:717
-msgid "Monitor / Display"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:722
-msgid "Mobile Phone"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:727
-msgid "Tablet"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:732
-msgid "Subtitles / CC"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:737
-msgid "Disc / CD / DVD"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:742
-msgid "Rewind (10s)"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:747
-msgid "Fast Forward"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:752
-msgid "Previous Track"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:757
-msgid "Next Episode"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:762
-msgid "Repeat / Loop"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:767
-msgid "Headphones"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:772
-msgid "Volume Low"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:777
-msgid "Volume Medium"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:782
-msgid "Volume High"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:787
-msgid "Mute Audio"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:792
-msgid "Microphone"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:797
-msgid "Music / OST"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:802
-msgid "Oscars / Award"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:807
-msgid "Trophy / Winner"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:812
+#: inc/class-hello-movieengine-bottom-nav.php:816
 msgid "Medal"
 msgstr ""
 
-#: inc/class-hello-movieengine-bottom-nav.php:817
-msgid "Fullscreen / Theater"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:822
-msgid "Exit Fullscreen"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:836
-msgid "Explore / Discover"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:841
-msgid "Trending / Hot"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:846
-msgid "Browse / Grid"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:851
-msgid "Gallery Layout"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:856
-msgid "Portal Layout"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:866
-msgid "Genres / Tags"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:871
-msgid "Single Tag / Category"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:876
-msgid "Collections / Library"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:881
-msgid "World / International"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:886
-msgid "Location / Regions"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:891
-msgid "Navigate / Quick Jump"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:896
-msgid "Top Charts / Popular"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:901
-msgid "Trending Down"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:906
-msgid "Rankings / Stats"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:911
-msgid "Activity / Live Feed"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:916
-msgid "Filter / Sort Movies"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:921
-msgid "Adjust / Advanced Filters"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:926
-msgid "Release Schedule"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:931
-msgid "Watch History / Clock"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:936
-msgid "Recently Viewed"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:941
-msgid "Folder / Category"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:946
-msgid "Archive / Past Seasons"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:951
-msgid "Box Office / Bundles"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:956
-msgid "Watch / Views"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:961
-msgid "Hide / Unseen"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:966
-msgid "Dark Mode / Night"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:971
-msgid "Light Mode / Day"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:980
-msgid "Watchlist (+)"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:985
-msgid "Bookmark / Saved"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:990
-msgid "Already Watched"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:995
-msgid "Plus (+)"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1000
-msgid "Add to Queue"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1005
-msgid "Minus (-)"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1010
-msgid "Checkmark"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1015
-msgid "Completed / Done"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1020
-msgid "Favorites / Heart"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1025
-msgid "Top Rated / Star"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1030
-msgid "Like / Thumbs Up"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1035
-msgid "Dislike"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1040
-msgid "Featured / Recommendations"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1045
-msgid "Offline Downloads"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1050
-msgid "Cloud Download"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1055
-msgid "Upload Video"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1060
-msgid "Share Movie"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1065
-msgid "Trailer Link"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1070
-msgid "External Website"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1075
-msgid "Surprise Me / Random"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1080
-msgid "Refresh / Reload"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1085
-msgid "Remove / Clear"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1090
-msgid "Write Review / Edit"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1095
-msgid "Discussion / Comments"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1100
-msgid "Live Chat"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1105
-msgid "Send / Direct"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1110
-msgid "Notifications / Alerts"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1115
-msgid "Mute Notifications"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1120
-msgid "Security / Parental Control"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1125
-msgid "Verified / Safe Stream"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1130
-msgid "Private / Premium Lock"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1135
-msgid "Unlocked Access"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1140
-msgid "API Key / Access Code"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1145
-msgid "Fast Play / Energy"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1150
-msgid "Power / Sleep"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1155
-msgid "Settings / Preferences"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1160
-msgid "Help / FAQ"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1165
-msgid "Movie Info / Details"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1170
-msgid "Notice / Warning"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1175
-msgid "Log In / Sign In"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1180
-msgid "Log Out"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1189
-msgid "Account / Profile"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1194
-msgid "Register / Add Profile"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1199
-msgid "Verified Member"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1204
-msgid "Profile Settings"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1209
-msgid "Community / Friends"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1214
-msgid "VIP / Premium Subscription"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1219
-msgid "Diamond / Exclusive"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1224
-msgid "Membership / Billing"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1229
-msgid "Wallet / Balance"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1234
-msgid "Free Trial / Gift Code"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1239
-msgid "Store / Merch"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1244
-msgid "Official Badge"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1249
-msgid "Inbox / Contact"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1254
-msgid "Social Handle"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1259
-msgid "Support Hotline"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1268
-msgid "Action & Adventure"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1273
-msgid "Horror / Paranormal"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1278
-msgid "Crime / Mystery / Thriller"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1283
-msgid "Comedy / Feel Good"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1288
-msgid "Drama / Emotional"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1293
-msgid "Romance / Passion"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1298
-msgid "Fantasy / Sci-Magic"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1303
-msgid "Sci-Fi / Space Exploration"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1308
-msgid "War / Military / Sniper"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1313
-msgid "Documentary / Biography"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1318
-msgid "Educational / Academy"
-msgstr ""
-
-#: inc/class-hello-movieengine-bottom-nav.php:1323
-msgid "Sports / Fitness"
-msgstr ""
-
-#: inc/styles/class-hello-movieengine-style-registry.php:27
-msgid "Classic (Style One)"
-msgstr ""
-
-#: inc/styles/class-hello-movieengine-style-registry.php:28
-msgid "Default Hello MovieEngine layout and spacing."
-msgstr ""
-
-#: inc/styles/class-hello-movieengine-style-registry.php:32
-msgid ""
-"Full-width home rows and streaming-style sections (themoviestime-style)."
-msgstr ""
-
-#: inc/mega-menu-blocks.php:134
-msgid "HD"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:236
-#, php-format
-msgid "Browse All %s"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:237
-msgid "Titles"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:256
-msgid "Trending"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:270
-msgid "Movie"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:277
-#: inc/templates/movie-engine/style-two/single-movie/section-upcoming.php:53
-#: inc/templates/movie-engine/style-two/single-movie/section-trending.php:58
-#: inc/templates/movie-engine/style-two/single-movie/section-new-releases.php:53
-#: inc/templates/movie-engine/style-two/global/related.php:54
-msgid "View All"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:320
-msgid "No titles found. Publish movies or series with Cine Movie Engine."
-msgstr ""
-
-#: inc/mega-menu-blocks.php:373
-msgid "Mega panel block"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:379
-msgid "Link column (default)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:380
-msgid "Promo banner"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:381
-msgid "Movie / series row"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:385
-msgid ""
-"Reference layout: Promo banner (left) + link columns (top), Trending row "
-"full width at the bottom. Put Movie row last."
-msgstr ""
-
-#: inc/mega-menu-blocks.php:392
-msgid "Banner eyebrow (e.g. TV SERIES)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:399
-msgid "Optional — defaults to parent menu title"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:406
-msgid "Banner width (px)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:420
-msgid "Banner height (px)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:430
-msgid "Auto"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:435
-msgid ""
-"Width 120–560. Height 160–800, or leave height empty to stretch with the "
-"panel."
-msgstr ""
-
-#: inc/mega-menu-blocks.php:440
-msgid "Banner description"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:461
-msgid "Banner image"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:462
-msgid "Remove"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:469
-#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:53
-msgid "Content type"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:478
-msgid "Source"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:480
-msgid "Latest"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:481
-msgid "Most viewed"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:482
-msgid "Top rated"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:494 inc/mega-menu.php:156
-#, php-format
-msgid "%d column"
-msgid_plural "%d columns"
-msgstr[0] ""
-msgstr[1] ""
-
-#: inc/mega-menu-blocks.php:503
-msgid "Card style"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:505
-msgid "Landscape (title on poster)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:506
-msgid "Poster card (quality, play, rating)"
-msgstr ""
-
-#: inc/mega-menu-blocks.php:510
-msgid ""
-"Poster card matches the library movie card: quality badge, play icon, "
-"rating, year."
-msgstr ""
-
-#: inc/mega-menu-blocks.php:515
-msgid "Number of posters"
-msgstr ""
-
-#: inc/menu-icons.php:78
-msgid "Menu icon"
-msgstr ""
-
-#: inc/menu-icons.php:84
-msgid "Side rail icon"
-msgstr ""
-
-#: inc/menu-icons.php:86
-msgid ""
-"Style Two left rail. Pick a thin line SVG, Font Awesome / FA Thin class, or "
-"upload custom SVG."
-msgstr ""
-
-#: inc/menu-icons.php:285
-msgid "Search icons…"
-msgstr ""
-
-#: inc/menu-icons.php:295
-msgid "Custom / Upload"
-msgstr ""
-
-#: inc/menu-icons.php:313
-msgid "Font Awesome / thin icon class"
-msgstr ""
-
-#: inc/menu-icons.php:314
-msgid "Examples: fa-solid fa-film, fa-regular fa-user, fa-thin fa-house"
-msgstr ""
-
-#: inc/menu-icons.php:317
-msgid "Set Icon Class"
-msgstr ""
-
-#: inc/menu-icons.php:320
-msgid "Upload custom SVG"
-msgstr ""
-
-#: inc/menu-icons.php:321
-msgid "Select an SVG from the Media Library or paste SVG markup below."
-msgstr ""
-
-#: inc/menu-icons.php:323
-msgid "Upload SVG…"
-msgstr ""
-
-#: inc/menu-icons.php:327
-msgid "Set Custom SVG"
-msgstr ""
-
-#: inc/mega-menu.php:138
-msgid "Enable Mega Menu"
-msgstr ""
-
-#: inc/mega-menu.php:141
-msgid ""
-"Top-level items only. Turns the submenu into a multi-column panel on desktop."
+#: inc/mega-menu.php:210
+msgid "Mega column heading"
 msgstr ""
 
 #: inc/mega-menu.php:147
@@ -2835,363 +1740,33 @@ msgstr ""
 msgid "Mega menu container width"
 msgstr ""
 
-#: inc/mega-menu.php:172
-msgid "Compact (640px)"
+#: inc/mega-menu-blocks.php:373
+msgid "Mega panel block"
 msgstr ""
 
-#: inc/mega-menu.php:173
-msgid "Default (860px)"
+#: inc/class-hello-movieengine-bottom-nav.php:1228
+msgid "Membership / Billing"
 msgstr ""
 
-#: inc/mega-menu.php:174
-msgid "Wide (1080px)"
-msgstr ""
-
-#: inc/mega-menu.php:175
-msgid "Extra wide (1280px)"
-msgstr ""
-
-#: inc/mega-menu.php:176
-msgid "Match hero / content column"
-msgstr ""
-
-#: inc/mega-menu.php:177
-msgid "Custom (px)"
-msgstr ""
-
-#: inc/mega-menu.php:181
-msgid ""
-"Style Two: panel overlays the hero/content column beside the side rail. "
-"Shrinks on smaller screens."
-msgstr ""
-
-#: inc/mega-menu.php:187
-msgid "Custom width (px)"
-msgstr ""
-
-#: inc/mega-menu.php:210
-msgid "Mega column heading"
-msgstr ""
-
-#: inc/mega-menu.php:213
-msgid ""
-"For items nested under a mega menu parent. Styles this link as a column "
-"title."
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/section-upcoming.php:18
-msgid "Coming Soon"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/section-cast.php:24
-msgid "Top Cast"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/section-cast.php:46
-#, php-format
-msgid "%1$s (%2$d)"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:34
-#, php-format
-msgid "%1$dh %2$dm"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:77
-msgid "Back"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:125
-msgid "Watch Now"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:40
-#, php-format
-msgid "Trending on %s"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:40
-msgid "Search TV series..."
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:41
-msgid "Search movies..."
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:60
-msgid "Submit Search"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:63
-msgid "Search Movies"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:68
-msgid "Filter by Type"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:70
-msgid "All Types"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:81
-msgid "Filter by Genre"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:83
-msgid "All Genres"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:97
-msgid "Filter by Year"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:99
-msgid "All Years"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:112
-msgid "Sort by"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:114
-msgid "Newest First"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:115
-msgid "A-Z"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:117
-msgid "Most Viewed"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:122
-msgid "Reset Filters"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:124
-msgid "Reset"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/archive/filter-bar.php:128
-msgid "Filter"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/global/related.php:14
-msgid "More Like This"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:16
-#: inc/template-functions.php:391
-msgid "TV Series Archive"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:17
-#: inc/template-functions.php:393
-msgid "Movie Archive"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:22
-#, php-format
-msgid "TV %1$sSeries%2$s"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:28
-#, php-format
-msgid "Movies %1$sArchive%2$s"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:34
-#: inc/template-functions.php:514
-msgid "Discover, search and filter from our complete TV series collection"
-msgstr ""
-
-#: inc/templates/movie-engine/style-two/browse-library.php:35
-#: inc/template-functions.php:516
-msgid "Discover, search and filter from our complete movie collection"
-msgstr ""
-
-#: inc/templates/navigation/style-two/bottom-nav.php:31
-#: inc/templates/navigation/style-one/bottom-nav.php:31
-msgid "Mobile Navigation"
-msgstr ""
-
-#: inc/templates/navigation/style-two/side-rail.php:34
-msgid "Global navigation"
-msgstr ""
-
-#: inc/templates/navigation/style-two/side-rail.php:67
-msgid "Primary"
-msgstr ""
-
-#: inc/templates/header/style-two/solid.php:64
-#: inc/templates/header/style-two/transparent.php:65
-#: inc/templates/header/style-one/solid.php:64
-#: inc/templates/header/style-one/transparent.php:65
-msgid "Close search"
-msgstr ""
-
-#: inc/templates/header/style-two/solid.php:77
-#: inc/templates/header/style-two/transparent.php:78
-#: inc/templates/header/style-one/solid.php:77
-#: inc/templates/header/style-one/transparent.php:78
-msgid "My Account"
-msgstr ""
-
-#: inc/templates/header/style-two/solid.php:81
-#: inc/templates/header/style-two/transparent.php:82
-#: inc/templates/header/style-one/solid.php:81
-#: inc/templates/header/style-one/transparent.php:82
-msgid "Log In"
-msgstr ""
-
-#: inc/templates/header/style-two/solid.php:87
-#: inc/templates/header/style-two/transparent.php:88
-#: inc/templates/header/style-one/solid.php:87
-#: inc/templates/header/style-one/transparent.php:88
+#: inc/templates/header/style-two/solid.php:80
+#: inc/templates/header/style-two/transparent.php:81
+#: inc/templates/header/style-one/solid.php:80
+#: inc/templates/header/style-one/transparent.php:81
 msgid "Menu"
 msgstr ""
 
-#: inc/github-theme-updater.php:179
-msgid "Could not rename the theme update package folder."
+#: inc/menu-icons.php:78
+msgid "Menu icon"
 msgstr ""
 
-#: inc/template-tags.php:41
-msgid ", "
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:112
+msgid "Menu Items (3–5 recommended)"
 msgstr ""
 
-#: inc/template-tags.php:46
-msgctxt "list item separator"
-msgid ", "
-msgstr ""
-
-#: inc/template-tags.php:58
-#, php-format
-msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
-msgstr ""
-
-#: inc/template-tags.php:71 template-parts/content-page.php:37
-#, php-format
-msgid "Edit <span class=\"screen-reader-text\">%s</span>"
-msgstr ""
-
-#: inc/template-functions.php:379
-msgid "Search Results"
-msgstr ""
-
-#: inc/template-functions.php:382
-msgid "Error 404"
-msgstr ""
-
-#: inc/template-functions.php:385
-msgid "Post"
-msgstr ""
-
-#: inc/template-functions.php:396
-msgid "Studios"
-msgstr ""
-
-#: inc/template-functions.php:398
-msgid "Page"
-msgstr ""
-
-#: inc/template-functions.php:404
-msgid "Category"
-msgstr ""
-
-#: inc/template-functions.php:407
-msgid "Tag"
-msgstr ""
-
-#: inc/template-functions.php:413 inc/template-functions.php:415
-msgid "Archive"
-msgstr ""
-
-#: inc/template-functions.php:523
-msgid "Browse movie and TV studios from our catalog"
-msgstr ""
-
-#: comments.php:22
-#, php-format
-msgid "One comment on &ldquo;%1$s&rdquo;"
-msgstr ""
-
-#: comments.php:28
-#, php-format
-msgctxt "comments title"
-msgid "%1$s comment on &ldquo;%2$s&rdquo;"
-msgid_plural "%1$s comments on &ldquo;%2$s&rdquo;"
-msgstr[0] ""
-msgstr[1] ""
-
-#: comments.php:53
-msgid "Comments are closed."
-msgstr ""
-
-#: header.php:36
-msgid "Skip to content"
-msgstr ""
-
-#: template-parts/content-none.php:12
-msgid "Nothing Found"
-msgstr ""
-
-#: template-parts/content-none.php:21
-#, php-format
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:27
 msgid ""
-"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
-msgstr ""
-
-#: template-parts/content-none.php:28
-msgid ""
-"Sorry, nothing matched your search terms. Please try again with different "
-"keywords."
-msgstr ""
-
-#: template-parts/content-none.php:33
-msgid ""
-"It seems we can't find what you're looking for. Perhaps searching can help."
-msgstr ""
-
-#: template-parts/content-page.php:24 single.php:48
-msgid "Pages:"
-msgstr ""
-
-#: single.php:61
-msgid "Previous:"
-msgstr ""
-
-#: single.php:62
-msgid "Next:"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:192
-msgid "Colors & Background"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:203
-msgid "Header Background (Default)"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:204
-msgid "Applies to solid headers and initial transparent header state."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:215
-msgid "Fixed / Scrolled Header Background"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:216
-msgid "Background color and opacity when header is fixed/scrolled down."
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:227
-msgid "Dropdown & Mega Menu Background"
-msgstr ""
-
-#: inc/customizer/sections/class-hello-movieengine-header-section.php:228
-msgid "Background for submenu dropdowns, mega menu panels, and side-rail flyouts."
+"Menu items here power Style One mobile bottom navigation and Style Two fixed "
+"left navigation on all pages."
 msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-header-section.php:239
@@ -3200,4 +1775,1767 @@ msgstr ""
 
 #: inc/customizer/sections/class-hello-movieengine-header-section.php:250
 msgid "Menu Link Hover Color"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:136
+msgid "Menu location for left rail"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:126
+msgid "Metadata Only (Fast)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:796
+msgid "Microphone"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:84
+msgid "Min Height (px)"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:326
+msgid "Minimum card width in sliders (px)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1009
+msgid "Minus (-)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:65
+msgid "Mobile (≤ 767px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:66
+msgid "Mobile + Tablet"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:26
+msgid "Mobile Bottom Navigation"
+msgstr ""
+
+#: inc/templates/navigation/style-two/bottom-nav.php:31
+#: inc/templates/navigation/style-one/bottom-nav.php:31
+msgid "Mobile Navigation"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:726
+msgid "Mobile Phone"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:721
+msgid "Monitor / Display"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:713
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:899
+msgid "Most Popular"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:481
+msgid "Most viewed"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:35
+msgid "Motion & Performance"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:75
+msgid "Motion intensity"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:311
+msgid "Move Down"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:307
+msgid "Move Up"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:270
+msgid "Movie"
+msgstr ""
+
+#: inc/customizer/class-hello-movieengine-customizer.php:75
+msgid "Movie & OTT Streaming"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:38
+msgid "Movie & Series Archive"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:33
+msgid "Movie / Series Carousel (Slider)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:381
+msgid "Movie / series row"
+msgstr ""
+
+#: inc/template-functions.php:403
+#: inc/templates/movie-engine/style-two/browse-library.php:17
+msgid "Movie Archive"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1169
+msgid "Movie Info / Details"
+msgstr ""
+
+#: inc/movie-engine-compat.php:102
+#: inc/class-hello-movieengine-bottom-nav.php:275 inc/mega-menu-blocks.php:471
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:61
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:28
+msgid "Movies"
+msgstr ""
+
+#. 1: opening accent span, 2: closing span
+#: inc/templates/movie-engine/style-two/browse-library.php:28
+#, php-format
+msgid "Movies %1$sArchive%2$s"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:626
+msgid "Movies / Film"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:737
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:924
+msgid "Movies Only"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:801
+msgid "Music / OST"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:791
+msgid "Mute Audio"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1119
+msgid "Mute Notifications"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:202
+msgid "Muted / Gray Color"
+msgstr ""
+
+#: inc/templates/header/style-two/solid.php:70
+#: inc/templates/header/style-two/transparent.php:71
+#: inc/templates/header/style-one/solid.php:70
+#: inc/templates/header/style-one/transparent.php:71
+msgid "My Account"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:465
+msgid "Name"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1036
+msgid "Name (A to Z)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:895
+msgid "Navigate / Quick Jump"
+msgstr ""
+
+#: inc/menu-icons.php:291
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:354
+msgid "Navigation"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:101
+msgid "Navigation Items"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:212
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:711
+msgid "New Releases"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:370
+msgid "New Releases Items Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:223
+msgid "New Releases Title"
+msgstr ""
+
+#: index.php:37 archive.php:37 search.php:37
+msgid "Next"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:761
+msgid "Next Episode"
+msgstr ""
+
+#: single.php:62
+msgid "Next:"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:58
+msgid "No pages found."
+msgstr ""
+
+#: inc/mega-menu-blocks.php:320
+msgid "No titles found. Publish movies or series with Cine Movie Engine."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:128
+msgid "None (Save Bandwidth)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:61
+msgid "Note: Most modern browsers require muted audio for autoplay."
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1174
+msgid "Notice / Warning"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1114
+msgid "Notifications / Alerts"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:725
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:912
+msgid "Now playing / On the air"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:515
+msgid "Number of posters"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:152
+msgid "Off = icons only until you hover the left bar (recommended)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1248
+msgid "Official Badge"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1049
+msgid "Offline Downloads"
+msgstr ""
+
+#. 1: title
+#: comments.php:22
+#, php-format
+msgid "One comment on &ldquo;%1$s&rdquo;"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-alpha-color-control.php:72
+msgid "Opacity"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:485
+msgid "Optional"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:56
+msgid "Optional photo or pattern behind the footer content."
+msgstr ""
+
+#: inc/mega-menu-blocks.php:399
+msgid "Optional — defaults to parent menu title"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1206
+msgid "Optional — defaults to user dashboard history"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:285
+msgid "or /custom-link"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:766
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1034
+msgid "Order By"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:463
+msgid "Order by"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:730
+msgid "Order matches TMDb. Only titles already imported appear."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:806
+msgid "Oscars / Award"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:61
+msgid "OTT Builder"
+msgstr ""
+
+#: inc/styles/class-hello-movieengine-style-registry.php:31
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:40
+msgid "OTT Feed (Style Two)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:27
+msgid ""
+"OTT-style motion for Style One and Style Two. Turn off here to skip motion "
+"CSS/JS entirely. Honors the visitor's “reduce motion” system setting."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:114
+msgid "Outer space around the footer block."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:882
+msgid "Overrides preset below when entered."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:99
+msgid "Padding"
+msgstr ""
+
+#: inc/template-functions.php:408
+msgid "Page"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:60
+msgid "Page Content"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:40
+msgid "Page Content (From Editor)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:114
+msgid "Page fade-in on load"
+msgstr ""
+
+#: 404.php:18 inc/template-functions.php:464
+msgid "Page Not Found"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:272
+msgid "Page Override (Optional)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:20
+msgid "Page Title"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:111
+msgid "Pages"
+msgstr ""
+
+#: single.php:48 template-parts/content-page.php:24
+msgid "Pages:"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:138
+msgid ""
+"Palette and layout tokens sync with Movie Engine Design settings (same as "
+"the plugin admin)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:656
+msgid "Pause"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:661
+msgid "Pause Circle"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:433
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:965
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1092
+msgid "Pause on Hover"
+msgstr ""
+
+#: inc/movie-engine-compat.php:106
+msgid "People"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1150
+msgid "Pill Buttons"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1220
+msgid "Pills (Buttons)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:646
+msgid "Play"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:651
+msgid "Play Circle"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:152
+msgid "Player with Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:105
+msgid "Playlist Button"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:999
+msgid "Plus (+)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:676
+msgid "Popcorn / Snacks"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:726
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:913
+msgid "Popular"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:157
+msgid "Popular Studios"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:860
+msgid "Portal Layout"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:494
+msgid "Portrait"
+msgstr ""
+
+#: inc/template-functions.php:395
+msgid "Post"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:38
+msgid "Post Image"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:735
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:921
+msgid "Post Type"
+msgstr ""
+
+#: inc/customizer/class-hello-movieengine-customizer.php:90
+msgid "Post Types & Pages"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:506
+msgid "Poster card (quality, play, rating)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:510
+msgid ""
+"Poster card matches the library movie card: quality badge, play icon, rating,"
+" year."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:120
+msgid "Poster hover lift"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1154
+msgid "Power / Sleep"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:148
+msgid "Preset Colors"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:974
+msgid "Prev/Next Arrows"
+msgstr ""
+
+#: index.php:36 archive.php:36 search.php:36
+msgid "Previous"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:756
+msgid "Previous Track"
+msgstr ""
+
+#: single.php:61
+msgid "Previous:"
+msgstr ""
+
+#: inc/templates/navigation/style-two/side-rail.php:67
+msgid "Primary"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:187
+msgid "Primary Color"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:192
+msgid "Primary Hover Color"
+msgstr ""
+
+#: inc/theme-setup.php:49 inc/templates/header/style-two/solid.php:39
+#: inc/templates/header/style-two/transparent.php:40
+#: inc/templates/header/style-one/solid.php:39
+#: inc/templates/header/style-one/transparent.php:40
+msgid "Primary Menu"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:170
+msgid "Prime Blue"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1134
+msgid "Private / Premium Lock"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1208
+msgid "Profile Settings"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:696
+msgid "Projector / Cinema"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:380
+msgid "Promo banner"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:827
+msgid "Quality (4K/HD)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:460
+msgid "Query & Specific Items"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:165
+msgid "Rail logo height (px)"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:179
+msgid "Rail width on large screens (px)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:468
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:771
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1038
+msgid "Random"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:910
+msgid "Rankings / Stats"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:815
+msgid "Rating Badge"
+msgstr ""
+
+#. 1: link to WP admin new post page
+#: template-parts/content-none.php:21
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1037
+msgid "Recently Added"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:940
+msgid "Recently Viewed"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:385
+msgid ""
+"Reference layout: Promo banner (left) + link columns (top), Trending row "
+"full width at the bottom. Put Movie row last."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1084
+msgid "Refresh / Reload"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1198
+msgid "Register / Add Profile"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:398
+msgid "Related Movies Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:288
+msgid "Related Movies Logic"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:275
+msgid "Related Movies Title"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:768
+msgid "Release Date"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:930
+msgid "Release Schedule"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:821
+msgid "Release Year"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:39
+msgid "Release Years Filter"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1214
+msgid "Release Years Settings"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:462
+msgid "Remove"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1089
+msgid "Remove / Clear"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:315
+msgid "Remove Item"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:227
+msgid "Remove item"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:113
+msgid "Remove main content padding"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:664
+msgid "Remove section"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:766
+msgid "Repeat / Loop"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1268
+msgid "Reset Default"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1267
+msgid "Reset to standard OTT feed layout"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:641
+msgid "Retro TV / Shows"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:746
+msgid "Rewind (10s)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:115
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:60
+msgid "Right"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:130
+msgid "Right Sidebar"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1297
+msgid "Romance / Passion"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:281
+msgid "Rounded corners for cards, posters, and buttons."
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:298
+msgid "Row side padding (px)"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:236
+msgid "Rows & Cards"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:121
+msgid "Scale posters on hover (desktop only)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1307
+msgid "Sci-Fi / Space Exploration"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:716
+msgid "Screen Share"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:108
+msgid "Scroll reveal (sections)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:327
+#: inc/class-hello-movieengine-bottom-nav.php:835
+#: inc/template-functions.php:461
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:50
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:113
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:65
+#: inc/templates/header/style-two/solid.php:48
+#: inc/templates/header/style-two/transparent.php:49
+#: inc/templates/header/style-one/solid.php:48
+#: inc/templates/header/style-one/transparent.php:49
+msgid "Search"
+msgstr ""
+
+#: inc/menu-icons.php:285
+msgid "Search icons…"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:348
+msgid "Search modern streaming, media, watchlist & UI icons..."
+msgstr ""
+
+#: inc/templates/movie-engine/style-two/archive/filter-bar.php:41
+msgid "Search movies..."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:46
+msgid "Search pages…"
+msgstr ""
+
+#: inc/template-functions.php:389
+msgid "Search Results"
+msgstr ""
+
+#: inc/templates/movie-engine/style-two/archive/filter-bar.php:40
+msgid "Search TV series..."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:77
+msgid "Seasons Layout"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:683
+msgid "Section Title / Heading"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:312
+msgid "Section title size (rem)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:672
+msgid "Section Type"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1124
+msgid "Security / Parental Control"
+msgstr ""
+
+#: inc/menu-icons.php:321
+msgid "Select an SVG from the Media Library or paste SVG markup below."
+msgstr ""
+
+#: inc/menu-icons.php:276
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:339
+msgid "Select Icon"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:63
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:126
+msgid "Select Pages"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:90
+msgid "Select pages where bottom navigation should be hidden."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:122
+msgid "Select sidebar position for archive and single post pages."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:42
+msgid "Select where the page title banner appears."
+msgstr ""
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:47
+msgid ""
+"Select your site layout style. Style Two enables the global OTT left "
+"navigation and cinema features."
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:116
+msgid ""
+"Selected pages will disable the left rail and display the classic top "
+"header/menu instead (e.g. Blog, Contact, etc.)."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1109
+msgid "Send / Direct"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:291 inc/mega-menu-blocks.php:270
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:62
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:33
+msgid "Series"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:636
+msgid "Series / TV"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:245
+msgid "Series Hero Backdrop Darkness (%)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:230
+msgid "Series hero section height (vh)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:111
+msgid "Series Like Button"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:135
+msgid "Series Share Button"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:123
+msgid "Series Watchlist Button"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:382
+msgid "Set Custom Icon"
+msgstr ""
+
+#: inc/menu-icons.php:327
+msgid "Set Custom SVG"
+msgstr ""
+
+#: inc/menu-icons.php:317
+msgid "Set Icon Class"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1159
+msgid "Settings / Preferences"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:117
+msgid "Share Button"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1064
+msgid "Share Movie"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:115
+msgid "Short opacity transition when the page appears."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:381
+msgid "Show \"View All\" link"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:102
+msgid "Show Archive Filter Bar"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:69
+msgid "Show Back to Home Button"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:159
+msgid "Show Cast Row"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:115
+msgid "Show default top header on specific pages"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:125
+msgid "Show description line"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:440
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1099
+msgid "Show Dot Indicators"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:176
+msgid "Show Episode Comments"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:164
+msgid "Show Episode Views Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:49
+msgid "Show Featured Image"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1006
+msgid "Show IMDb Rating"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:77
+msgid "Show IMDb Star Rating"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:88
+msgid "Show logo in left rail"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1131
+msgid "Show Name Text"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:211
+msgid "Show New Releases Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:213
+msgid "Show New Series Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:41
+msgid "Show Page Title On"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:161
+msgid "Show primary-color border at the bottom of the header."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:65
+msgid "Show Quality Badge (HD / 4K)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:263
+msgid "Show Related Movies Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:89
+msgid "Show Release Year"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:138
+msgid "Show Search"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:58
+msgid "Show Search Form"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:64
+msgid "Show Seasons & Episodes"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:189
+msgid "Show Series Cast Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:88
+msgid "Show Server Switcher Pills"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:110
+msgid "Show sidebar on blog and archive pages."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:175
+msgid "Show Studio Brand Logo"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:163
+msgid "Show Studio/Taxonomy Hero Banner"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1012
+msgid "Show Synopsis Text"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:77
+msgid "Show Text Labels"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1169
+msgid "Show Title Counts (e.g. Action (42))"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:130
+msgid "Show Title in Content"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:991
+msgid "Show Trailer Button"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:185
+msgid "Show Trending Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:201
+msgid "Show Trending Series Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:237
+msgid "Show Upcoming Movies Row"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:149
+msgid "Show User Menu"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:997
+msgid "Show Watchlist Button"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1184
+msgid ""
+"Shows unfinished movies/episodes with progress bar for logged-in users. "
+"Automatically hidden if user is a guest or history is empty."
+msgstr ""
+
+#: inc/menu-icons.php:84
+msgid "Side rail icon"
+msgstr ""
+
+#: inc/widgets.php:15
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:98
+msgid "Sidebar"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:20
+msgid "Sidebar & Layout"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:121
+msgid "Sidebar Position"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:143
+msgid "Sidebar Width (px)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:320
+msgid "Sign In"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:108
+msgid "Single Episode"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:148
+msgid "Single Episode Page Layout"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:106
+msgid "Single Movie"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:37
+msgid "Single Movie (Watch Page)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:64
+msgid "Single Movie Layout"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:48
+msgid "Single Page"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:47
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:110
+msgid "Single Post"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:107
+msgid "Single Series"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:875
+msgid "Single Tag / Category"
+msgstr ""
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:23
+msgid "Site Style"
+msgstr ""
+
+#: header.php:36
+msgid "Skip to content"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:410
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:940
+msgid "Slider & Carousel Options"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:802
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1115
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1151
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1200
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1221
+msgid "Slider Carousel"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:868
+msgid "Slides Count"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:467
+msgid "Slug"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1258
+msgid "Social Handle"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:157
+msgid "Social Links"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:58
+msgid "Solid"
+msgstr ""
+
+#: template-parts/content-none.php:28
+msgid ""
+"Sorry, nothing matched your search terms. Please try again with different "
+"keywords."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:775
+msgid "Sort Direction"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:472
+msgid "Sort direction"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:478
+msgid "Source"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:284
+msgid "Space between rows (px)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:101
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:170
+msgid "Spacing"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:744
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:880
+msgid "Specific Post IDs (optional)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:419
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:950
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1078
+msgid "Speed (ms)"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1327
+msgid "Sports / Fitness"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:493
+msgid "Square"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1051
+msgid "Stars Count"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1243
+msgid "Store / Merch"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:169
+msgid "Stream Green"
+msgstr ""
+
+#: inc/menu-icons.php:290
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:353
+msgid "Streaming & Cinema"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:164
+msgid ""
+"Streaming presets apply fixed palettes. Choose Custom to use the individual "
+"color pickers below."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:168
+msgid "Streaming Red"
+msgstr ""
+
+#: movie-engine/taxonomy-studio.php:97
+msgid "Studio"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:36
+msgid "Studio / Brand Chips"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:270
+msgid "Studio chip bar styling"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1108
+msgid "Studio Display & Layout"
+msgstr ""
+
+#: inc/template-functions.php:406
+msgid "Studios"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:73
+msgid "Style"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:843
+msgid "Style 1 — Classic Fullwidth Billboard"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1044
+msgid "Style 1 — Gradient overlay on photo"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:844
+msgid "Style 2 — Bottom Thumbnail Slider"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1045
+msgid "Style 2 — Name & role below photo"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:845
+msgid "Style 3 — Compact Thumbnail Strip"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:846
+msgid "Style 4 — Cinema Poster Cards"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:847
+msgid "Style 5 — Arc / Curved Thumbnails Rail"
+msgstr ""
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:30
+msgid "Style One (Classic Cinema)"
+msgstr ""
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:34
+msgid "Style Two (OTT Streaming)"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:41
+msgid ""
+"Style Two is a full-site OTT streaming look (home, Movies/Series pages, "
+"singles, account). The left rail is global. Row, card, and hero options "
+"apply across those pages."
+msgstr ""
+
+#: inc/menu-icons.php:86
+msgid ""
+"Style Two left rail. Pick a thin line SVG, Font Awesome / FA Thin class, or "
+"upload custom SVG."
+msgstr ""
+
+#: inc/mega-menu.php:181
+msgid ""
+"Style Two: panel overlays the hero/content column beside the side rail. "
+"Shrinks on smaller screens."
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:271
+msgid ""
+"Styles [movie_engine_studios] / taxonomy chip rows wherever they appear."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:346
+msgid "Subscribe"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:67
+msgid "Subscription"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:126
+msgid ""
+"Subtitle under the title. On pages: custom sidebar text, else first "
+"paragraph with real text (shortcodes ignored). Hidden when empty."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:736
+msgid "Subtitles / CC"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:80
+msgid "Subtle"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:76
+msgid ""
+"Subtle uses shorter, smaller moves. Cinematic is richer but slightly heavier."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1263
+msgid "Support Hotline"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:217
+msgid "Surface / Card Color"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1079
+msgid "Surprise Me / Random"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:731
+msgid "Tablet"
+msgstr ""
+
+#: inc/template-functions.php:417
+msgid "Tag"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:110
+msgid "Text Alignment"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:197
+msgid "Text Color"
+msgstr ""
+
+#: 404.php:21
+msgid ""
+"The page you are looking for might have been removed, had its name changed, "
+"or is temporarily unavailable."
+msgstr ""
+
+#. Author of the theme
+msgid "ThemePul"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1255
+msgid ""
+"This block will render any text, Gutenberg blocks, or Elementor content "
+"written inside your homepage editor."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:82
+msgid "Tint over the background image for readability (e.g. dark rgba)."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:32
+msgid "Title"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:770
+msgid "Title (Alphabetical)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:237
+msgid "Titles"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:721
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:908
+msgid "TMDb list (tmdb_type)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:702
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:889
+msgid "TMDb — live list (imported titles only)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:653
+msgid "Toggle Visibility"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:59
+msgid "Top"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:34
+msgid "Top 10 (Rank Numbers)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:178
+msgid "Top 10 in Movies Today"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:201
+msgid "Top 10 in TV Today"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:257
+msgid "Top 10 row styling"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:694
+msgid ""
+"Top 10 supports Website presets (type) or TMDb lists (tmdb_type). Use Movies "
+"or TV Series post type below."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:92
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:146
+msgid "Top Border Color"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:900
+msgid "Top Charts / Popular"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:714
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:900
+msgid "Top Rated"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:482
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:727
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:914
+msgid "Top rated"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1029
+msgid "Top Rated / Star"
+msgstr ""
+
+#: inc/mega-menu.php:141
+msgid ""
+"Top-level items only. Turns the submenu into a multi-column panel on desktop."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1069
+msgid "Trailer Link"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:59
+msgid "Transparent"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:55
+msgid ""
+"Transparent uses a fixed overlay on selected pages. Solid is always a normal "
+"header."
+msgstr ""
+
+#: inc/mega-menu-blocks.php:256
+msgid "Trending"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:845
+msgid "Trending / Hot"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:905
+msgid "Trending Down"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:356
+msgid "Trending Items Count"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:166
+msgid "Trending Movies"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:710
+msgid "Trending Now"
+msgstr ""
+
+#. %s: studio name
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:40
+#, php-format
+msgid "Trending on %s"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:197
+msgid "Trending Row Title"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:897
+msgid "Trending Spotlight"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:724
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:911
+msgid "Trending this week"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:723
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:910
+msgid "Trending today"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:189
+msgid "Trending TV Shows"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:811
+msgid "Trophy / Winner"
+msgstr ""
+
+#. 1: opening accent span, 2: closing span
+#: inc/templates/movie-engine/style-two/browse-library.php:22
+#, php-format
+msgid "TV %1$sSeries%2$s"
+msgstr ""
+
+#: inc/movie-engine-compat.php:104 inc/mega-menu-blocks.php:472
+msgid "TV Series"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:37
+msgid "TV Series & Episodes"
+msgstr ""
+
+#: inc/template-functions.php:401
+#: inc/templates/movie-engine/style-two/browse-library.php:16
+msgid "TV Series Archive"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:738
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:925
+msgid "TV Series Only"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:163
+msgid "Twitter / X URL"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1139
+msgid "Unlocked Access"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:728
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:901
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:915
+msgid "Upcoming"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:384
+msgid "Upcoming Items Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:249
+msgid "Upcoming Movies Title"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:712
+msgid "Upcoming Releases"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:102
+msgid ""
+"Upload a compact square/monogram logo or icon for the left rail. If empty, "
+"falls back to the default site logo."
+msgstr ""
+
+#: inc/menu-icons.php:320
+msgid "Upload custom SVG"
+msgstr ""
+
+#: inc/menu-icons.php:323
+msgid "Upload SVG…"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1059
+msgid "Upload Video"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:61
+msgid "Use \"Auto\" to keep natural image proportions."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:378
+msgid "Use Custom Icon Class"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:357
+msgid ""
+"Use the preview devices: Laptop (1280px), Tablet (720px), Phone (320px). "
+"Desktop is the full preview. 0 = automatic."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:86
+msgid ""
+"Used when Header Width is Boxed. Set 0 to match Layout → Container Width."
+msgstr ""
+
+#: inc/menu-icons.php:293
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:356
+msgid "User & Account"
+msgstr ""
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:75
+msgid ""
+"Uses Appearance → Menus (Primary Menu by default). If no menu is assigned, "
+"falls back to Mobile Bottom Navigation items."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1129
+msgid "Verified / Safe Stream"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1203
+msgid "Verified Member"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:681
+msgid "Video Camera"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:686
+msgid "Video Off"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:37
+msgid "Video Player Settings"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:122
+msgid "Video Preload Strategy"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:277
+msgid "View All"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:391
+msgid "View All label"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1205
+msgid "View All URL (dashboard history)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:387
+msgid "View All URL (optional)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:231
+msgid ""
+"Viewport height for the TV series watch page hero (40–100). Leave 0 to use "
+"the theme default (100vh)."
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:311
+msgid ""
+"Viewport height for the watch page hero (40–100). Leave 0 for defaults: "
+"Fullwidth 100vh, Inline Cinema 74vh."
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:769
+msgid "Views Count"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1218
+msgid "VIP / Premium Subscription"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:29
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:289
+msgid "Visibility"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:786
+msgid "Volume High"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:776
+msgid "Volume Low"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:781
+msgid "Volume Medium"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1233
+msgid "Wallet / Balance"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1312
+msgid "War / Military / Sniper"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:960
+msgid "Watch / Views"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:935
+msgid "Watch History / Clock"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:307
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:63
+msgid "Watchlist"
+msgstr ""
+
+#: inc/menu-icons.php:292
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:355
+msgid "Watchlist & Actions"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:984
+msgid "Watchlist (+)"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:93
+msgid "Watchlist Button"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:708
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:895
+msgid "Website preset (type)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:701
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:888
+msgid "Website — views, dates & ratings on your site"
+msgstr ""
+
+#: inc/mega-menu.php:174
+msgid "Wide (1080px)"
+msgstr ""
+
+#: inc/mega-menu-blocks.php:435
+msgid ""
+"Width 120–560. Height 160–800, or leave height empty to stretch with the "
+"panel."
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:885
+msgid "World / International"
+msgstr ""
+
+#: inc/class-hello-movieengine-bottom-nav.php:1094
+msgid "Write Review / Edit"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1030
+msgid "Writing (Writers)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:755
+msgid "Year"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:935
+msgid "Year (optional)"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1225
+msgid "Years Count"
+msgstr ""
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:165
+msgid "YouTube URL"
+msgstr ""
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:274
+msgid "— Use Default Resolution —"
 msgstr ""

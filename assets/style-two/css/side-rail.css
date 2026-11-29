@@ -811,9 +811,11 @@ body.admin-bar .hello-movieengine-side-rail {
 }
 
 .hello-movieengine-side-rail__fly--mega-rich .hello-movieengine-side-rail__fly-li.is-mega-col > .hello-movieengine-side-rail__fly-sub a::after {
-	content: "›";
+	content: "\f105";
+	font-family: "Font Awesome 7 Free";
+	font-weight: 900;
 	flex: none;
-	font-size: 15px;
+	font-size: 12px;
 	line-height: 1;
 	opacity: 0.45;
 }

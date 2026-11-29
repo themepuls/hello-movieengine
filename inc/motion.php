@@ -197,6 +197,11 @@ function hello_movieengine_animation_style_one_layout_css() {
 	overflow-y: visible !important;
 	padding-top: 22px;
 	padding-bottom: 14px;
+}
+.hello-movieengine-motion-on .movie-engine-hero-section.movie-engine-slider-enabled .movie-engine-items-grid,
+.hello-movieengine-motion-on .movie-engine-hero-section.me-slider-layout .movie-engine-items-grid {
+	padding-top: 0;
+	padding-bottom: 0;
 }';
 }
 

@@ -139,10 +139,10 @@ html.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-ite
 	display: none;
 }
 
-.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 .hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-card,
 .hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-bulk-card,
-.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 .hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card,
 .hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-bulk-card {
 	flex: 0 0 calc((100% - (var(--grid-columns, var(--me-grid-columns-desktop, 6)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns, var(--me-grid-columns-desktop, 6))) !important;
@@ -1504,10 +1504,10 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 .hmestyle-style-two .movie-engine-section.me-grid-layout .movie-engine-items-grid > .movie-engine-card,
 .hmestyle-style-two .movie-engine-section.me-grid-layout .movie-engine-items-grid > .movie-engine-bulk-card,
 .hmestyle-style-two .movie-engine-section.me-grid-layout .movie-engine-items-grid > .movie-engine-item-card,
-.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled) .movie-engine-items-grid > .movie-engine-movie-card,
-.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled) .movie-engine-items-grid > .movie-engine-card,
-.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled) .movie-engine-items-grid > .movie-engine-bulk-card,
-.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled) .movie-engine-items-grid > .movie-engine-item-card,
+.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled):not(:has(.movie-engine-slider-enabled, .me-slider-layout)) .movie-engine-items-grid > .movie-engine-movie-card,
+.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled):not(:has(.movie-engine-slider-enabled, .me-slider-layout)) .movie-engine-items-grid > .movie-engine-card,
+.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled):not(:has(.movie-engine-slider-enabled, .me-slider-layout)) .movie-engine-items-grid > .movie-engine-bulk-card,
+.hmestyle-style-two .movie-engine-library-container:not(.movie-engine-slider-enabled):not(:has(.movie-engine-slider-enabled, .me-slider-layout)) .movie-engine-items-grid > .movie-engine-item-card,
 .hmestyle-style-two .movie-engine-library-container.me-grid-layout .movie-engine-items-grid > .movie-engine-movie-card,
 .hmestyle-style-two .movie-engine-library-container.me-grid-layout .movie-engine-items-grid > .movie-engine-card,
 .hmestyle-style-two .movie-engine-library-container.me-grid-layout .movie-engine-items-grid > .movie-engine-bulk-card,
@@ -1549,9 +1549,9 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 		min-width: 0 !important;
 	}
 
-	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex-basis: calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
 		width: calc((100% - (var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5)) - 1) * var(--me-slider-gap, 20px)) / var(--grid-columns-laptop, var(--me-grid-columns-laptop, 5))) !important;
@@ -1575,9 +1575,9 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 		min-width: 0 !important;
 	}
 
-	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex-basis: calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3))) !important;
 		width: calc((100% - (var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3)) - 1) * var(--me-slider-gap, 16px)) / var(--grid-columns-tablet, var(--me-grid-columns-tablet, 3))) !important;
@@ -1601,9 +1601,9 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 		min-width: 0 !important;
 	}
 
-	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-library-container:not(.me-top10):not(.movie-engine-top10) .me-slider-layout .movie-engine-items-grid > .movie-engine-card,
-	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card:not(.movie-engine-person-card),
+	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-movie-card,
 	.hmestyle-style-two .movie-engine-section.me-slider-layout .movie-engine-items-grid > .movie-engine-card {
 		flex-basis: calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;
 		width: calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;

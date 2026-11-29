@@ -127,7 +127,7 @@
 }
 
 .hmestyle-style-two .hme-watch-hero__meta-item:not(:first-child)::before {
-	content: '·';
+	content: "\00b7";
 	margin-right: 0.85rem;
 	color: rgba(255, 255, 255, 0.35);
 }
@@ -429,4 +429,40 @@
 		flex: 1 1 100%;
 		justify-content: center;
 	}
+}
+
+/* Style Two: Single Movie & TV Series fullwidth hero action labels on hover only */
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-watchlist-btn,
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-action-btn {
+	position: relative;
+}
+
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-watchlist-btn .movie-engine-watchlist-text,
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-action-btn[data-tooltip]::after {
+	position: absolute;
+	bottom: calc(100% + 8px);
+	left: 50%;
+	transform: translateX(-50%);
+	background: #141414;
+	color: #fff;
+	padding: 5px 10px;
+	border-radius: 6px;
+	border: 1px solid rgba(255, 255, 255, 0.14);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.25;
+	white-space: nowrap;
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	z-index: 20;
+	transition: opacity 0.18s ease, visibility 0.18s ease;
+}
+
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-watchlist-btn:hover .movie-engine-watchlist-text,
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-watchlist-btn:focus-visible .movie-engine-watchlist-text,
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-action-btn[data-tooltip]:hover::after,
+.hmestyle-style-two .movie-engine-single-movie-wrapper.movie-engine-layout-fullwidth .me-icon-actions .movie-engine-action-btn[data-tooltip]:focus-visible::after {
+	opacity: 1;
+	visibility: visible;
 }

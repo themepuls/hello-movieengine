@@ -1,0 +1,3539 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Hello MovieEngine\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 02:48+0000\n"
+"PO-Revision-Date: 2026-11-29 05:44+0000\n"
+"Last-Translator: \n"
+"Language-Team: Chinese (China)\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.10; wp-7.1.5; php-8.4.18\n"
+"X-Domain: hello-movieengine"
+
+#. %d: number of columns
+#: inc/mega-menu-blocks.php:494 inc/mega-menu.php:156
+msgid "%d column"
+msgid_plural "%d columns"
+msgstr[0] "%d列"
+
+#: inc/menu-icons.php:277
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:340
+msgid "%d icons"
+msgstr "%d个图标"
+
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:64
+msgid "%d selected"
+msgstr "%d个已选择"
+
+#. %s: title count
+#: movie-engine/taxonomy-studio.php:107
+#, php-format
+msgid "%s Title"
+msgid_plural "%s Titles"
+msgstr[0] "%s标题"
+
+#. 1: current year, 2: site name
+#: inc/customizer/sanitize.php:190
+#, php-format
+msgid "&copy; %1$s %2$s. All rights reserved."
+msgstr "© %1$s %2$s。保留所有权利。"
+
+#: inc/template-tags.php:41
+msgid ", "
+msgstr "，"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:362
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:366
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:370
+msgid "0 = auto"
+msgstr "0 = 自动"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:376
+msgid "0 = default"
+msgstr "0 = 默认"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:126
+msgid ""
+"0 = full width (recommended). Set a value (e.g. 1400) to cap inner feed row "
+"width."
+msgstr "0 = 全宽（推荐）。设置一个值（例如1400）以限制内部信息流行宽。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:862
+msgid "0 = theme default"
+msgstr "0 = 主题默认"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:327
+msgid "0 = Transparent, 1 = Black"
+msgstr "0 = 透明，1 = 黑色"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:246
+msgid "0% = Transparent, 100% = Pure Black"
+msgstr "0% = 透明，100% = 纯黑"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:169
+msgid "1 Column"
+msgstr "1列"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:69
+msgid ""
+"100 = fully visible image. Lower values fade the image into the background "
+"color."
+msgstr "100 = 完全可见图像。较低的值会将图像淡入背景色。"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:66
+msgid "180px"
+msgstr "180px"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:170
+msgid "2 Columns"
+msgstr "2列"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:67
+msgid "220px"
+msgstr "220px"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:68
+msgid "260px"
+msgstr "260px"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:171
+msgid "3 Columns"
+msgstr "3列"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:172
+msgid "4 Columns"
+msgstr "4列"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:52
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:115
+msgid "404"
+msgstr "404"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:20
+msgid "404 Page"
+msgstr "404页面"
+
+#. Description of the theme
+msgid ""
+"A lightweight, cinematic dark theme built as the official companion for the "
+"Movie Engine plugin. Delivers a modern OTT streaming experience with "
+"responsive layouts, dual header styles, and seamless plugin integration."
+msgstr ""
+"一款轻量、电影感的深色主题，作为Movie Engine插件的官方伴侣构建。提供现代OTT流媒体体验，具备响应式布局、双头部样式和无缝插件集成。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:320
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:64
+msgid "Account"
+msgstr "账户"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1193
+msgid "Account / Profile"
+msgstr "账户 / 个人资料"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1028
+msgid "Acting (Actors)"
+msgstr "表演（演员）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1272
+msgid "Action & Adventure"
+msgstr "动作与冒险"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:985
+msgid "Action Buttons & Badges"
+msgstr "操作按钮与徽章"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:179
+msgid "Active & Accent Color"
+msgstr "激活与强调色"
+
+#: inc/class-hello-movieengine-bottom-nav.php:915
+msgid "Activity / Live Feed"
+msgstr "动态 / 实时信息流"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:326
+msgid "Add Menu Item"
+msgstr "添加菜单项"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1265
+msgid "Add Section Row"
+msgstr "添加区块行"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1004
+msgid "Add to Queue"
+msgstr "添加到队列"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:258
+msgid ""
+"Adds large rank numbers on rows that use the top-10 CSS class (add "
+"custom_class on library shortcodes)."
+msgstr "在使用了top-10 CSS类（在库短代码中添加custom_class）的行上添加大号排名数字。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:925
+msgid "Adjust / Advanced Filters"
+msgstr "调整 / 高级筛选"
+
+#: inc/class-hello-movieengine-bottom-nav.php:711
+msgid "AirPlay"
+msgstr "AirPlay"
+
+#: inc/menu-icons.php:289
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:352
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:23
+msgid "All"
+msgstr "全部"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1027
+msgid "All Roles (Actors, Directors, etc.)"
+msgstr "所有角色（演员、导演等）"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:114
+msgid "Allows hero banners and full-width rows to touch screen edges."
+msgstr "允许英雄横幅和全宽行接触屏幕边缘。"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:89
+msgid "Allows users to switch between multiple streaming sources/mirrors."
+msgstr "允许用户在多个流媒体源/镜像之间切换。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:994
+msgid "Already Watched"
+msgstr "已观看"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:151
+msgid "Always show menu labels"
+msgstr "始终显示菜单标签"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:74
+msgid "Ambient Glow Lighting"
+msgstr "环境光效"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:127
+msgid "Animates each poster when a row appears. Turn off on slow devices."
+msgstr "当一行出现时，每个海报都有动画效果。在性能较差的设备上关闭。"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:26
+msgid "Animation"
+msgstr "动画"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1144
+msgid "API Key / Access Code"
+msgstr "API密钥/访问代码"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:204
+msgid "Applies to solid headers and initial transparent header state."
+msgstr "适用于实心页眉和初始透明页眉状态。"
+
+#: inc/template-functions.php:423 inc/template-functions.php:425
+msgid "Archive"
+msgstr "归档"
+
+#: inc/class-hello-movieengine-bottom-nav.php:950
+msgid "Archive / Past Seasons"
+msgstr "归档/过去季"
+
+#: inc/template-functions.php:420
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:49
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:112
+msgid "Archives"
+msgstr "归档"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:474
+msgid "Ascending"
+msgstr "升序"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:778
+msgid "Ascending (Low to High)"
+msgstr "升序（低到高）"
+
+#: inc/template-functions.php:411
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:51
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:114
+msgid "Author"
+msgstr "作者"
+
+#: inc/mega-menu-blocks.php:430
+msgid "Auto"
+msgstr "自动"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:65
+msgid "Auto (natural height)"
+msgstr "自动（自然高度）"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:106
+msgid "Auto (Recommended)"
+msgstr "自动（推荐）"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:127
+msgid "Auto Preload Video"
+msgstr "自动预加载视频"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1074
+msgid "Auto-slide"
+msgstr "自动滑动"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:415
+msgid "Auto-slide carousel"
+msgstr "自动滑动轮播"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:60
+msgid "Autoplay Video on Page Load"
+msgstr "页面加载时自动播放视频"
+
+#: inc/movie-engine-compat.php:232 inc/movie-engine-compat.php:254
+#: inc/templates/movie-engine/style-two/single-movie/layout-inline.php:72
+msgid "Back"
+msgstr "返回"
+
+#: 404.php:24
+msgid "Back to Home"
+msgstr "返回首页"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:858
+msgid ""
+"Backdrop stays edge-to-edge; this controls title, text, and buttons only."
+msgstr "背景保持全宽；这仅控制标题、文本和按钮。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:34
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:135
+msgid "Background"
+msgstr "背景"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:44
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:146
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:212
+msgid "Background Color"
+msgstr "背景颜色"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:216
+msgid "Background color and opacity when header is fixed/scrolled down."
+msgstr "页眉固定/滚动时的背景颜色和不透明度。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:228
+msgid ""
+"Background for submenu dropdowns, mega menu panels, and side-rail flyouts."
+msgstr "子菜单下拉、巨型菜单面板和侧栏弹出框的背景。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:55
+msgid "Background Image"
+msgstr "背景图像"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:68
+msgid "Background Image Opacity (%)"
+msgstr "背景图像不透明度（%）"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:81
+msgid "Balanced"
+msgstr "平衡"
+
+#: inc/mega-menu-blocks.php:440
+msgid "Banner description"
+msgstr "横幅描述"
+
+#: inc/mega-menu-blocks.php:392
+msgid "Banner eyebrow (e.g. TV SERIES)"
+msgstr "横幅眉题（例如：电视连续剧）"
+
+#: inc/mega-menu-blocks.php:420
+msgid "Banner height (px)"
+msgstr "横幅高度（像素）"
+
+#: inc/mega-menu-blocks.php:461
+msgid "Banner image"
+msgstr "横幅图像"
+
+#: inc/mega-menu-blocks.php:406
+msgid "Banner width (px)"
+msgstr "横幅宽度（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:135
+msgid "Bar Background Color"
+msgstr "栏背景颜色"
+
+#: inc/template-functions.php:386
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:46
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:109
+msgid "Blog"
+msgstr "博客"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:165
+msgid "Blog Columns (Desktop)"
+msgstr "博客列数（桌面端）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:154
+msgid "Blog Grid"
+msgstr "博客网格"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:20
+msgid "Blog Posts"
+msgstr "博客文章"
+
+#: inc/class-hello-movieengine-bottom-nav.php:989
+msgid "Bookmark / Saved"
+msgstr "书签/已保存"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:207
+msgid "Border Color"
+msgstr "边框颜色"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:280
+msgid "Border Radius (px)"
+msgstr "边框半径（像素）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:923
+msgid "Both"
+msgstr "两者"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:739
+msgid "Both Movies & TV Series"
+msgstr "电影与电视剧系列"
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:61
+msgid "Bottom"
+msgstr "底部"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:160
+msgid "Bottom Border"
+msgstr "底边框"
+
+#: inc/class-hello-movieengine-bottom-nav.php:955
+msgid "Box Office / Bundles"
+msgstr "票房 / 捆绑包"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:75
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:74
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:856
+msgid "Boxed"
+msgstr "盒式"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:71
+msgid ""
+"Boxed keeps the logo and menu inside a max width. Full Width spans the "
+"screen with side padding only."
+msgstr "盒式布局将标志和菜单限制在最大宽度内。全宽布局仅带侧边距，横跨整个屏幕。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:850
+msgid "Browse / Grid"
+msgstr "浏览 / 网格"
+
+#. %s: section name
+#: inc/mega-menu-blocks.php:236
+#, php-format
+msgid "Browse All %s"
+msgstr "浏览全部 %s"
+
+#: inc/class-hello-movieengine-bottom-nav.php:691
+msgid "Camera / Photos"
+msgstr "相机 / 照片"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:809
+msgid "Card Badges & Meta"
+msgstr "卡片徽章与元数据"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:126
+msgid "Card entrance stagger"
+msgstr "卡片交错入场"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1042
+msgid "Card Style"
+msgstr "卡片样式"
+
+#: inc/mega-menu-blocks.php:503
+msgid "Card style"
+msgstr "卡片样式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:35
+msgid "Cast & Stars (Celebrities)"
+msgstr "演员与明星（名人）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1022
+msgid "Cast & Stars Query"
+msgstr "演员与明星查询"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:342
+msgid "Cast Items Count"
+msgstr "演员数量"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:171
+msgid "Cast Row Title"
+msgstr "演员行标题"
+
+#: inc/template-functions.php:414
+msgid "Category"
+msgstr "分类"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:114
+msgid "Center"
+msgstr "居中"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1014
+msgid "Checkmark"
+msgstr "对勾"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:208
+msgid "Choose a border color for your website."
+msgstr "为您的网站选择边框颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:218
+msgid "Choose a color for boxes, side rail, and cards."
+msgstr "为框、侧栏和卡片选择颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:203
+msgid "Choose a color for secondary elements, table, cards etc."
+msgstr "为次要元素、表格、卡片等选择颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:213
+msgid "Choose a main background color."
+msgstr "选择主背景颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:188
+msgid "Choose a primary brand color."
+msgstr "选择主要品牌颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:193
+msgid "Choose a primary hover color."
+msgstr "选择主要悬停颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:198
+msgid "Choose a text color for your website."
+msgstr "为您的网站选择文本颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:56
+msgid ""
+"Choose how your homepage feed is built. \"Page Content\" preserves your "
+"Elementor / Block Editor page."
+msgstr "选择首页信息流的构建方式。“页面内容”保留您的 Elementor / 块编辑器页面。"
+
+#: inc/menu-icons.php:98
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:263
+msgid "Choose Icon…"
+msgstr "选择图标…"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:62
+msgid "Choose screen sizes where navigation should be visible."
+msgstr "选择导航应可见的屏幕尺寸。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:127
+msgid ""
+"Choose specific pages for the fixed header. These are in addition to the "
+"locations above."
+msgstr "选择固定页眉的特定页面。这些页面是上述位置之外的额外页面。"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:64
+msgid ""
+"Choose specific pages to show the title banner. The homepage follows Front "
+"Page above, not this list."
+msgstr "选择显示标题横幅的特定页面。首页遵循上面的“首页页面”设置，而非此列表。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:102
+msgid ""
+"Choose where the header is fixed (overlay). Unselected pages use a normal "
+"solid header."
+msgstr "选择页头固定（覆盖）的位置。未选中的页面使用普通的实心页头。"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:24
+msgid ""
+"Choose which design pack loads. Only the selected style's CSS, templates, "
+"and Movie Engine overrides are used."
+msgstr "选择加载哪个设计包。仅使用所选样式的CSS、模板和Movie Engine覆盖。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:706
+msgid "Chromecast / Cast"
+msgstr "Chromecast / 投射"
+
+#: inc/class-hello-movieengine-bottom-nav.php:671
+msgid "Cinema Ticket"
+msgstr "影院门票"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:82
+msgid "Cinematic"
+msgstr "电影感"
+
+#: inc/class-hello-movieengine-bottom-nav.php:666
+msgid "Clapperboard"
+msgstr "场记板"
+
+#: inc/styles/class-hello-movieengine-style-registry.php:27
+msgid "Classic (Style One)"
+msgstr "经典（样式一）"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:102
+msgid "Clean infinite streaming look without footer widgets."
+msgstr "干净的无限流外观，无页脚小部件。"
+
+#: inc/menu-icons.php:89
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:254
+msgid "Click to change icon"
+msgstr "点击更改图标"
+
+#: inc/menu-icons.php:279
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:342
+msgid "Close"
+msgstr "关闭"
+
+#: inc/templates/header/style-two/solid.php:57
+#: inc/templates/header/style-two/transparent.php:58
+#: inc/templates/header/style-one/solid.php:57
+#: inc/templates/header/style-one/transparent.php:58
+msgid "Close search"
+msgstr "关闭搜索"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1054
+msgid "Cloud Download"
+msgstr "云下载"
+
+#: inc/class-hello-movieengine-bottom-nav.php:880
+msgid "Collections / Library"
+msgstr "收藏 / 媒体库"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:163
+msgid "Color Preset"
+msgstr "颜色预设"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:180
+msgid "Color used for active item icon, label, and indicator dot."
+msgstr "用于活动项目图标、标签和指示点的颜色。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:192
+msgid "Colors & Background"
+msgstr "颜色与背景"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:136
+msgid "Colors & Branding"
+msgstr "颜色与品牌"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:124
+msgid "Colors & Styling"
+msgstr "颜色与样式"
+
+#: inc/mega-menu-blocks.php:488
+msgid "Columns"
+msgstr "列"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:792
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1055
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1119
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1162
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1192
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1231
+msgid "Columns (Desktop)"
+msgstr "列（桌面）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:361
+msgid "Columns (Laptop)"
+msgstr "列（笔记本电脑）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:369
+msgid "Columns (Mobile)"
+msgstr "列（移动端）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:365
+msgid "Columns (Tablet)"
+msgstr "列（平板）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1287
+msgid "Comedy / Feel Good"
+msgstr "喜剧 / 轻松愉快"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:224
+msgid "Coming Soon to Theaters"
+msgstr "即将在影院上映"
+
+#: comments.php:53
+msgid "Comments are closed."
+msgstr "评论已关闭。"
+
+#. 1: comment count, 2: title
+#: comments.php:28
+#, php-format
+msgctxt "comments title"
+msgid "%1$s comment on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s comments on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s 对“%2$s”的评论"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1213
+msgid "Community / Friends"
+msgstr "社区 / 朋友"
+
+#: inc/mega-menu.php:172
+msgid "Compact (640px)"
+msgstr "紧凑（640px）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1019
+msgid "Completed / Done"
+msgstr "已完成 / 完成"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:39
+msgid ""
+"Configure grid columns, poster badges, search/filter bars, and studio "
+"branding."
+msgstr "配置网格列、海报徽章、搜索/筛选栏和工作室品牌。"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:38
+msgid ""
+"Configure playback behavior, ambient glow lighting, and server switching."
+msgstr "配置播放行为、环境光效和服务器切换。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:661
+msgid "Configure section"
+msgstr "配置部分"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:29
+msgid ""
+"Configure your homepage layout, drag-and-drop feed rows, and content source."
+msgstr "配置首页布局、拖放信息流行和内容源。"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:38
+msgid "Container"
+msgstr "容器"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:265
+msgid "Container Max Width (px)"
+msgstr "容器最大宽度（px）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:49
+msgid "Container Width (px)"
+msgstr "容器宽度（px）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:61
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:136
+msgid "Content"
+msgstr "内容"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:861
+msgid "Content box width (px)"
+msgstr "内容框宽度（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:125
+msgid "Content max width (px)"
+msgstr "内容最大宽度（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:89
+msgid "Content Padding"
+msgstr "内容内边距"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:691
+msgid "Content Query & Filters"
+msgstr "内容查询与筛选"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:877
+msgid "Content Source & Query"
+msgstr "内容源与查询"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:72
+msgid "Content Style"
+msgstr "内容样式"
+
+#: inc/mega-menu-blocks.php:469
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:53
+msgid "Content type"
+msgstr "内容类型"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:853
+msgid "Content width"
+msgstr "内容宽度"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:38
+msgid "Continue Watching (User History)"
+msgstr "继续观看（用户历史）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1181
+msgid "Continue Watching Settings"
+msgstr "继续观看设置"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:38
+msgid ""
+"Control watch page layout, action buttons, and recommendation rows for "
+"single movies."
+msgstr "控制单部电影观看页面布局、操作按钮和推荐行。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:147
+msgid "Copyright Text"
+msgstr "版权文本"
+
+#: inc/github-theme-updater.php:179
+msgid "Could not rename the theme update package folder."
+msgstr "无法重命名主题更新包文件夹。"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:75
+msgid ""
+"Creates an immersive colored glow effect behind the video player matching "
+"the video scene."
+msgstr "在视频播放器后方创建与视频场景匹配的沉浸式彩色光晕效果。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1282
+msgid "Crime / Mystery / Thriller"
+msgstr "犯罪 / 悬疑 / 惊悚"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:171
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:491
+msgid "Custom"
+msgstr "自定义"
+
+#: inc/mega-menu.php:177
+msgid "Custom (px)"
+msgstr "自定义（像素）"
+
+#: inc/menu-icons.php:295
+msgid "Custom / Upload"
+msgstr "自定义 / 上传"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:358
+msgid "Custom Class"
+msgstr "自定义类"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:246
+msgid "Custom Label"
+msgstr "自定义标签"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:68
+msgid "Custom Link"
+msgstr "自定义链接"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:180
+msgid "Custom Palette"
+msgstr "自定义调色板"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:101
+msgid "Custom rail logo / icon mark"
+msgstr "自定义轨道标志 / 图标标记"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:498
+msgid "Custom ratio (W/H)"
+msgstr "自定义比例（宽/高）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:41
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1245
+msgid "Custom Shortcode"
+msgstr "自定义短代码"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:284
+msgid "Custom URL (Optional)"
+msgstr "自定义URL（可选）"
+
+#: inc/mega-menu.php:187
+msgid "Custom width (px)"
+msgstr "自定义宽度（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:21
+msgid "Customize the \"Page Not Found\" error page."
+msgstr "自定义“页面未找到”错误页面。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:970
+msgid "Dark Mode / Night"
+msgstr "深色模式 / 夜间"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:170
+msgid "Dark overlay on top of the background image for readability."
+msgstr "背景图像上叠加深色遮罩以提高可读性。"
+
+#: inc/mega-menu.php:173
+msgid "Default (860px)"
+msgstr "默认（860像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:157
+msgid "Default Background Image"
+msgstr "默认背景图像"
+
+#: inc/styles/class-hello-movieengine-style-registry.php:28
+msgid "Default Hello MovieEngine layout and spacing."
+msgstr "默认MovieEngine布局和间距。"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:139
+msgid "Default Icon"
+msgstr "默认图标"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:247
+msgid "Default is based on type"
+msgstr "默认基于类型"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:102
+msgid "Default Video Quality"
+msgstr "默认视频质量"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:392
+msgid "Default: View All"
+msgstr "默认：查看全部"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1025
+msgid "Department / Role"
+msgstr "部门 / 角色"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:475
+msgid "Descending"
+msgstr "降序"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:777
+msgid "Descending (High to Low)"
+msgstr "降序（从高到低）"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:45
+msgid "Description"
+msgstr "描述"
+
+#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:31
+msgid "DESIGN"
+msgstr "设计"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:46
+msgid "Design Pack Selection"
+msgstr "设计包选择"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1223
+msgid "Diamond / Exclusive"
+msgstr "钻石 / 独家"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1029
+msgid "Directing (Directors)"
+msgstr "导演（导演）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:741
+msgid "Disc / CD / DVD"
+msgstr "光盘 / CD / DVD"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1099
+msgid "Discussion / Comments"
+msgstr "讨论 / 评论"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1039
+msgid "Dislike"
+msgstr "不喜欢"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:61
+msgid "Display On"
+msgstr "显示"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:78
+msgid "Display text labels underneath item icons."
+msgstr "在项目图标下方显示文本标签。"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:50
+msgid "Display the fixed bottom navigation bar."
+msgstr "显示固定底部导航栏。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1317
+msgid "Documentary / Biography"
+msgstr "纪录片 / 传记"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:980
+msgid "Dot Indicators"
+msgstr "圆点指示器"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:74
+msgid ""
+"Drag and drop rows to reorder. Toggle visibility (👁️) or expand (▾) to "
+"configure parameters."
+msgstr "拖放行以重新排序。切换可见性（👁）或展开（▾）以配置参数。"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:113
+msgid ""
+"Drag items to reorder. Expand an item to configure type, label, icon, and "
+"visibility."
+msgstr "拖动项目以重新排序。展开项目以配置类型、标签、图标和可见性。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:650
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:216
+msgid "Drag to reorder"
+msgstr "拖动以重新排序"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1292
+msgid "Drama / Emotional"
+msgstr "剧情 / 情感"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:227
+msgid "Dropdown & Mega Menu Background"
+msgstr "下拉菜单和超级菜单背景"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:745
+msgid "e.g. 101, 204, 315 (leave blank for dynamic query)"
+msgstr "例如：101, 204, 315（留空用于动态查询）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:881
+msgid "e.g. 101, 204, 315 (leave blank for preset)"
+msgstr "例如：101, 204, 315（留空用于预设）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:684
+msgid "e.g. Trending Now"
+msgstr "例如：正在流行"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:481
+msgid "e.g. warner-bros, 42"
+msgstr "例如：warner-bros, 42"
+
+#. %s: post title
+#: inc/template-tags.php:71 template-parts/content-page.php:37
+#, php-format
+msgid "Edit <span class=\"screen-reader-text\">%s</span>"
+msgstr "编辑 <span class=\"screen-reader-text\">%s </span>"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:224
+msgid "Edit item"
+msgstr "编辑项目"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1322
+msgid "Educational / Academy"
+msgstr "教育 / 学院"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:99
+msgid "Effect layers"
+msgstr "效果图层"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:946
+msgid "Enable Autoplay"
+msgstr "启用自动播放"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:49
+msgid "Enable Bottom Navigation"
+msgstr "启用底部导航"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:142
+msgid "Enable Comments / Reviews"
+msgstr "启用评论 / 评价"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1063
+msgid "Enable Horizontal Slider Carousel"
+msgstr "启用水平滑块轮播"
+
+#: inc/mega-menu.php:138
+msgid "Enable Mega Menu"
+msgstr "启用超级菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:109
+msgid "Enable Sidebar"
+msgstr "启用侧边栏"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:54
+msgid "Enable site animations"
+msgstr "启用网站动画"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:300
+msgid "Enable this menu item"
+msgstr "启用此菜单项"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:379
+msgid ""
+"Enter any FontAwesome 6 class name (e.g. fa-solid fa-sparkles, fa-regular fa-"
+"bell) or custom class:"
+msgstr ""
+"输入任意 FontAwesome 6 类名（例如：fa-solid fa-sparkles, fa-regular fa-bell）或自定义类："
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:99
+msgid "Episode 1 First (ASC)"
+msgstr "第 1 集优先（升序）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:275
+msgid "Episodes Count Per Season"
+msgstr "每季集数"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:261
+msgid "Episodes Grid Columns (Desktop)"
+msgstr "剧集网格列数（桌面）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:94
+msgid "Episodes Sorting Order"
+msgstr "剧集排序顺序"
+
+#: inc/template-functions.php:392
+msgid "Error 404"
+msgstr "404错误"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:291
+msgid "Everyone"
+msgstr "所有人"
+
+#: inc/menu-icons.php:314
+msgid "Examples: fa-solid fa-film, fa-regular fa-user, fa-thin fa-house"
+msgstr "示例：fa-solid fa-film, fa-regular fa-user, fa-thin fa-house"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:484
+msgid "Exclude (term IDs or slugs)"
+msgstr "排除（术语ID或别名）"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:89
+msgid "Exclude Pages"
+msgstr "排除页面"
+
+#: inc/class-hello-movieengine-bottom-nav.php:826
+msgid "Exit Fullscreen"
+msgstr "退出全屏"
+
+#: inc/class-hello-movieengine-bottom-nav.php:840
+msgid "Explore / Discover"
+msgstr "探索/发现"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1074
+msgid "External Website"
+msgstr "外部网站"
+
+#: inc/mega-menu.php:175
+msgid "Extra wide (1280px)"
+msgstr "超宽（1280像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:162
+msgid "Facebook URL"
+msgstr "Facebook URL"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:109
+msgid "Fade rows in as you scroll. Uses one lightweight IntersectionObserver."
+msgstr "滚动时淡入行。使用一个轻量级IntersectionObserver。"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:158
+msgid ""
+"Fallback when a page has no banner image. Per-page: Page title banner "
+"sidebar, else featured image."
+msgstr "页面没有横幅图片时的后备方案。逐页：页面标题横幅侧边栏，否则使用特色图片。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1302
+msgid "Fantasy / Sci-Magic"
+msgstr "奇幻/科幻魔法"
+
+#: inc/class-hello-movieengine-bottom-nav.php:751
+msgid "Fast Forward"
+msgstr "快进"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1149
+msgid "Fast Play / Energy"
+msgstr "快速播放/能量"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1024
+msgid "Favorites / Heart"
+msgstr "收藏/心形"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1044
+msgid "Featured / Recommendations"
+msgstr "精选/推荐"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:138
+msgid "Featured Spotlight"
+msgstr "精选焦点"
+
+#: inc/class-hello-movieengine-bottom-nav.php:631
+msgid "Filmstrip / Reel"
+msgstr "胶片条/卷轴"
+
+#: inc/class-hello-movieengine-bottom-nav.php:920
+msgid "Filter / Sort Movies"
+msgstr "筛选/排序电影"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:126
+msgid "Filter Bar: Genre Dropdown"
+msgstr "筛选栏：类型下拉菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:114
+msgid "Filter Bar: Search Input"
+msgstr "筛选栏：搜索输入框"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:150
+msgid "Filter Bar: Sorting Dropdown"
+msgstr "筛选栏：排序下拉菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:138
+msgid "Filter Bar: Year Dropdown"
+msgstr "筛选栏：年份下拉菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:215
+msgid "Fixed / Scrolled Header Background"
+msgstr "固定/滚动页眉背景"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:101
+msgid "Fixed Header On"
+msgstr "固定页眉开启"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:74
+msgid "Fixed left navigation (all pages)"
+msgstr "固定左侧导航（所有页面）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:945
+msgid "Folder / Category"
+msgstr "文件夹/分类"
+
+#: inc/menu-icons.php:313
+msgid "Font Awesome / thin icon class"
+msgstr "Font Awesome/细图标类"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:25
+msgid "Footer"
+msgstr "页脚"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:45
+msgid "Footer area fill. Supports transparency."
+msgstr "页脚区域填充。支持透明度。"
+
+#. %d: footer column number
+#: inc/widgets.php:27
+msgid "Footer Column %d"
+msgstr "页脚列 %d"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:113
+msgid "Footer Margin"
+msgstr "页脚边距"
+
+#: inc/theme-setup.php:50 inc/templates/footer/style-two/default.php:50
+#: inc/templates/footer/style-one/default.php:50
+msgid "Footer Menu"
+msgstr "页脚菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:126
+msgid "Footer Padding"
+msgstr "页脚内边距"
+
+#. %d: footer column number
+#: inc/widgets.php:31
+msgid "Footer widget area column %d."
+msgstr "页脚小工具区域列 %d。"
+
+#: inc/mega-menu.php:213
+msgid ""
+"For items nested under a mega menu parent. Styles this link as a column "
+"title."
+msgstr "对于嵌套在超级菜单父项下的项目。将此链接样式设置为列标题。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1238
+msgid "Free Trial / Gift Code"
+msgstr "免费试用/礼品代码"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:45
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:105
+msgid "Front Page"
+msgstr "首页"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:28
+msgid "Front Page (Homepage Builder)"
+msgstr "首页（首页构建器）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:76
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:75
+msgid "Full Width"
+msgstr "全宽"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:855
+msgid "Full width"
+msgstr "全宽"
+
+#: inc/styles/class-hello-movieengine-style-registry.php:32
+msgid ""
+"Full-width home rows and streaming-style sections (themoviestime-style)."
+msgstr "全宽首页行和流式风格板块（themoviestime风格）。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:821
+msgid "Fullscreen / Theater"
+msgstr "全屏 / 影院"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:68
+msgid "Fullwidth"
+msgstr "全宽"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:153
+msgid "Fullwidth Cinema"
+msgstr "全宽影院"
+
+#: inc/class-hello-movieengine-bottom-nav.php:855
+msgid "Gallery Layout"
+msgstr "画廊布局"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:375
+msgid "Gap between items (px)"
+msgstr "项目间距（像素）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-tabs-control.php:28
+msgid "GENERAL"
+msgstr "常规"
+
+#: inc/customizer/class-hello-movieengine-customizer.php:61
+msgid "General Options"
+msgstr "常规选项"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:38
+msgid "General Settings"
+msgstr "常规设置"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1144
+msgid "Genre Bar Settings"
+msgstr "类型栏设置"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:37
+msgid "Genre Category Bar"
+msgstr "类型分类栏"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:751
+msgid "Genre Slug"
+msgstr "类型别名"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:931
+msgid "Genre Slug (optional)"
+msgstr "类型别名（可选）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:339
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:66
+msgid "Genres"
+msgstr "类型"
+
+#: inc/menu-icons.php:294
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:357
+msgid "Genres & Moods"
+msgstr "类型与心情"
+
+#: inc/class-hello-movieengine-bottom-nav.php:870
+msgid "Genres / Tags"
+msgstr "类型 / 标签"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:52
+msgid "Global Left Navigation"
+msgstr "全局左侧导航"
+
+#: inc/templates/navigation/style-two/side-rail.php:34
+msgid "Global navigation"
+msgstr "全局导航"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:139
+msgid "Global website colors and branding palette for your theme."
+msgstr "主题的全局网站颜色和品牌调色板。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1114
+msgid "Grid"
+msgstr "网格"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1152
+msgid "Grid Cards"
+msgstr "网格卡片"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:191
+msgid "Grid Columns: Desktop (>1200px)"
+msgstr "网格列：桌面端（>1200px）"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:205
+msgid "Grid Columns: Laptop (992px - 1199px)"
+msgstr "网格列：笔记本电脑（992px - 1199px）"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:233
+msgid "Grid Columns: Mobile (<768px)"
+msgstr "网格列：移动端（<768px）"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:219
+msgid "Grid Columns: Tablet (768px - 991px)"
+msgstr "网格列：平板电脑（768px - 991px）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:82
+msgid "Grid View"
+msgstr "网格视图"
+
+#: inc/mega-menu-blocks.php:134
+msgid "HD"
+msgstr "高清"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:25
+msgid "Header"
+msgstr "页眉"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:203
+msgid "Header Background (Default)"
+msgstr "页眉背景（默认）"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:85
+msgid "Header Max Width (px)"
+msgstr "页眉最大宽度（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:183
+msgid "Header Padding"
+msgstr "页眉内边距"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:54
+msgid "Header Style"
+msgstr "页眉样式"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:70
+msgid "Header Width"
+msgstr "页眉宽度"
+
+#: inc/class-hello-movieengine-bottom-nav.php:771
+msgid "Headphones"
+msgstr "耳机"
+
+#. Name of the theme
+msgid "Hello MovieEngine"
+msgstr "你好 MovieEngine"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1164
+msgid "Help / FAQ"
+msgstr "帮助 / 常见问题"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:326
+msgid "Hero Backdrop Overlay Opacity"
+msgstr "主视觉背景遮罩不透明度"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:340
+msgid "Hero Banner"
+msgstr "主视觉横幅"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:841
+msgid "Hero Banner Style"
+msgstr "主视觉横幅样式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:32
+msgid "Hero Billboard / Banner"
+msgstr "主视觉广告牌 / 横幅"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:872
+msgid "Hero Height (vh or px)"
+msgstr "主视觉高度（vh 或 px）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:352
+msgid "Hero minimum height (vh)"
+msgstr "主视觉最小高度（vh）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:366
+msgid "Hero overlay color"
+msgstr "主视觉遮罩颜色"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:310
+msgid "Hero section height (vh)"
+msgstr "主视觉区域高度（vh）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:838
+msgid "Hero Style & Layout"
+msgstr "主视觉样式与布局"
+
+#: inc/class-hello-movieengine-bottom-nav.php:965
+msgid "Hide / Unseen"
+msgstr "隐藏 / 未显示"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:101
+msgid "Hide footer on front page"
+msgstr "在首页隐藏页脚"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:89
+msgid "Hide page title on front page"
+msgstr "在首页隐藏页面标题"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:90
+msgid "Hides the default page heading bar on the homepage."
+msgstr "在首页隐藏默认页面标题栏。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:268
+#: inc/class-hello-movieengine-bottom-nav.php:621
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:60
+msgid "Home"
+msgstr "首页"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:80
+msgid "Home Button Text"
+msgstr "首页按钮文本"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:55
+msgid "Homepage Content Source"
+msgstr "首页内容来源"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:73
+msgid "Homepage Section Manager"
+msgstr "首页区块管理器"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1277
+msgid "Horror / Paranormal"
+msgstr "恐怖/超自然"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:194
+msgid "How far content is inset. Labels expand over the hero on hover."
+msgstr "内容缩进距离。标签在悬停时展开覆盖在英雄区域上。"
+
+#. URI of the theme
+#. Author URI of the theme
+msgid "https://movieengine.pro/"
+msgstr "https://movieengine.pro/"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:62
+msgid "Hybrid"
+msgstr "混合"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:157
+msgid "Icon Color (Default)"
+msgstr "图标颜色（默认）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:193
+msgid "Icon column width (px)"
+msgstr "图标列宽（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:60
+msgid "Image Height"
+msgstr "图片高度"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:81
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:169
+msgid "Image Overlay Color"
+msgstr "图片叠加颜色"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1253
+msgid "Inbox / Contact"
+msgstr "收件箱/联系"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:480
+msgid "Include only (term IDs or slugs)"
+msgstr "仅包含（术语ID或别名）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:427
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:959
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1086
+msgid "Infinite Loop"
+msgstr "无限循环"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:69
+msgid "Inline Cinema"
+msgstr "内联影院"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:127
+msgid "Inner space inside the footer wrapper (outside widget columns)."
+msgstr "页脚包装器内部空间（小部件列之外）。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:164
+msgid "Instagram URL"
+msgstr "Instagram URL"
+
+#: template-parts/content-none.php:33
+msgid ""
+"It seems we can't find what you're looking for. Perhaps searching can help."
+msgstr "似乎我们找不到您要找的内容。也许搜索可以帮助您。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:466
+msgid "Item count"
+msgstr "项目数量"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:252
+msgid "Item Icon"
+msgstr "项目图标"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:235
+msgid "Item Type"
+msgstr "项目类型"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:788
+msgid "Items Count"
+msgstr "项目数"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:168
+msgid "Label Text Color (Default)"
+msgstr "标签文本颜色（默认）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:492
+msgid "Landscape"
+msgstr "横向"
+
+#: inc/mega-menu-blocks.php:505
+msgid "Landscape (title on poster)"
+msgstr "横向（标题在海报上）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:759
+msgid "Language"
+msgstr "语言"
+
+#: inc/customizer/class-hello-movieengine-customizer.php:177
+msgid "Laptop"
+msgstr "笔记本电脑"
+
+#: inc/mega-menu-blocks.php:480
+msgid "Latest"
+msgstr "最新"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:98
+msgid "Latest First (DESC)"
+msgstr "最新优先（降序）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:898
+msgid "Latest Releases"
+msgstr "最新发布"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:43
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1112
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1148
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1218
+msgid "Layout"
+msgstr "布局"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:784
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1048
+msgid "Layout & Display"
+msgstr "布局与显示"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:249
+msgid "Layout & Style Tokens"
+msgstr "布局与样式令牌"
+
+#. %s: post title
+#: inc/template-tags.php:58
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr "发表评论 <span class=\"screen-reader-text\">在 %s 上 </span>"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:388
+msgid "Leave blank for default archive"
+msgstr "留空以使用默认存档"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:81
+msgid "Leave blank for default: \"Back to Home\"."
+msgstr "留空以使用默认：“返回首页”。"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:33
+msgid "Leave blank for default: \"Page Not Found\"."
+msgstr "留空以使用默认：“页面未找到”。"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:46
+msgid "Leave blank for the default message."
+msgstr "留空以使用默认消息。"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:113
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:62
+msgid "Left"
+msgstr "左"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:208
+msgid "Left scrim width — layer 1 (px)"
+msgstr "左侧遮罩宽度 - 第1层（像素）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:222
+msgid "Left scrim width — layer 2 on hover (px)"
+msgstr "左侧遮罩宽度 - 悬停时第2层（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:126
+msgid "Left Sidebar"
+msgstr "左侧边栏"
+
+#: inc/class-hello-movieengine-bottom-nav.php:975
+msgid "Light Mode / Day"
+msgstr "浅色模式 / 白天"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1034
+msgid "Like / Thumbs Up"
+msgstr "喜欢 / 点赞"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:81
+msgid "Like Button"
+msgstr "点赞按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:93
+msgid ""
+"Line above the footer. Leave empty to use the global border color from "
+"Colors."
+msgstr "页脚上方线条。留空以使用颜色中的全局边框颜色。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:354
+msgid "Link"
+msgstr "链接"
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:69
+msgid "Link / Unlink values"
+msgstr "链接 / 取消链接值"
+
+#: inc/mega-menu-blocks.php:379
+msgid "Link column (default)"
+msgstr "链接列（默认）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:699
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:886
+msgid "List data source"
+msgstr "列表数据源"
+
+#: inc/template-tags.php:46
+msgctxt "list item separator"
+msgid ", "
+msgstr "，"
+
+#: inc/class-hello-movieengine-bottom-nav.php:865
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:81
+msgid "List View"
+msgstr "列表视图"
+
+#: inc/class-hello-movieengine-bottom-nav.php:701
+msgid "Live Broadcast / Stream"
+msgstr "直播 / 流媒体"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1104
+msgid "Live Chat"
+msgstr "实时聊天"
+
+#: inc/class-hello-movieengine-bottom-nav.php:890
+msgid "Location / Regions"
+msgstr "位置 / 地区"
+
+#: inc/templates/header/style-two/solid.php:74
+#: inc/templates/header/style-two/transparent.php:75
+#: inc/templates/header/style-one/solid.php:74
+#: inc/templates/header/style-one/transparent.php:75
+msgid "Log In"
+msgstr "登录"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1179
+msgid "Log In / Sign In"
+msgstr "登录 / 注册"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1184
+msgid "Log Out"
+msgstr "退出登录"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:292
+msgid "Logged In Only"
+msgstr "仅登录用户"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:293
+msgid "Logged Out Only"
+msgstr "仅未登录用户"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:489
+msgid "Logo / card aspect ratio"
+msgstr "Logo / 卡片宽高比"
+
+#: inc/widgets.php:17
+msgid "Main sidebar widget area."
+msgstr "主边栏小工具区域。"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:38
+msgid ""
+"Manage season tabs, episode grids, and recommendation rows for web series "
+"and TV shows."
+msgstr "管理网络剧和电视节目的剧集标签、剧集网格和推荐行。"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:55
+msgid "Master switch. Off = no motion.css / motion.js loaded (best for speed)."
+msgstr "总开关。关闭 = 不加载 motion.css / motion.js（最利于速度）。"
+
+#: inc/mega-menu.php:176
+msgid "Match hero / content column"
+msgstr "匹配主视觉 / 内容列"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1156
+msgid "Max Genres Count"
+msgstr "最大类型数量"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1188
+msgid "Max History Items"
+msgstr "最大历史项目数"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1125
+msgid "Max Studios Limit"
+msgstr "最大工作室限制"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:50
+msgid ""
+"Max width of the main content area and the boxed header (unless Header → "
+"Header Max Width is set)."
+msgstr "主内容区域和盒式页眉的最大宽度（除非设置了页眉 → 页眉最大宽度）。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:266
+msgid "Maximum width for the main content container."
+msgstr "主内容容器的最大宽度。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:816
+msgid "Medal"
+msgstr "奖牌"
+
+#: inc/mega-menu.php:210
+msgid "Mega column heading"
+msgstr "超级菜单标题"
+
+#: inc/mega-menu.php:147
+msgid "Mega Menu Columns"
+msgstr "超级菜单列"
+
+#: inc/mega-menu.php:166
+msgid "Mega menu container width"
+msgstr "超级菜单容器宽度"
+
+#: inc/mega-menu-blocks.php:373
+msgid "Mega panel block"
+msgstr "超级菜单面板块"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1228
+msgid "Membership / Billing"
+msgstr "会员 / 计费"
+
+#: inc/templates/header/style-two/solid.php:80
+#: inc/templates/header/style-two/transparent.php:81
+#: inc/templates/header/style-one/solid.php:80
+#: inc/templates/header/style-one/transparent.php:81
+msgid "Menu"
+msgstr "菜单"
+
+#: inc/menu-icons.php:78
+msgid "Menu icon"
+msgstr "菜单图标"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:112
+msgid "Menu Items (3–5 recommended)"
+msgstr "菜单项（建议3-5个）"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:27
+msgid ""
+"Menu items here power Style One mobile bottom navigation and Style Two fixed "
+"left navigation on all pages."
+msgstr "此处菜单项为所有页面上的样式一移动端底部导航和样式二固定左侧导航提供支持。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:239
+msgid "Menu Link Color"
+msgstr "菜单链接颜色"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:250
+msgid "Menu Link Hover Color"
+msgstr "菜单链接悬停颜色"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:136
+msgid "Menu location for left rail"
+msgstr "左侧导航菜单位置"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:126
+msgid "Metadata Only (Fast)"
+msgstr "仅元数据（快速）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:796
+msgid "Microphone"
+msgstr "麦克风"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:84
+msgid "Min Height (px)"
+msgstr "最小高度（像素）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:326
+msgid "Minimum card width in sliders (px)"
+msgstr "滑块中卡片最小宽度（像素）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1009
+msgid "Minus (-)"
+msgstr "减号（-）"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:65
+msgid "Mobile (≤ 767px)"
+msgstr "移动端（≤ 767像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:66
+msgid "Mobile + Tablet"
+msgstr "移动端 + 平板"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:26
+msgid "Mobile Bottom Navigation"
+msgstr "移动端底部导航"
+
+#: inc/templates/navigation/style-two/bottom-nav.php:31
+#: inc/templates/navigation/style-one/bottom-nav.php:31
+msgid "Mobile Navigation"
+msgstr "移动端导航"
+
+#: inc/class-hello-movieengine-bottom-nav.php:726
+msgid "Mobile Phone"
+msgstr "移动电话"
+
+#: inc/class-hello-movieengine-bottom-nav.php:721
+msgid "Monitor / Display"
+msgstr "显示器 / 屏幕"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:713
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:899
+msgid "Most Popular"
+msgstr "最受欢迎"
+
+#: inc/mega-menu-blocks.php:481
+msgid "Most viewed"
+msgstr "浏览量最高"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:35
+msgid "Motion & Performance"
+msgstr "动效与性能"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:75
+msgid "Motion intensity"
+msgstr "动效强度"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:311
+msgid "Move Down"
+msgstr "下移"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:307
+msgid "Move Up"
+msgstr "上移"
+
+#: inc/mega-menu-blocks.php:270
+msgid "Movie"
+msgstr "电影"
+
+#: inc/customizer/class-hello-movieengine-customizer.php:75
+msgid "Movie & OTT Streaming"
+msgstr "电影与OTT流媒体"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:38
+msgid "Movie & Series Archive"
+msgstr "电影与剧集存档"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:33
+msgid "Movie / Series Carousel (Slider)"
+msgstr "电影 / 剧集轮播（滑块）"
+
+#: inc/mega-menu-blocks.php:381
+msgid "Movie / series row"
+msgstr "电影 / 剧集行"
+
+#: inc/template-functions.php:403
+#: inc/templates/movie-engine/style-two/browse-library.php:17
+msgid "Movie Archive"
+msgstr "电影存档"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1169
+msgid "Movie Info / Details"
+msgstr "电影信息 / 详情"
+
+#: inc/movie-engine-compat.php:102
+#: inc/class-hello-movieengine-bottom-nav.php:275 inc/mega-menu-blocks.php:471
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:61
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:28
+msgid "Movies"
+msgstr "电影"
+
+#. 1: opening accent span, 2: closing span
+#: inc/templates/movie-engine/style-two/browse-library.php:28
+#, php-format
+msgid "Movies %1$sArchive%2$s"
+msgstr "电影 %1$s存档%2$s"
+
+#: inc/class-hello-movieengine-bottom-nav.php:626
+msgid "Movies / Film"
+msgstr "电影 / 影片"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:737
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:924
+msgid "Movies Only"
+msgstr "仅电影"
+
+#: inc/class-hello-movieengine-bottom-nav.php:801
+msgid "Music / OST"
+msgstr "音乐 / 原声带"
+
+#: inc/class-hello-movieengine-bottom-nav.php:791
+msgid "Mute Audio"
+msgstr "静音"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1119
+msgid "Mute Notifications"
+msgstr "静音通知"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:202
+msgid "Muted / Gray Color"
+msgstr "静音 / 灰色"
+
+#: inc/templates/header/style-two/solid.php:70
+#: inc/templates/header/style-two/transparent.php:71
+#: inc/templates/header/style-one/solid.php:70
+#: inc/templates/header/style-one/transparent.php:71
+msgid "My Account"
+msgstr "我的账户"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:465
+msgid "Name"
+msgstr "名称"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1036
+msgid "Name (A to Z)"
+msgstr "名称（A到Z）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:895
+msgid "Navigate / Quick Jump"
+msgstr "跳转 / 快速跳转"
+
+#: inc/menu-icons.php:291
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:354
+msgid "Navigation"
+msgstr "导航"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:101
+msgid "Navigation Items"
+msgstr "导航项"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:212
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:711
+msgid "New Releases"
+msgstr "新发布"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:370
+msgid "New Releases Items Count"
+msgstr "新发布项目数量"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:223
+msgid "New Releases Title"
+msgstr "新发布标题"
+
+#: index.php:37 archive.php:37 search.php:37
+msgid "Next"
+msgstr "下一个"
+
+#: inc/class-hello-movieengine-bottom-nav.php:761
+msgid "Next Episode"
+msgstr "下一集"
+
+#: single.php:62
+msgid "Next:"
+msgstr "下一个："
+
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:58
+msgid "No pages found."
+msgstr "未找到页面。"
+
+#: inc/mega-menu-blocks.php:320
+msgid "No titles found. Publish movies or series with Cine Movie Engine."
+msgstr "未找到标题。请使用Cine Movie Engine发布电影或剧集。"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:128
+msgid "None (Save Bandwidth)"
+msgstr "无（节省带宽）"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:61
+msgid "Note: Most modern browsers require muted audio for autoplay."
+msgstr "注意：大多数现代浏览器要求静音音频才能自动播放。"
+
+#: template-parts/content-none.php:12
+msgid "Nothing Found"
+msgstr "未找到内容"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1174
+msgid "Notice / Warning"
+msgstr "通知 / 警告"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1114
+msgid "Notifications / Alerts"
+msgstr "通知 / 提醒"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:725
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:912
+msgid "Now playing / On the air"
+msgstr "正在播放 / 正在播出"
+
+#: inc/mega-menu-blocks.php:515
+msgid "Number of posters"
+msgstr "海报数量"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:152
+msgid "Off = icons only until you hover the left bar (recommended)."
+msgstr "关闭 = 仅图标，直到悬停在左侧栏（推荐）。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1248
+msgid "Official Badge"
+msgstr "官方徽章"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1049
+msgid "Offline Downloads"
+msgstr "离线下载"
+
+#. 1: title
+#: comments.php:22
+#, php-format
+msgid "One comment on &ldquo;%1$s&rdquo;"
+msgstr "“%1$s”有一条评论"
+
+#: inc/customizer/controls/class-hello-movieengine-alpha-color-control.php:72
+msgid "Opacity"
+msgstr "不透明度"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:485
+msgid "Optional"
+msgstr "可选"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:56
+msgid "Optional photo or pattern behind the footer content."
+msgstr "页脚内容后可选的图片或图案。"
+
+#: inc/mega-menu-blocks.php:399
+msgid "Optional — defaults to parent menu title"
+msgstr "可选 - 默认为父菜单标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1206
+msgid "Optional — defaults to user dashboard history"
+msgstr "可选 - 默认为用户仪表板历史"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:285
+msgid "or /custom-link"
+msgstr "或 /custom-link"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:766
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1034
+msgid "Order By"
+msgstr "排序方式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:463
+msgid "Order by"
+msgstr "排序"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:730
+msgid "Order matches TMDb. Only titles already imported appear."
+msgstr "顺序匹配 TMDb。仅显示已导入的标题。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:806
+msgid "Oscars / Award"
+msgstr "奥斯卡 / 奖项"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:61
+msgid "OTT Builder"
+msgstr "OTT 构建器"
+
+#: inc/styles/class-hello-movieengine-style-registry.php:31
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:40
+msgid "OTT Feed (Style Two)"
+msgstr "OTT 信息流（样式二）"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:27
+msgid ""
+"OTT-style motion for Style One and Style Two. Turn off here to skip motion "
+"CSS/JS entirely. Honors the visitor's “reduce motion” system setting."
+msgstr "样式一和样式二的 OTT 风格动画。在此关闭可完全跳过动画 CSS/JS。尊重访客的“减少动态效果”系统设置。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:114
+msgid "Outer space around the footer block."
+msgstr "页脚块周围的外部空间。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:882
+msgid "Overrides preset below when entered."
+msgstr "输入时覆盖以下预设。"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:99
+msgid "Padding"
+msgstr "内边距"
+
+#: inc/template-functions.php:408
+msgid "Page"
+msgstr "页面"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:60
+msgid "Page Content"
+msgstr "页面内容"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:40
+msgid "Page Content (From Editor)"
+msgstr "页面内容（来自编辑器）"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:114
+msgid "Page fade-in on load"
+msgstr "加载时页面淡入"
+
+#: 404.php:18 inc/template-functions.php:464
+msgid "Page Not Found"
+msgstr "页面未找到"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:272
+msgid "Page Override (Optional)"
+msgstr "页面覆盖（可选）"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:20
+msgid "Page Title"
+msgstr "页面标题"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:111
+msgid "Pages"
+msgstr "页面"
+
+#: single.php:48 template-parts/content-page.php:24
+msgid "Pages:"
+msgstr "页面："
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:138
+msgid ""
+"Palette and layout tokens sync with Movie Engine Design settings (same as "
+"the plugin admin)."
+msgstr "调色板和布局令牌与 Movie Engine 设计设置同步（与插件管理相同）。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:656
+msgid "Pause"
+msgstr "暂停"
+
+#: inc/class-hello-movieengine-bottom-nav.php:661
+msgid "Pause Circle"
+msgstr "暂停圆形按钮"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:433
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:965
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1092
+msgid "Pause on Hover"
+msgstr "悬停时暂停"
+
+#: inc/movie-engine-compat.php:106
+msgid "People"
+msgstr "人物"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1150
+msgid "Pill Buttons"
+msgstr "药丸按钮"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1220
+msgid "Pills (Buttons)"
+msgstr "药丸（按钮）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:646
+msgid "Play"
+msgstr "播放"
+
+#: inc/class-hello-movieengine-bottom-nav.php:651
+msgid "Play Circle"
+msgstr "播放圆形按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:152
+msgid "Player with Sidebar"
+msgstr "带侧边栏的播放器"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:105
+msgid "Playlist Button"
+msgstr "播放列表按钮"
+
+#: inc/class-hello-movieengine-bottom-nav.php:999
+msgid "Plus (+)"
+msgstr "加号（+）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:676
+msgid "Popcorn / Snacks"
+msgstr "爆米花/零食"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:726
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:913
+msgid "Popular"
+msgstr "热门"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:157
+msgid "Popular Studios"
+msgstr "热门工作室"
+
+#: inc/class-hello-movieengine-bottom-nav.php:860
+msgid "Portal Layout"
+msgstr "门户布局"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:494
+msgid "Portrait"
+msgstr "纵向"
+
+#: inc/template-functions.php:395
+msgid "Post"
+msgstr "帖子"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:38
+msgid "Post Image"
+msgstr "帖子图片"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:735
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:921
+msgid "Post Type"
+msgstr "帖子类型"
+
+#: inc/customizer/class-hello-movieengine-customizer.php:90
+msgid "Post Types & Pages"
+msgstr "帖子类型与页面"
+
+#: inc/mega-menu-blocks.php:506
+msgid "Poster card (quality, play, rating)"
+msgstr "海报卡片（画质、播放、评分）"
+
+#: inc/mega-menu-blocks.php:510
+msgid ""
+"Poster card matches the library movie card: quality badge, play icon, rating,"
+" year."
+msgstr "海报卡片与影视库卡片一致：画质徽章、播放图标、评分、年份。"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:120
+msgid "Poster hover lift"
+msgstr "海报悬停上浮"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1154
+msgid "Power / Sleep"
+msgstr "电源/睡眠"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:148
+msgid "Preset Colors"
+msgstr "预设颜色"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:974
+msgid "Prev/Next Arrows"
+msgstr "上一个/下一个箭头"
+
+#: index.php:36 archive.php:36 search.php:36
+msgid "Previous"
+msgstr "上一个"
+
+#: inc/class-hello-movieengine-bottom-nav.php:756
+msgid "Previous Track"
+msgstr "上一首"
+
+#: single.php:61
+msgid "Previous:"
+msgstr "上一个："
+
+#: inc/templates/navigation/style-two/side-rail.php:67
+msgid "Primary"
+msgstr "主要"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:187
+msgid "Primary Color"
+msgstr "主色"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:192
+msgid "Primary Hover Color"
+msgstr "主悬停色"
+
+#: inc/theme-setup.php:49 inc/templates/header/style-two/solid.php:39
+#: inc/templates/header/style-two/transparent.php:40
+#: inc/templates/header/style-one/solid.php:39
+#: inc/templates/header/style-one/transparent.php:40
+msgid "Primary Menu"
+msgstr "主菜单"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:170
+msgid "Prime Blue"
+msgstr "Prime蓝色"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1134
+msgid "Private / Premium Lock"
+msgstr "私有/高级锁"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1208
+msgid "Profile Settings"
+msgstr "个人资料设置"
+
+#: inc/class-hello-movieengine-bottom-nav.php:696
+msgid "Projector / Cinema"
+msgstr "投影仪/影院"
+
+#: inc/mega-menu-blocks.php:380
+msgid "Promo banner"
+msgstr "促销横幅"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:827
+msgid "Quality (4K/HD)"
+msgstr "画质（4K/高清）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:460
+msgid "Query & Specific Items"
+msgstr "查询与特定项目"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:165
+msgid "Rail logo height (px)"
+msgstr "轨道栏高度（像素）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:179
+msgid "Rail width on large screens (px)"
+msgstr "大屏轨道栏宽度（像素）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:468
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:771
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1038
+msgid "Random"
+msgstr "随机"
+
+#: inc/class-hello-movieengine-bottom-nav.php:910
+msgid "Rankings / Stats"
+msgstr "排名/统计"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:815
+msgid "Rating Badge"
+msgstr "评分徽章"
+
+#. 1: link to WP admin new post page
+#: template-parts/content-none.php:21
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr "准备好发布你的第一篇文章了吗？ <a href=\"%1$s\">从这里开始 </a>。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1037
+msgid "Recently Added"
+msgstr "最近添加"
+
+#: inc/class-hello-movieengine-bottom-nav.php:940
+msgid "Recently Viewed"
+msgstr "最近观看"
+
+#: inc/mega-menu-blocks.php:385
+msgid ""
+"Reference layout: Promo banner (left) + link columns (top), Trending row "
+"full width at the bottom. Put Movie row last."
+msgstr "参考布局：促销横幅（左）+链接列（顶部），热门行在底部通栏。将影视行放在最后。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1084
+msgid "Refresh / Reload"
+msgstr "刷新/重新加载"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1198
+msgid "Register / Add Profile"
+msgstr "注册/添加个人资料"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:398
+msgid "Related Movies Count"
+msgstr "相关影视数量"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:288
+msgid "Related Movies Logic"
+msgstr "相关电影逻辑"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:275
+msgid "Related Movies Title"
+msgstr "相关电影标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:768
+msgid "Release Date"
+msgstr "上映日期"
+
+#: inc/class-hello-movieengine-bottom-nav.php:930
+msgid "Release Schedule"
+msgstr "上映安排"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:821
+msgid "Release Year"
+msgstr "上映年份"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:39
+msgid "Release Years Filter"
+msgstr "上映年份筛选"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1214
+msgid "Release Years Settings"
+msgstr "上映年份设置"
+
+#: inc/mega-menu-blocks.php:462
+msgid "Remove"
+msgstr "移除"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1089
+msgid "Remove / Clear"
+msgstr "移除/清除"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:315
+msgid "Remove Item"
+msgstr "移除项目"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:227
+msgid "Remove item"
+msgstr "移除项目"
+
+#: inc/customizer/sections/class-hello-movieengine-front-page-section.php:113
+msgid "Remove main content padding"
+msgstr "移除主要内容内边距"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:664
+msgid "Remove section"
+msgstr "移除区块"
+
+#: inc/class-hello-movieengine-bottom-nav.php:766
+msgid "Repeat / Loop"
+msgstr "重复/循环"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1268
+msgid "Reset Default"
+msgstr "重置默认"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1267
+msgid "Reset to standard OTT feed layout"
+msgstr "重置为标准OTT信息流布局"
+
+#: inc/class-hello-movieengine-bottom-nav.php:641
+msgid "Retro TV / Shows"
+msgstr "复古电视/节目"
+
+#: inc/class-hello-movieengine-bottom-nav.php:746
+msgid "Rewind (10s)"
+msgstr "后退（10秒）"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:115
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:60
+msgid "Right"
+msgstr "向右"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:130
+msgid "Right Sidebar"
+msgstr "右侧边栏"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1297
+msgid "Romance / Passion"
+msgstr "浪漫/激情"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:281
+msgid "Rounded corners for cards, posters, and buttons."
+msgstr "卡片、海报和按钮的圆角。"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:298
+msgid "Row side padding (px)"
+msgstr "行内边距（像素）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:236
+msgid "Rows & Cards"
+msgstr "行与卡片"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:121
+msgid "Scale posters on hover (desktop only)."
+msgstr "悬停时缩放海报（仅桌面端）。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1307
+msgid "Sci-Fi / Space Exploration"
+msgstr "科幻/太空探索"
+
+#: inc/class-hello-movieengine-bottom-nav.php:716
+msgid "Screen Share"
+msgstr "屏幕共享"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:108
+msgid "Scroll reveal (sections)"
+msgstr "滚动显现（区块）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:327
+#: inc/class-hello-movieengine-bottom-nav.php:835
+#: inc/template-functions.php:461
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:50
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:113
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:65
+#: inc/templates/header/style-two/solid.php:48
+#: inc/templates/header/style-two/transparent.php:49
+#: inc/templates/header/style-one/solid.php:48
+#: inc/templates/header/style-one/transparent.php:49
+msgid "Search"
+msgstr "搜索"
+
+#: inc/menu-icons.php:285
+msgid "Search icons…"
+msgstr "搜索图标…"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:348
+msgid "Search modern streaming, media, watchlist & UI icons..."
+msgstr "搜索现代流媒体、媒体、观看列表和UI图标…"
+
+#: inc/templates/movie-engine/style-two/archive/filter-bar.php:41
+msgid "Search movies..."
+msgstr "搜索电影…"
+
+#: inc/customizer/controls/class-hello-movieengine-page-select-control.php:46
+msgid "Search pages…"
+msgstr "搜索页面…"
+
+#: inc/template-functions.php:389
+msgid "Search Results"
+msgstr "搜索结果"
+
+#: inc/templates/movie-engine/style-two/archive/filter-bar.php:40
+msgid "Search TV series..."
+msgstr "搜索电视剧…"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:77
+msgid "Seasons Layout"
+msgstr "季布局"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:683
+msgid "Section Title / Heading"
+msgstr "区块标题/标题"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:312
+msgid "Section title size (rem)"
+msgstr "区块标题大小（rem）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:672
+msgid "Section Type"
+msgstr "区块类型"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1124
+msgid "Security / Parental Control"
+msgstr "安全/家长控制"
+
+#: inc/menu-icons.php:321
+msgid "Select an SVG from the Media Library or paste SVG markup below."
+msgstr "从媒体库选择SVG或在下方粘贴SVG标记。"
+
+#: inc/menu-icons.php:276
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:339
+msgid "Select Icon"
+msgstr "选择图标"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:63
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:126
+msgid "Select Pages"
+msgstr "选择页面"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:90
+msgid "Select pages where bottom navigation should be hidden."
+msgstr "选择底部导航应隐藏的页面。"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:122
+msgid "Select sidebar position for archive and single post pages."
+msgstr "选择存档和单篇文章页面的侧边栏位置。"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:42
+msgid "Select where the page title banner appears."
+msgstr "选择页面标题横幅出现的位置。"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:47
+msgid ""
+"Select your site layout style. Style Two enables the global OTT left "
+"navigation and cinema features."
+msgstr "选择您的网站布局样式。样式二启用全局OTT左侧导航和影院功能。"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:116
+msgid ""
+"Selected pages will disable the left rail and display the classic top "
+"header/menu instead (e.g. Blog, Contact, etc.)."
+msgstr "所选页面将禁用左侧栏，并显示经典顶部页眉/菜单（例如博客、联系等）。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1109
+msgid "Send / Direct"
+msgstr "发送 / 直接"
+
+#: inc/class-hello-movieengine-bottom-nav.php:291 inc/mega-menu-blocks.php:270
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:62
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:33
+msgid "Series"
+msgstr "系列"
+
+#: inc/class-hello-movieengine-bottom-nav.php:636
+msgid "Series / TV"
+msgstr "系列 / 电视"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:245
+msgid "Series Hero Backdrop Darkness (%)"
+msgstr "系列英雄背景暗度（%）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:230
+msgid "Series hero section height (vh)"
+msgstr "系列英雄区高度（vh）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:111
+msgid "Series Like Button"
+msgstr "系列点赞按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:135
+msgid "Series Share Button"
+msgstr "系列分享按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:123
+msgid "Series Watchlist Button"
+msgstr "系列观看列表按钮"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:382
+msgid "Set Custom Icon"
+msgstr "设置自定义图标"
+
+#: inc/menu-icons.php:327
+msgid "Set Custom SVG"
+msgstr "设置自定义SVG"
+
+#: inc/menu-icons.php:317
+msgid "Set Icon Class"
+msgstr "设置图标类"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1159
+msgid "Settings / Preferences"
+msgstr "设置 / 偏好"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:117
+msgid "Share Button"
+msgstr "分享按钮"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1064
+msgid "Share Movie"
+msgstr "分享电影"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:115
+msgid "Short opacity transition when the page appears."
+msgstr "页面出现时短暂透明度过渡。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:381
+msgid "Show \"View All\" link"
+msgstr "显示“查看全部”链接"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:102
+msgid "Show Archive Filter Bar"
+msgstr "显示归档筛选栏"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:69
+msgid "Show Back to Home Button"
+msgstr "显示返回首页按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:159
+msgid "Show Cast Row"
+msgstr "显示演员行"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:115
+msgid "Show default top header on specific pages"
+msgstr "在特定页面上显示默认顶部页眉"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:125
+msgid "Show description line"
+msgstr "显示描述行"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:440
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1099
+msgid "Show Dot Indicators"
+msgstr "显示圆点指示器"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:176
+msgid "Show Episode Comments"
+msgstr "显示剧集评论"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:164
+msgid "Show Episode Views Count"
+msgstr "显示剧集观看次数"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:49
+msgid "Show Featured Image"
+msgstr "显示特色图片"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1006
+msgid "Show IMDb Rating"
+msgstr "显示IMDb评分"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:77
+msgid "Show IMDb Star Rating"
+msgstr "显示IMDb星级评分"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:88
+msgid "Show logo in left rail"
+msgstr "在左侧栏中显示徽标"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1131
+msgid "Show Name Text"
+msgstr "显示名称文本"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:211
+msgid "Show New Releases Row"
+msgstr "显示新发行行"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:213
+msgid "Show New Series Row"
+msgstr "显示新系列行"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:41
+msgid "Show Page Title On"
+msgstr "显示页面标题"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:161
+msgid "Show primary-color border at the bottom of the header."
+msgstr "在页眉底部显示主色边框。"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:65
+msgid "Show Quality Badge (HD / 4K)"
+msgstr "显示质量徽章（HD / 4K）"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:263
+msgid "Show Related Movies Row"
+msgstr "显示相关电影行"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:89
+msgid "Show Release Year"
+msgstr "显示发行年份"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:138
+msgid "Show Search"
+msgstr "显示搜索"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:58
+msgid "Show Search Form"
+msgstr "显示搜索表单"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:64
+msgid "Show Seasons & Episodes"
+msgstr "显示季与集"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:189
+msgid "Show Series Cast Row"
+msgstr "显示剧集演员阵容行"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:88
+msgid "Show Server Switcher Pills"
+msgstr "显示服务器切换器药丸"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:110
+msgid "Show sidebar on blog and archive pages."
+msgstr "在博客和归档页面显示侧边栏。"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:175
+msgid "Show Studio Brand Logo"
+msgstr "显示工作室品牌标志"
+
+#: inc/customizer/sections/class-hello-movieengine-movie-archive-section.php:163
+msgid "Show Studio/Taxonomy Hero Banner"
+msgstr "显示工作室/分类专题横幅"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1012
+msgid "Show Synopsis Text"
+msgstr "显示剧情简介文本"
+
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:77
+msgid "Show Text Labels"
+msgstr "显示文本标签"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1169
+msgid "Show Title Counts (e.g. Action (42))"
+msgstr "显示标题计数（例如 动作 (42)）"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:130
+msgid "Show Title in Content"
+msgstr "在内容中显示标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:991
+msgid "Show Trailer Button"
+msgstr "显示预告片按钮"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:185
+msgid "Show Trending Row"
+msgstr "显示热门行"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:201
+msgid "Show Trending Series Row"
+msgstr "显示热门剧集行"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:237
+msgid "Show Upcoming Movies Row"
+msgstr "显示即将上映电影行"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:149
+msgid "Show User Menu"
+msgstr "显示用户菜单"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:997
+msgid "Show Watchlist Button"
+msgstr "显示观看清单按钮"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1184
+msgid ""
+"Shows unfinished movies/episodes with progress bar for logged-in users. "
+"Automatically hidden if user is a guest or history is empty."
+msgstr "为登录用户显示未完成的电影/剧集及进度条。如果用户是访客或历史记录为空，则自动隐藏。"
+
+#: inc/menu-icons.php:84
+msgid "Side rail icon"
+msgstr "侧栏图标"
+
+#: inc/widgets.php:15
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:98
+msgid "Sidebar"
+msgstr "侧边栏"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:20
+msgid "Sidebar & Layout"
+msgstr "侧边栏与布局"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:121
+msgid "Sidebar Position"
+msgstr "侧边栏位置"
+
+#: inc/customizer/sections/class-hello-movieengine-layout-section.php:143
+msgid "Sidebar Width (px)"
+msgstr "侧边栏宽度（像素）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:320
+msgid "Sign In"
+msgstr "登录"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:108
+msgid "Single Episode"
+msgstr "单集"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:148
+msgid "Single Episode Page Layout"
+msgstr "单集页面布局"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:106
+msgid "Single Movie"
+msgstr "单部电影"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:37
+msgid "Single Movie (Watch Page)"
+msgstr "单部电影（观看页面）"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:64
+msgid "Single Movie Layout"
+msgstr "单部电影布局"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:48
+msgid "Single Page"
+msgstr "单页"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:47
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:110
+msgid "Single Post"
+msgstr "单篇文章"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:107
+msgid "Single Series"
+msgstr "单部剧集"
+
+#: inc/class-hello-movieengine-bottom-nav.php:875
+msgid "Single Tag / Category"
+msgstr "单个标签/分类"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:23
+msgid "Site Style"
+msgstr "站点风格"
+
+#: header.php:36
+msgid "Skip to content"
+msgstr "跳到内容"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:410
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:940
+msgid "Slider & Carousel Options"
+msgstr "滑块与轮播选项"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:802
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1115
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1151
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1200
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1221
+msgid "Slider Carousel"
+msgstr "滑块轮播"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:868
+msgid "Slides Count"
+msgstr "幻灯片数量"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:467
+msgid "Slug"
+msgstr "别名"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1258
+msgid "Social Handle"
+msgstr "社交账号"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:157
+msgid "Social Links"
+msgstr "社交链接"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:58
+msgid "Solid"
+msgstr "实心"
+
+#: template-parts/content-none.php:28
+msgid ""
+"Sorry, nothing matched your search terms. Please try again with different "
+"keywords."
+msgstr "抱歉，没有找到与您的搜索词匹配的内容。请尝试其他关键词。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:775
+msgid "Sort Direction"
+msgstr "排序方向"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:472
+msgid "Sort direction"
+msgstr "排序方向"
+
+#: inc/mega-menu-blocks.php:478
+msgid "Source"
+msgstr "来源"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:284
+msgid "Space between rows (px)"
+msgstr "行间距（像素）"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:101
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:170
+msgid "Spacing"
+msgstr "间距"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:744
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:880
+msgid "Specific Post IDs (optional)"
+msgstr "特定文章ID（可选）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:419
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:950
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1078
+msgid "Speed (ms)"
+msgstr "速度（毫秒）"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1327
+msgid "Sports / Fitness"
+msgstr "体育/健身"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:493
+msgid "Square"
+msgstr "方形"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1051
+msgid "Stars Count"
+msgstr "星星数量"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1243
+msgid "Store / Merch"
+msgstr "商店/商品"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:169
+msgid "Stream Green"
+msgstr "流绿色"
+
+#: inc/menu-icons.php:290
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:353
+msgid "Streaming & Cinema"
+msgstr "流媒体与影院"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:164
+msgid ""
+"Streaming presets apply fixed palettes. Choose Custom to use the individual "
+"color pickers below."
+msgstr "流媒体预设应用固定调色板。选择“自定义”可使用下方的独立颜色选择器。"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:168
+msgid "Streaming Red"
+msgstr "流红色"
+
+#: movie-engine/taxonomy-studio.php:97
+msgid "Studio"
+msgstr "工作室"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:36
+msgid "Studio / Brand Chips"
+msgstr "工作室/品牌标签"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:270
+msgid "Studio chip bar styling"
+msgstr "工作室标签栏样式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1108
+msgid "Studio Display & Layout"
+msgstr "工作室显示与布局"
+
+#: inc/template-functions.php:406
+msgid "Studios"
+msgstr "工作室"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:73
+msgid "Style"
+msgstr "样式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:843
+msgid "Style 1 — Classic Fullwidth Billboard"
+msgstr "样式1 - 经典全宽广告牌"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1044
+msgid "Style 1 — Gradient overlay on photo"
+msgstr "样式1 - 照片上的渐变叠加"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:844
+msgid "Style 2 — Bottom Thumbnail Slider"
+msgstr "样式2 - 底部缩略图滑块"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1045
+msgid "Style 2 — Name & role below photo"
+msgstr "样式2 - 照片下方显示姓名与角色"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:845
+msgid "Style 3 — Compact Thumbnail Strip"
+msgstr "样式3 - 紧凑缩略图条"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:846
+msgid "Style 4 — Cinema Poster Cards"
+msgstr "样式4 - 影院海报卡片"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:847
+msgid "Style 5 — Arc / Curved Thumbnails Rail"
+msgstr "样式5 - 弧形/弯曲缩略图轨道"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:30
+msgid "Style One (Classic Cinema)"
+msgstr "样式一（经典影院）"
+
+#: inc/customizer/sections/site-style/class-hello-movieengine-site-style-section.php:34
+msgid "Style Two (OTT Streaming)"
+msgstr "样式二（OTT流媒体）"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:41
+msgid ""
+"Style Two is a full-site OTT streaming look (home, Movies/Series pages, "
+"singles, account). The left rail is global. Row, card, and hero options "
+"apply across those pages."
+msgstr "样式二是全站OTT流媒体外观（首页、电影/剧集页面、单集、账户）。左侧栏为全局。行、卡片和主视觉选项适用于这些页面。"
+
+#: inc/menu-icons.php:86
+msgid ""
+"Style Two left rail. Pick a thin line SVG, Font Awesome / FA Thin class, or "
+"upload custom SVG."
+msgstr "样式二左侧栏。选择细线SVG、Font Awesome / FA细类，或上传自定义SVG。"
+
+#: inc/mega-menu.php:181
+msgid ""
+"Style Two: panel overlays the hero/content column beside the side rail. "
+"Shrinks on smaller screens."
+msgstr "样式二：面板覆盖在侧栏旁边的英雄/内容列上。在较小屏幕上会缩小。"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:271
+msgid ""
+"Styles [movie_engine_studios] / taxonomy chip rows wherever they appear."
+msgstr "样式 [movie_engine_studios] / 分类标签行无论在何处出现。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:346
+msgid "Subscribe"
+msgstr "订阅"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:67
+msgid "Subscription"
+msgstr "订阅"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:126
+msgid ""
+"Subtitle under the title. On pages: custom sidebar text, else first "
+"paragraph with real text (shortcodes ignored). Hidden when empty."
+msgstr "标题下方的副标题。在页面上：自定义侧边栏文本，否则使用包含真实文本的第一段（忽略短代码）。为空时隐藏。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:736
+msgid "Subtitles / CC"
+msgstr "字幕 / 隐藏式字幕"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:80
+msgid "Subtle"
+msgstr "微妙"
+
+#: inc/customizer/sections/class-hello-movieengine-animation-section.php:76
+msgid ""
+"Subtle uses shorter, smaller moves. Cinematic is richer but slightly heavier."
+msgstr "微妙使用更短、更小的动作。电影感更丰富但稍显沉重。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1263
+msgid "Support Hotline"
+msgstr "支持热线"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:217
+msgid "Surface / Card Color"
+msgstr "表面 / 卡片颜色"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1079
+msgid "Surprise Me / Random"
+msgstr "惊喜我 / 随机"
+
+#: inc/class-hello-movieengine-bottom-nav.php:731
+msgid "Tablet"
+msgstr "平板电脑"
+
+#: inc/template-functions.php:417
+msgid "Tag"
+msgstr "标签"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:110
+msgid "Text Alignment"
+msgstr "文本对齐"
+
+#: inc/customizer/sections/class-hello-movieengine-colors-section.php:197
+msgid "Text Color"
+msgstr "文本颜色"
+
+#: 404.php:21
+msgid ""
+"The page you are looking for might have been removed, had its name changed, "
+"or is temporarily unavailable."
+msgstr "您查找的页面可能已被删除、名称已更改或暂时不可用。"
+
+#. Author of the theme
+msgid "ThemePul"
+msgstr "ThemePul"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1255
+msgid ""
+"This block will render any text, Gutenberg blocks, or Elementor content "
+"written inside your homepage editor."
+msgstr "此块将呈现您主页编辑器中编写的任何文本、Gutenberg 块或 Elementor 内容。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:82
+msgid "Tint over the background image for readability (e.g. dark rgba)."
+msgstr "叠加在背景图像上以提高可读性的色调（例如深色 rgba）。"
+
+#: inc/customizer/sections/class-hello-movieengine-404-section.php:32
+msgid "Title"
+msgstr "标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:770
+msgid "Title (Alphabetical)"
+msgstr "标题（按字母顺序）"
+
+#: inc/mega-menu-blocks.php:237
+msgid "Titles"
+msgstr "标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:721
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:908
+msgid "TMDb list (tmdb_type)"
+msgstr "TMDb 列表（tmdb_type）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:702
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:889
+msgid "TMDb — live list (imported titles only)"
+msgstr "TMDb - 实时列表（仅导入的标题）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:653
+msgid "Toggle Visibility"
+msgstr "切换可见性"
+
+#: inc/customizer/controls/class-hello-movieengine-spacing-control.php:59
+msgid "Top"
+msgstr "顶部"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:34
+msgid "Top 10 (Rank Numbers)"
+msgstr "前 10 名（排名数字）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:178
+msgid "Top 10 in Movies Today"
+msgstr "今日电影前 10 名"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:201
+msgid "Top 10 in TV Today"
+msgstr "今日电视前 10 名"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:257
+msgid "Top 10 row styling"
+msgstr "前 10 名行样式"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:694
+msgid ""
+"Top 10 supports Website presets (type) or TMDb lists (tmdb_type). Use Movies "
+"or TV Series post type below."
+msgstr "前 10 名支持网站预设（类型）或 TMDb 列表（tmdb_type）。请在下方使用电影或电视剧文章类型。"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:92
+#: inc/customizer/sections/class-hello-movieengine-bottom-nav-section.php:146
+msgid "Top Border Color"
+msgstr "顶部边框颜色"
+
+#: inc/class-hello-movieengine-bottom-nav.php:900
+msgid "Top Charts / Popular"
+msgstr "热门图表 / 热门"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:714
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:900
+msgid "Top Rated"
+msgstr "评分最高"
+
+#: inc/mega-menu-blocks.php:482
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:727
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:914
+msgid "Top rated"
+msgstr "评分最高"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1029
+msgid "Top Rated / Star"
+msgstr "评分最高 / 星级"
+
+#: inc/mega-menu.php:141
+msgid ""
+"Top-level items only. Turns the submenu into a multi-column panel on desktop."
+msgstr "仅顶级项目。将子菜单转换为桌面端多列面板。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1069
+msgid "Trailer Link"
+msgstr "预告片链接"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:59
+msgid "Transparent"
+msgstr "透明"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:55
+msgid ""
+"Transparent uses a fixed overlay on selected pages. Solid is always a normal "
+"header."
+msgstr "透明在选定页面上使用固定覆盖层。实心始终是普通页眉。"
+
+#: inc/mega-menu-blocks.php:256
+msgid "Trending"
+msgstr "趋势"
+
+#: inc/class-hello-movieengine-bottom-nav.php:845
+msgid "Trending / Hot"
+msgstr "趋势 / 热门"
+
+#: inc/class-hello-movieengine-bottom-nav.php:905
+msgid "Trending Down"
+msgstr "趋势下降"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:356
+msgid "Trending Items Count"
+msgstr "趋势项目数"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:166
+msgid "Trending Movies"
+msgstr "热门电影"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:710
+msgid "Trending Now"
+msgstr "当前热门"
+
+#. %s: studio name
+#: inc/templates/movie-engine/style-two/archive/studio-type-tabs.php:40
+#, php-format
+msgid "Trending on %s"
+msgstr "在%s上趋势"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:197
+msgid "Trending Row Title"
+msgstr "趋势行标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:897
+msgid "Trending Spotlight"
+msgstr "趋势焦点"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:724
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:911
+msgid "Trending this week"
+msgstr "本周趋势"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:723
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:910
+msgid "Trending today"
+msgstr "今日趋势"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:189
+msgid "Trending TV Shows"
+msgstr "热门电视节目"
+
+#: inc/class-hello-movieengine-bottom-nav.php:811
+msgid "Trophy / Winner"
+msgstr "奖杯 / 获胜者"
+
+#. 1: opening accent span, 2: closing span
+#: inc/templates/movie-engine/style-two/browse-library.php:22
+#, php-format
+msgid "TV %1$sSeries%2$s"
+msgstr "电视%1$s系列%2$s"
+
+#: inc/movie-engine-compat.php:104 inc/mega-menu-blocks.php:472
+msgid "TV Series"
+msgstr "电视系列"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:37
+msgid "TV Series & Episodes"
+msgstr "电视系列与剧集"
+
+#: inc/template-functions.php:401
+#: inc/templates/movie-engine/style-two/browse-library.php:16
+msgid "TV Series Archive"
+msgstr "电视系列存档"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:738
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:925
+msgid "TV Series Only"
+msgstr "仅电视系列"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:163
+msgid "Twitter / X URL"
+msgstr "Twitter / X 链接"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1139
+msgid "Unlocked Access"
+msgstr "解锁访问"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:728
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:901
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:915
+msgid "Upcoming"
+msgstr "即将推出"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:384
+msgid "Upcoming Items Count"
+msgstr "即将推出项目数"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:249
+msgid "Upcoming Movies Title"
+msgstr "即将上映电影标题"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:712
+msgid "Upcoming Releases"
+msgstr "即将发布"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:102
+msgid ""
+"Upload a compact square/monogram logo or icon for the left rail. If empty, "
+"falls back to the default site logo."
+msgstr "为左侧栏上传紧凑的正方形/字母组合标志或图标。如果为空，则回退到默认站点标志。"
+
+#: inc/menu-icons.php:320
+msgid "Upload custom SVG"
+msgstr "上传自定义 SVG"
+
+#: inc/menu-icons.php:323
+msgid "Upload SVG…"
+msgstr "上传 SVG…"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1059
+msgid "Upload Video"
+msgstr "上传视频"
+
+#: inc/customizer/sections/class-hello-movieengine-blog-section.php:61
+msgid "Use \"Auto\" to keep natural image proportions."
+msgstr "使用“自动”保持自然图像比例。"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:378
+msgid "Use Custom Icon Class"
+msgstr "使用自定义图标类"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:357
+msgid ""
+"Use the preview devices: Laptop (1280px), Tablet (720px), Phone (320px). "
+"Desktop is the full preview. 0 = automatic."
+msgstr "使用预览设备：笔记本电脑（1280像素）、平板电脑（720像素）、手机（320像素）。桌面端为完整预览。0 = 自动。"
+
+#: inc/customizer/sections/class-hello-movieengine-header-section.php:86
+msgid ""
+"Used when Header Width is Boxed. Set 0 to match Layout → Container Width."
+msgstr "当页眉宽度设为盒式时使用。设为0以匹配布局→容器宽度。"
+
+#: inc/menu-icons.php:293
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:356
+msgid "User & Account"
+msgstr "用户与账户"
+
+#: inc/customizer/sections/ott-feed/class-hello-movieengine-ott-feed-section.php:75
+msgid ""
+"Uses Appearance → Menus (Primary Menu by default). If no menu is assigned, "
+"falls back to Mobile Bottom Navigation items."
+msgstr "使用外观→菜单（默认主菜单）。如果未分配菜单，则回退到移动底部导航项。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1129
+msgid "Verified / Safe Stream"
+msgstr "已验证 / 安全流"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1203
+msgid "Verified Member"
+msgstr "已验证会员"
+
+#: inc/class-hello-movieengine-bottom-nav.php:681
+msgid "Video Camera"
+msgstr "视频摄像头"
+
+#: inc/class-hello-movieengine-bottom-nav.php:686
+msgid "Video Off"
+msgstr "视频关闭"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:37
+msgid "Video Player Settings"
+msgstr "视频播放器设置"
+
+#: inc/customizer/sections/class-hello-movieengine-player-section.php:122
+msgid "Video Preload Strategy"
+msgstr "视频预加载策略"
+
+#: inc/mega-menu-blocks.php:277
+msgid "View All"
+msgstr "查看全部"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:391
+msgid "View All label"
+msgstr "查看全部标签"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1205
+msgid "View All URL (dashboard history)"
+msgstr "查看全部URL（仪表板历史）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:387
+msgid "View All URL (optional)"
+msgstr "查看全部URL（可选）"
+
+#: inc/customizer/sections/class-hello-movieengine-tv-series-section.php:231
+msgid ""
+"Viewport height for the TV series watch page hero (40–100). Leave 0 to use "
+"the theme default (100vh)."
+msgstr "电视剧观看页主视觉的视口高度（40-100）。留0以使用主题默认值（100vh）。"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:311
+msgid ""
+"Viewport height for the watch page hero (40–100). Leave 0 for defaults: "
+"Fullwidth 100vh, Inline Cinema 74vh."
+msgstr "观看页主视觉的视口高度（40-100）。留0使用默认值：全宽100vh，内嵌影院74vh。"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:769
+msgid "Views Count"
+msgstr "观看次数"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1218
+msgid "VIP / Premium Subscription"
+msgstr "VIP / 高级订阅"
+
+#: inc/customizer/sections/class-hello-movieengine-page-title-section.php:29
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:289
+msgid "Visibility"
+msgstr "可见性"
+
+#: inc/class-hello-movieengine-bottom-nav.php:786
+msgid "Volume High"
+msgstr "高音量"
+
+#: inc/class-hello-movieengine-bottom-nav.php:776
+msgid "Volume Low"
+msgstr "低音量"
+
+#: inc/class-hello-movieengine-bottom-nav.php:781
+msgid "Volume Medium"
+msgstr "中音量"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1233
+msgid "Wallet / Balance"
+msgstr "钱包 / 余额"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1312
+msgid "War / Military / Sniper"
+msgstr "战争 / 军事 / 狙击手"
+
+#: inc/class-hello-movieengine-bottom-nav.php:960
+msgid "Watch / Views"
+msgstr "观看 / 浏览"
+
+#: inc/class-hello-movieengine-bottom-nav.php:935
+msgid "Watch History / Clock"
+msgstr "观看历史 / 时钟"
+
+#: inc/class-hello-movieengine-bottom-nav.php:307
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:63
+msgid "Watchlist"
+msgstr "观看列表"
+
+#: inc/menu-icons.php:292
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:355
+msgid "Watchlist & Actions"
+msgstr "观看列表与操作"
+
+#: inc/class-hello-movieengine-bottom-nav.php:984
+msgid "Watchlist (+)"
+msgstr "观看列表（+）"
+
+#: inc/customizer/sections/class-hello-movieengine-single-movie-section.php:93
+msgid "Watchlist Button"
+msgstr "观看列表按钮"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:708
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:895
+msgid "Website preset (type)"
+msgstr "网站预设（类型）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:701
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:888
+msgid "Website — views, dates & ratings on your site"
+msgstr "网站 - 在您的网站上显示浏览量、日期和评分"
+
+#: inc/mega-menu.php:174
+msgid "Wide (1080px)"
+msgstr "宽版（1080px）"
+
+#: inc/mega-menu-blocks.php:435
+msgid ""
+"Width 120–560. Height 160–800, or leave height empty to stretch with the "
+"panel."
+msgstr "宽度120-560。高度160-800，或留空高度以随面板拉伸。"
+
+#: inc/class-hello-movieengine-bottom-nav.php:885
+msgid "World / International"
+msgstr "世界 / 国际"
+
+#: inc/class-hello-movieengine-bottom-nav.php:1094
+msgid "Write Review / Edit"
+msgstr "写评论 / 编辑"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1030
+msgid "Writing (Writers)"
+msgstr "写作（作者）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:755
+msgid "Year"
+msgstr "年份"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:935
+msgid "Year (optional)"
+msgstr "年份（可选）"
+
+#: inc/customizer/controls/class-hello-movieengine-section-builder-control.php:1225
+msgid "Years Count"
+msgstr "年数"
+
+#: inc/customizer/sections/class-hello-movieengine-footer-section.php:165
+msgid "YouTube URL"
+msgstr "YouTube 链接"
+
+#: inc/customizer/controls/class-hello-movieengine-nav-repeater-control.php:274
+msgid "— Use Default Resolution —"
+msgstr "- 使用默认分辨率 -"

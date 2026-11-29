@@ -125,20 +125,30 @@ html.hmestyle-style-two .movie-engine-dashboard-header {
 	gap: 20px;
 }
 
-/* Avatar — rounded square like the reference */
-html.hmestyle-style-two .movie-engine-dashboard-header .movie-engine-avatar img {
-	width: 54px;
-	height: 54px;
-	object-fit: cover;
-	border-radius: 14px;
-	border: 1px solid rgba(255, 255, 255, 0.1);
+@media (max-width: 1024px) {
+	html.hmestyle-style-two .movie-engine-dashboard-header {
+		flex-direction: column;
+		align-items: stretch;
+		gap: 16px;
+		padding: 16px;
+	}
 }
 
-/* Right-side action cluster: keep on one comfortable row (desktop) */
-@media (min-width: 769px) {
+/* Avatar — circular like the dashboard header card */
+html.hmestyle-style-two .movie-engine-dashboard-header .movie-engine-avatar img {
+	width: 64px;
+	height: 64px;
+	min-width: 64px;
+	object-fit: cover;
+	border-radius: 50%;
+	border: 2px solid rgba(255, 255, 255, 0.22);
+}
+
+/* Right-side action cluster: keep on one comfortable row (desktop only) */
+@media (min-width: 1025px) {
 	html.hmestyle-style-two .movie-engine-header-actions {
 		flex-wrap: nowrap;
-		gap: 14px;
+		gap: 12px;
 	}
 
 	html.hmestyle-style-two .movie-engine-header-actions > * {
@@ -146,18 +156,13 @@ html.hmestyle-style-two .movie-engine-dashboard-header .movie-engine-avatar img 
 	}
 
 	html.hmestyle-style-two .movie-engine-membership-status {
-		min-width: 300px;
+		min-width: 0;
 		gap: 7px;
 	}
 
 	html.hmestyle-style-two .movie-engine-status-row {
 		white-space: nowrap;
-		gap: 8px;
-	}
-
-	html.hmestyle-style-two .movie-engine-membership-progress-wrap {
-		min-width: 300px;
-		gap: 7px;
+		gap: 12px;
 	}
 
 	html.hmestyle-style-two .movie-engine-progress-dates,
@@ -166,23 +171,28 @@ html.hmestyle-style-two .movie-engine-dashboard-header .movie-engine-avatar img 
 	}
 }
 
-/* Tablet: let the header wrap so the action cluster never overflows */
-@media (min-width: 769px) and (max-width: 1024px) {
-	html.hmestyle-style-two .movie-engine-dashboard-header {
+/* Tablet & mobile: let the header wrap so the action cluster never overflows */
+@media (max-width: 1024px) {
+	html.hmestyle-style-two .movie-engine-header-actions {
+		width: 100%;
+		flex-direction: row;
 		flex-wrap: wrap;
+		align-items: center;
+		gap: 10px;
 	}
 
 	html.hmestyle-style-two .movie-engine-membership-status,
 	html.hmestyle-style-two .movie-engine-membership-progress-wrap {
-		min-width: 260px;
+		min-width: 0;
+		width: 100%;
 	}
 }
 
 /* Settings / logout as rounded icon buttons */
 html.hmestyle-style-two .movie-engine-btn-settings,
 html.hmestyle-style-two .movie-engine-btn-logout-header {
-	width: 40px;
-	height: 40px;
+	width: 44px;
+	height: 44px;
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;

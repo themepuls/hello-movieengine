@@ -201,7 +201,6 @@ class Hello_Movie_Engine_Bottom_Nav {
 		$border_color = get_theme_mod( 'hello_movieengine_bottom_nav_border_color', 'rgba(255, 255, 255, 0.08)' );
 		$icon_color   = get_theme_mod( 'hello_movieengine_bottom_nav_icon_color', '#a0a0a0' );
 		$label_color  = get_theme_mod( 'hello_movieengine_bottom_nav_label_color', '#8d8d8d' );
-		$active_color = get_theme_mod( 'hello_movieengine_bottom_nav_active_color', '' );
 
 		$css = ':root {';
 		if ( $bg_color ) {
@@ -216,9 +215,7 @@ class Hello_Movie_Engine_Bottom_Nav {
 		if ( $label_color ) {
 			$css .= '--hello-bottom-nav-label: ' . esc_attr( $label_color ) . ';';
 		}
-		if ( $active_color ) {
-			$css .= '--hello-bottom-nav-active: ' . esc_attr( $active_color ) . ';';
-		}
+		$css .= '--hello-bottom-nav-active: var(--hello-movieengine-primary-color, var(--movie-engine-primary-color, #e50914));';
 		$css .= '}';
 
 		wp_add_inline_style( 'hello-movieengine-bottom-nav', $css );

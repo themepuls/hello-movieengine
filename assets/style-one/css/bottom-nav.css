@@ -12,7 +12,7 @@
 	--hello-bottom-nav-border: rgba(255, 255, 255, 0.08);
 	--hello-bottom-nav-icon: #a0a0a0;
 	--hello-bottom-nav-label: #8d8d8d;
-	--hello-bottom-nav-active: #ff0055;
+	--hello-bottom-nav-active: var(--hello-movieengine-primary-color, var(--movie-engine-primary-color, #e50914));
 	--hello-bottom-nav-height: 62px;
 }
 

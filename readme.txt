@@ -61,6 +61,12 @@ Desktop shows a multi-column panel. Mobile keeps the accordion submenu.
 * New: Customizer → Site Style — Classic (Style One) or OTT Feed (Style Two); only the selected pack’s assets load.
 * New: Assets under `assets/core/`, `assets/style-one/`, `assets/style-two/`; Customizer assets under `assets/admin/`.
 * New: Layout views under `inc/templates/{header|footer|navigation}/{style-one|style-two}/`; plugin overrides under `inc/templates/movie-engine/{style}/`. Blog fragments stay in `template-parts/`.
+* New: Added multi-language translation files (Arabic, Chinese, Dutch, Japanese, Portuguese, and Spanish).
+* Improved: Enhanced the mobile drawer mega menu with stacked banners, navigation link lists, and two-column movie cards.
+* Improved: Synced the mobile bottom navigation active highlight color with the primary color setting in Customizer and plugin options.
+* Fix: Updated Style Two single movie and TV series watchlist icon labels to appear only on hover.
+* Fix: Fixed person and cast slider and responsive column controls across both Style One and Style Two, and removed extra vertical spacing on hero sliders.
+* Fix: Improved Style Two dashboard header layout responsiveness on mobile and tablet screens.
 
 = 1.1.0 =
 * New: Customizer → Header → Header Max Width (px) for boxed headers (0 uses Layout → Container Width).
