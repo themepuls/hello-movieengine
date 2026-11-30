@@ -299,6 +299,72 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	}
 
 	/**
+	 * Fetch taxonomy terms for dropdowns in the builder UI.
+	 *
+	 * @param string $taxonomy Taxonomy slug.
+	 * @param string $order    Sort direction (ASC or DESC).
+	 * @return array<int, array{slug: string, name: string}>
+	 */
+	private static function get_taxonomy_dropdown_options( $taxonomy, $order = 'ASC' ) {
+		if ( ! taxonomy_exists( $taxonomy ) ) {
+			return array();
+		}
+		$terms = get_terms( array(
+			'taxonomy'   => $taxonomy,
+			'hide_empty' => false,
+			'orderby'    => 'name',
+			'order'      => ( 'DESC' === strtoupper( $order ) ) ? 'DESC' : 'ASC',
+		) );
+		if ( is_wp_error( $terms ) || ! is_array( $terms ) ) {
+			return array();
+		}
+		$out = array();
+		foreach ( $terms as $term ) {
+			$out[] = array(
+				'slug' => (string) $term->slug,
+				'name' => (string) $term->name,
+			);
+		}
+		return $out;
+	}
+
+	/**
+	 * Render a multi-select chip picker backed by a comma-separated hidden input.
+	 *
+	 * @param array<int, array{slug: string, name: string}> $options     Term options.
+	 * @param string                                        $value       Saved comma-separated slugs.
+	 * @param string                                        $field_class Hidden input CSS class.
+	 * @param string                                        $placeholder Dropdown placeholder.
+	 */
+	private static function render_taxonomy_multi_picker( array $options, $value, $field_class, $placeholder ) {
+		$selected_slugs = array_values( array_unique( array_filter( array_map( 'trim', explode( ',', (string) $value ) ) ) ) );
+		$name_map       = array();
+		foreach ( $options as $opt ) {
+			$name_map[ $opt['slug'] ] = $opt['name'];
+		}
+		?>
+		<div class="hello-movieengine-tax-multi">
+			<input type="hidden" class="<?php echo esc_attr( $field_class ); ?>" value="<?php echo esc_attr( implode( ',', $selected_slugs ) ); ?>" />
+			<div class="hello-movieengine-tax-chips">
+				<?php foreach ( $selected_slugs as $slug ) : ?>
+					<?php $label = isset( $name_map[ $slug ] ) ? $name_map[ $slug ] : $slug; ?>
+					<span class="hello-movieengine-tax-chip" data-slug="<?php echo esc_attr( $slug ); ?>">
+						<?php echo esc_html( $label ); ?>
+						<button type="button" class="hello-movieengine-tax-chip-remove" aria-label="<?php esc_attr_e( 'Remove', 'hello-movieengine' ); ?>">&times;</button>
+					</span>
+				<?php endforeach; ?>
+			</div>
+			<select class="hello-movieengine-tax-picker-select">
+				<option value=""><?php echo esc_html( $placeholder ); ?></option>
+				<?php foreach ( $options as $opt ) : ?>
+					<option value="<?php echo esc_attr( $opt['slug'] ); ?>"><?php echo esc_html( $opt['name'] ); ?></option>
+				<?php endforeach; ?>
+			</select>
+		</div>
+		<?php
+	}
+
+	/**
 	 * Render control content.
 	 */
 	public function render_content() {
@@ -318,9 +384,15 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 			)
 		);
 
-		$types = self::get_section_types();
+		$types       = self::get_section_types();
+		$tax_options = array(
+			'genre'    => self::get_taxonomy_dropdown_options( 'movie_engine_genre', 'ASC' ),
+			'year'     => self::get_taxonomy_dropdown_options( 'movie_engine_year', 'DESC' ),
+			'language' => self::get_taxonomy_dropdown_options( 'movie_engine_language', 'ASC' ),
+			'country'  => self::get_taxonomy_dropdown_options( 'movie_engine_country', 'ASC' ),
+		);
 		?>
-		<div class="hello-movieengine-section-builder-control">
+		<div class="hello-movieengine-section-builder-control" data-tax-options="<?php echo esc_attr( wp_json_encode( $tax_options ) ); ?>">
 			<?php if ( $this->label ) : ?>
 				<span class="customize-control-title"><?php echo esc_html( $this->label ); ?></span>
 			<?php endif; ?>
@@ -393,6 +465,8 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 					$genre          = isset( $section['genre'] ) ? $section['genre'] : '';
 					$year           = isset( $section['year'] ) ? $section['year'] : '';
 					$language       = isset( $section['language'] ) ? $section['language'] : '';
+					$country        = isset( $section['country'] ) ? $section['country'] : '';
+					$me_access      = isset( $section['me_access'] ) && in_array( $section['me_access'], array( 'both', 'free', 'paid' ), true ) ? $section['me_access'] : 'both';
 					$orderby        = isset( $section['orderby'] ) ? $section['orderby'] : 'date';
 					$order          = isset( $section['order'] ) ? $section['order'] : 'DESC';
 					$show_view_all  = ! isset( $section['show_view_all'] ) || ! empty( $section['show_view_all'] );
@@ -542,19 +616,35 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 								</div>
 
 								<?php if ( 'top10' !== $type ) : ?>
-									<div class="hello-movieengine-builder-row-grid-3 hello-movieengine-query-site-only" style="<?php echo ( 'site' === $query_source ) ? '' : 'display: none;'; ?>">
+									<div class="hello-movieengine-builder-row-grid">
 										<div class="hello-movieengine-builder-field">
-											<label><?php esc_html_e( 'Genre Slug', 'hello-movieengine' ); ?></label>
-											<input type="text" class="hello-movieengine-section-genre" value="<?php echo esc_attr( $genre ); ?>" placeholder="e.g. action" />
+											<label><?php esc_html_e( 'Category / Genre', 'hello-movieengine' ); ?></label>
+											<?php self::render_taxonomy_multi_picker( $tax_options['genre'], $genre, 'hello-movieengine-section-genre', __( '+ Add Category…', 'hello-movieengine' ) ); ?>
 										</div>
 										<div class="hello-movieengine-builder-field">
 											<label><?php esc_html_e( 'Year', 'hello-movieengine' ); ?></label>
-											<input type="text" class="hello-movieengine-section-year" value="<?php echo esc_attr( $year ); ?>" placeholder="e.g. 2025" />
+											<?php self::render_taxonomy_multi_picker( $tax_options['year'], $year, 'hello-movieengine-section-year', __( '+ Add Year…', 'hello-movieengine' ) ); ?>
 										</div>
+									</div>
+
+									<div class="hello-movieengine-builder-row-grid">
 										<div class="hello-movieengine-builder-field">
 											<label><?php esc_html_e( 'Language', 'hello-movieengine' ); ?></label>
-											<input type="text" class="hello-movieengine-section-language" value="<?php echo esc_attr( $language ); ?>" placeholder="e.g. en, ko, hi" />
+											<?php self::render_taxonomy_multi_picker( $tax_options['language'], $language, 'hello-movieengine-section-language', __( '+ Add Language…', 'hello-movieengine' ) ); ?>
 										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Country', 'hello-movieengine' ); ?></label>
+											<?php self::render_taxonomy_multi_picker( $tax_options['country'], $country, 'hello-movieengine-section-country', __( '+ Add Country…', 'hello-movieengine' ) ); ?>
+										</div>
+									</div>
+
+									<div class="hello-movieengine-builder-field">
+										<label><?php esc_html_e( 'Access (me_access)', 'hello-movieengine' ); ?></label>
+										<select class="hello-movieengine-section-me-access">
+											<option value="both" <?php selected( $me_access, 'both' ); ?>><?php esc_html_e( 'Both (Free & Paid)', 'hello-movieengine' ); ?></option>
+											<option value="free" <?php selected( $me_access, 'free' ); ?>><?php esc_html_e( 'Free Only', 'hello-movieengine' ); ?></option>
+											<option value="paid" <?php selected( $me_access, 'paid' ); ?>><?php esc_html_e( 'Paid Only', 'hello-movieengine' ); ?></option>
+										</select>
 									</div>
 
 									<div class="hello-movieengine-builder-row-grid hello-movieengine-query-site-only" style="<?php echo ( 'site' === $query_source ) ? '' : 'display: none;'; ?>">

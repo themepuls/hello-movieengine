@@ -820,6 +820,8 @@
 				genre: $row.find( '.hello-movieengine-section-genre' ).val() || '',
 				year: $row.find( '.hello-movieengine-section-year' ).val() || '',
 				language: $row.find( '.hello-movieengine-section-language' ).val() || '',
+				country: $row.find( '.hello-movieengine-section-country' ).val() || '',
+				me_access: $row.find( '.hello-movieengine-section-me-access' ).val() || 'both',
 				orderby: $row.find( '.hello-movieengine-section-orderby' ).val() || 'date',
 				order: $row.find( '.hello-movieengine-section-order' ).val() || 'DESC',
 				count: sectionCount,
@@ -1001,9 +1003,46 @@
 		syncSectionBuilder( $row.closest( '.hello-movieengine-section-builder-control' ) );
 	} );
 
+	// Taxonomy multi-select chip picker (add / remove)
+	$( document ).on( 'change', '.hello-movieengine-tax-picker-select', function () {
+		var $select = $( this );
+		var slug    = $select.val();
+		if ( ! slug ) {
+			return;
+		}
+		var label  = $select.find( 'option:selected' ).text();
+		var $multi = $select.closest( '.hello-movieengine-tax-multi' );
+		var $input = $multi.find( 'input[type="hidden"]' );
+		var list   = ( $input.val() || '' ).split( ',' ).map( function ( s ) { return $.trim( s ); } ).filter( Boolean );
+
+		if ( list.indexOf( slug ) === -1 ) {
+			list.push( slug );
+			$input.val( list.join( ',' ) );
+			var $chip = $( '<span class="hello-movieengine-tax-chip"></span>' ).attr( 'data-slug', slug ).text( label + ' ' );
+			$chip.append( '<button type="button" class="hello-movieengine-tax-chip-remove" aria-label="Remove">&times;</button>' );
+			$multi.find( '.hello-movieengine-tax-chips' ).append( $chip );
+			syncSectionBuilder( $multi.closest( '.hello-movieengine-section-builder-control' ) );
+		}
+		$select.val( '' );
+	} );
+
+	$( document ).on( 'click', '.hello-movieengine-tax-chip-remove', function ( e ) {
+		e.preventDefault();
+		var $chip  = $( this ).closest( '.hello-movieengine-tax-chip' );
+		var slug   = String( $chip.attr( 'data-slug' ) || '' );
+		var $multi = $chip.closest( '.hello-movieengine-tax-multi' );
+		var $input = $multi.find( 'input[type="hidden"]' );
+		var list   = ( $input.val() || '' ).split( ',' ).map( function ( s ) { return $.trim( s ); } ).filter( function ( s ) {
+			return s && s !== slug;
+		} );
+		$input.val( list.join( ',' ) );
+		$chip.remove();
+		syncSectionBuilder( $multi.closest( '.hello-movieengine-section-builder-control' ) );
+	} );
+
 	// Other field changes
 	$( document ).on( 'change input', '.hello-movieengine-builder-body input, .hello-movieengine-builder-body select, .hello-movieengine-builder-body textarea', function () {
-		if ( $( this ).hasClass( 'hello-movieengine-section-title' ) || $( this ).hasClass( 'hello-movieengine-section-type' ) ) {
+		if ( $( this ).hasClass( 'hello-movieengine-section-title' ) || $( this ).hasClass( 'hello-movieengine-section-type' ) || $( this ).hasClass( 'hello-movieengine-tax-picker-select' ) ) {
 			return;
 		}
 		syncSectionBuilder( $( this ).closest( '.hello-movieengine-section-builder-control' ) );
@@ -1024,11 +1063,28 @@
 		} );
 	} );
 
+	function buildTaxMultiPickerHtml( fieldClass, list, placeholder ) {
+		var opts = '<option value="">' + placeholder + '</option>';
+		if ( Array.isArray( list ) ) {
+			list.forEach( function ( item ) {
+				var slug = String( item.slug || '' ).replace( /&/g, '&amp;' ).replace( /"/g, '&quot;' ).replace( /</g, '&lt;' );
+				var name = String( item.name || '' ).replace( /&/g, '&amp;' ).replace( /</g, '&lt;' );
+				opts += '<option value="' + slug + '">' + name + '</option>';
+			} );
+		}
+		return '<div class="hello-movieengine-tax-multi">' +
+			'<input type="hidden" class="' + fieldClass + '" value="" />' +
+			'<div class="hello-movieengine-tax-chips"></div>' +
+			'<select class="hello-movieengine-tax-picker-select">' + opts + '</select>' +
+		'</div>';
+	}
+
 	// Add Section Row
 	$( document ).on( 'click', '.hello-movieengine-builder-add-btn', function ( e ) {
 		e.preventDefault();
 		var $wrap      = $( this ).closest( '.hello-movieengine-section-builder-control' );
 		var $container = $wrap.find( '.hello-movieengine-section-builder-items' );
+		var taxOptions = $wrap.data( 'tax-options' ) || {};
 		var id         = 'sec_' + Date.now();
 
 		var tpl = '<div class="hello-movieengine-builder-row is-enabled" data-id="' + id + '">' +
@@ -1064,11 +1120,15 @@
 					'<div class="hello-movieengine-query-tmdb" style="display:none;"><div class="hello-movieengine-builder-field"><label>TMDb list (tmdb_type)</label><select class="hello-movieengine-section-tmdb-type"><option value="day" selected>Trending today</option><option value="week">Trending this week</option><option value="now_playing">Now playing / On the air</option><option value="popular">Popular</option><option value="top_rated">Top rated</option><option value="upcoming">Upcoming</option></select></div></div>' +
 					'<div class="hello-movieengine-builder-field"><label>Post Type</label><select class="hello-movieengine-section-post-type"><option value="movie_engine_movie" selected>Movies Only</option><option value="movie_engine_series">TV Series Only</option><option value="movie_engine_movie,movie_engine_series">Both Movies & TV Series</option></select></div>' +
 					'<div class="hello-movieengine-builder-field"><label>Specific Post IDs (optional)</label><input type="text" class="hello-movieengine-section-ids" value="" placeholder="e.g. 101, 204, 315 (leave blank for dynamic query)" /></div>' +
-					'<div class="hello-movieengine-builder-row-grid-3 hello-movieengine-query-site-only">' +
-						'<div class="hello-movieengine-builder-field"><label>Genre Slug</label><input type="text" class="hello-movieengine-section-genre" value="" placeholder="e.g. action" /></div>' +
-						'<div class="hello-movieengine-builder-field"><label>Year</label><input type="text" class="hello-movieengine-section-year" value="" placeholder="e.g. 2025" /></div>' +
-						'<div class="hello-movieengine-builder-field"><label>Language</label><input type="text" class="hello-movieengine-section-language" value="" placeholder="e.g. en, ko" /></div>' +
+					'<div class="hello-movieengine-builder-row-grid">' +
+						'<div class="hello-movieengine-builder-field"><label>Category / Genre</label>' + buildTaxMultiPickerHtml( 'hello-movieengine-section-genre', taxOptions.genre, '+ Add Category…' ) + '</div>' +
+						'<div class="hello-movieengine-builder-field"><label>Year</label>' + buildTaxMultiPickerHtml( 'hello-movieengine-section-year', taxOptions.year, '+ Add Year…' ) + '</div>' +
 					'</div>' +
+					'<div class="hello-movieengine-builder-row-grid">' +
+						'<div class="hello-movieengine-builder-field"><label>Language</label>' + buildTaxMultiPickerHtml( 'hello-movieengine-section-language', taxOptions.language, '+ Add Language…' ) + '</div>' +
+						'<div class="hello-movieengine-builder-field"><label>Country</label>' + buildTaxMultiPickerHtml( 'hello-movieengine-section-country', taxOptions.country, '+ Add Country…' ) + '</div>' +
+					'</div>' +
+					'<div class="hello-movieengine-builder-field"><label>Access (me_access)</label><select class="hello-movieengine-section-me-access"><option value="both" selected>Both (Free &amp; Paid)</option><option value="free">Free Only</option><option value="paid">Paid Only</option></select></div>' +
 					'<div class="hello-movieengine-builder-row-grid hello-movieengine-query-site-only">' +
 						'<div class="hello-movieengine-builder-field"><label>Order By</label><select class="hello-movieengine-section-orderby"><option value="date" selected>Release Date</option><option value="views">Views Count</option><option value="title">Title (A-Z)</option><option value="rand">Random</option></select></div>' +
 						'<div class="hello-movieengine-builder-field"><label>Sort Direction</label><select class="hello-movieengine-section-order"><option value="DESC" selected>Descending</option><option value="ASC">Ascending</option></select></div>' +

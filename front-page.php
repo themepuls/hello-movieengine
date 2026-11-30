@@ -229,6 +229,8 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$genre        = trim( $sec['genre'] ?? '' );
 					$year         = trim( $sec['year'] ?? '' );
 					$language     = trim( $sec['language'] ?? '' );
+					$country      = trim( $sec['country'] ?? '' );
+					$me_access    = trim( $sec['me_access'] ?? 'both' );
 					$lib_shared   = '';
 					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
 						$lib_shared .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
@@ -248,16 +250,20 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					if ( ! empty( $ids ) ) {
 						$lib_extra .= sprintf( ' ids="%s"', esc_attr( $ids ) );
 					}
-					if ( empty( $lib_query['tmdb_attr'] ) ) {
-						if ( ! empty( $genre ) ) {
-							$lib_extra .= sprintf( ' genre="%s"', esc_attr( $genre ) );
-						}
-						if ( ! empty( $year ) ) {
-							$lib_extra .= sprintf( ' year="%s"', esc_attr( $year ) );
-						}
-						if ( ! empty( $language ) ) {
-							$lib_extra .= sprintf( ' language="%s"', esc_attr( $language ) );
-						}
+					if ( ! empty( $genre ) ) {
+						$lib_extra .= sprintf( ' genre="%s"', esc_attr( $genre ) );
+					}
+					if ( ! empty( $year ) ) {
+						$lib_extra .= sprintf( ' year="%s"', esc_attr( $year ) );
+					}
+					if ( ! empty( $language ) ) {
+						$lib_extra .= sprintf( ' language="%s"', esc_attr( $language ) );
+					}
+					if ( ! empty( $country ) ) {
+						$lib_extra .= sprintf( ' country="%s"', esc_attr( $country ) );
+					}
+					if ( in_array( $me_access, array( 'free', 'paid' ), true ) ) {
+						$lib_extra .= sprintf( ' me_access="%s"', esc_attr( $me_access ) );
 					}
 
 					echo do_shortcode( sprintf(
