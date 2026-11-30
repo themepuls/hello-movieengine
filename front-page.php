@@ -40,8 +40,8 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 		$sections     = json_decode( (string) $raw_sections, true );
 
 		if ( ! is_array( $sections ) || empty( $sections ) ) {
-			if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-				$sections = Hello_Movie_Engine_Customize_Section_Builder_Control::get_default_sections();
+			if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+				$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_sections();
 			} else {
 				$sections = array();
 			}
@@ -64,8 +64,8 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 			switch ( $sec_type ) {
 				case 'hero':
 					$hero_style     = $sec['hero_style'] ?? 'style1';
-					$hero_query     = class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' )
-						? Hello_Movie_Engine_Customize_Section_Builder_Control::hero_query_shortcode_parts( $sec )
+					$hero_query     = class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' )
+						? Hello_Movie_Engine_Section_Builder_Helpers::hero_query_shortcode_parts( $sec )
 						: array(
 							'type'  => $sec['hero_type'] ?? 'trending',
 							'extra' => '',
@@ -142,27 +142,27 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					break;
 
 				case 'studios':
-					$studio_layout  = $sec['studio_layout'] ?? 'grid';
-					$studio_columns = absint( $sec['studio_columns'] ?? 6 );
-					$studio_limit   = absint( $sec['studio_limit'] ?? 12 );
-					$studio_title   = ! empty( $sec['studio_title'] ) ? 'true' : 'false';
-					$studio_extra   = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec, false );
-						$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_taxonomy_pick_shortcode_attrs( $sec );
-						$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_logo_ratio_shortcode_attrs( $sec );
+					$studio_layout    = $sec['studio_layout'] ?? 'grid';
+					$studio_columns   = absint( $sec['studio_columns'] ?? 6 );
+					$studio_limit     = absint( $sec['studio_limit'] ?? 12 );
+					$studio_only_logo = ! empty( $sec['studio_only_logo'] ) ? 'true' : 'false';
+					$studio_extra     = '';
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec, false );
+						$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_taxonomy_pick_shortcode_attrs( $sec );
+						$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_logo_ratio_shortcode_attrs( $sec );
 						if ( 'slider' === $studio_layout ) {
-							$studio_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_slider_shortcode_attrs( $sec );
+							$studio_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_slider_shortcode_attrs( $sec );
 						}
 					}
 					echo do_shortcode( sprintf(
-						'[movie_engine_studios layout="%s" columns="%d" limit="%d" show_title="%s"%s%s]',
+						'[movie_engine_studios layout="%s" columns="%d" limit="%d" show_title="false" only_logo="%s"%s%s]',
 						esc_attr( $studio_layout ),
 						$studio_columns,
 						$studio_limit,
-						esc_attr( $studio_title ),
+						esc_attr( $studio_only_logo ),
 						$studio_extra,
 						$title_attr
 					) );
@@ -178,8 +178,8 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$slider_loop  = ! empty( $sec['slider_loop'] ) ? 'true' : 'false';
 					$slider_pause = ! isset( $sec['slider_pause'] ) || ! empty( $sec['slider_pause'] ) ? 'true' : 'false';
 					$slider_dots  = ! empty( $sec['slider_dots'] ) ? 'true' : 'false';
-					$top10_query  = class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' )
-						? Hello_Movie_Engine_Customize_Section_Builder_Control::library_query_shortcode_parts( $sec )
+					$top10_query  = class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' )
+						? Hello_Movie_Engine_Section_Builder_Helpers::library_query_shortcode_parts( $sec )
 						: array(
 							'type'      => $sec['query_type'] ?? 'trending',
 							'tmdb_attr' => '',
@@ -188,10 +188,10 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					if ( ! empty( $sec['ids'] ) ) {
 						$top10_extra .= sprintf( ' ids="%s"', esc_attr( trim( $sec['ids'] ) ) );
 					}
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$top10_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$top10_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$top10_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$top10_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$top10_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$top10_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec );
 					}
 					echo do_shortcode( sprintf(
 						'[movie_engine_top10 type="%s" limit="%d" columns="%d" layout="%s" post_type="%s" autoplay="%s" autoplay_speed="%d" loop="%s" pause_on_hover="%s" show_dots="%s"%s%s%s]',
@@ -212,8 +212,8 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					break;
 
 				case 'library':
-					$lib_query    = class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' )
-						? Hello_Movie_Engine_Customize_Section_Builder_Control::library_query_shortcode_parts( $sec )
+					$lib_query    = class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' )
+						? Hello_Movie_Engine_Section_Builder_Helpers::library_query_shortcode_parts( $sec )
 						: array(
 							'type'      => $sec['query_type'] ?? 'trending',
 							'tmdb_attr' => '',
@@ -230,10 +230,10 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$year         = trim( $sec['year'] ?? '' );
 					$language     = trim( $sec['language'] ?? '' );
 					$lib_shared   = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$lib_shared .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$lib_shared .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$lib_shared .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$lib_shared .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$lib_shared .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$lib_shared .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec );
 					}
 					$autoplay     = ! empty( $sec['slider_autoplay'] ) ? 'true' : 'false';
 					$slider_speed = absint( $sec['slider_speed'] ?? 3000 );
@@ -296,9 +296,9 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$person_pause    = ! isset( $sec['person_pause'] ) || ! empty( $sec['person_pause'] ) ? 'true' : 'false';
 					$person_dots     = ! empty( $sec['person_dots'] ) ? 'true' : 'false';
 					$person_extra    = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$person_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$person_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$person_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$person_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
 					}
 					$person_style    = isset( $sec['person_style'] ) ? $sec['person_style'] : 'overlay';
 					if ( ! in_array( $person_style, array( 'overlay', 'stacked' ), true ) ) {
@@ -333,13 +333,13 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$genre_columns = absint( $sec['genre_columns'] ?? 6 );
 					$genre_count   = ! isset( $sec['genre_count'] ) || ! empty( $sec['genre_count'] ) ? 'true' : 'false';
 					$genre_extra   = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$genre_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$genre_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$genre_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec, false );
-						$genre_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_taxonomy_pick_shortcode_attrs( $sec );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$genre_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$genre_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$genre_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec, false );
+						$genre_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_taxonomy_pick_shortcode_attrs( $sec );
 						if ( 'slider' === $genre_layout ) {
-							$genre_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_slider_shortcode_attrs( $sec );
+							$genre_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_slider_shortcode_attrs( $sec );
 						}
 					}
 					echo do_shortcode( sprintf(
@@ -358,12 +358,12 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$hist_columns = absint( $sec['history_columns'] ?? 4 );
 					$hist_layout  = ! empty( $sec['slider'] ) ? 'slider' : 'grid';
 					$hist_extra   = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$hist_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$hist_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$hist_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec, true );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$hist_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$hist_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$hist_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec, true );
 						if ( 'slider' === $hist_layout ) {
-							$hist_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_slider_shortcode_attrs( $sec );
+							$hist_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_slider_shortcode_attrs( $sec );
 						}
 					}
 					if ( ! empty( $sec['history_view_all'] ) ) {
@@ -387,13 +387,13 @@ $style_attr = ! empty( $main_styles ) ? ' style="' . esc_attr( implode( ' ', $ma
 					$year_limit   = absint( $sec['year_limit'] ?? 10 );
 					$year_columns = absint( $sec['year_columns'] ?? 6 );
 					$year_extra   = '';
-					if ( class_exists( 'Hello_Movie_Engine_Customize_Section_Builder_Control' ) ) {
-						$year_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_responsive_columns_shortcode_attrs( $sec );
-						$year_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_gap_shortcode_attr( $sec );
-						$year_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_view_all_shortcode_attrs( $sec, false );
-						$year_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_taxonomy_pick_shortcode_attrs( $sec );
+					if ( class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+						$year_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
+						$year_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
+						$year_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec, false );
+						$year_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_taxonomy_pick_shortcode_attrs( $sec );
 						if ( 'slider' === $year_layout ) {
-							$year_extra .= Hello_Movie_Engine_Customize_Section_Builder_Control::builder_slider_shortcode_attrs( $sec );
+							$year_extra .= Hello_Movie_Engine_Section_Builder_Helpers::builder_slider_shortcode_attrs( $sec );
 						}
 					}
 					echo do_shortcode( sprintf(

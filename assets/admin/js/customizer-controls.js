@@ -879,7 +879,7 @@
 				studio_layout: $row.find( '.hello-movieengine-section-studio-layout' ).val() || 'grid',
 				studio_columns: parseInt( $row.find( '.hello-movieengine-section-studio-columns' ).val(), 10 ) || 6,
 				studio_limit: parseInt( $row.find( '.hello-movieengine-section-studio-limit' ).val(), 10 ) || 12,
-				studio_title: $row.find( '.hello-movieengine-section-studio-title' ).is( ':checked' ) ? 1 : 0,
+				studio_only_logo: $row.find( '.hello-movieengine-section-studio-only-logo' ).is( ':checked' ) ? 1 : 0,
 				genre_layout: $row.find( '.hello-movieengine-section-genre-layout' ).val() || 'pills',
 				genre_limit: parseInt( $row.find( '.hello-movieengine-section-genre-limit' ).val(), 10 ) || 12,
 				genre_columns: parseInt( $row.find( '.hello-movieengine-section-genre-columns' ).val(), 10 ) || 6,
@@ -1191,7 +1191,7 @@
 					'</div>' +
 					'<div class="hello-movieengine-builder-row-grid">' +
 						'<div class="hello-movieengine-builder-field"><label>Max Studios Limit</label><input type="number" class="hello-movieengine-section-studio-limit" value="12" min="4" max="30" /></div>' +
-						'<div class="hello-movieengine-builder-field hello-movieengine-builder-toggle-field" style="margin-top: 20px;"><label><input type="checkbox" class="hello-movieengine-section-studio-title" value="1" /> Show Name Text</label></div>' +
+						'<div class="hello-movieengine-builder-field hello-movieengine-builder-toggle-field" style="margin-top: 20px;"><label><input type="checkbox" class="hello-movieengine-section-studio-only-logo" value="1" /> Only Brand Logos</label></div>' +
 					'</div>' +
 				'</div>' +
 

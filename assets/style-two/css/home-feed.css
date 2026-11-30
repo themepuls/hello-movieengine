@@ -1618,3 +1618,59 @@ html.hmestyle-style-two .hello-me-home-person-wrap .movie-engine-section.me-slid
 		width: calc((100% - (var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2)) - 1) * var(--me-slider-gap, 12px)) / var(--grid-columns-mobile, var(--me-grid-columns-mobile, 2))) !important;
 	}
 }
+
+/* Fallback studio cards without a brand logo: center title cleanly over poster or icon */
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-studio-logo) {
+	position: relative !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-studio-logo) .me-term-card-overlay {
+	background: rgba(0, 0, 0, 0.55) !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-studio-logo) .me-term-card-content {
+	position: relative !important;
+	z-index: 2 !important;
+	width: 100% !important;
+	height: 100% !important;
+	display: flex !important;
+	flex-direction: column !important;
+	align-items: center !important;
+	justify-content: center !important;
+	padding: 8px 10px !important;
+	box-sizing: border-box !important;
+	text-align: center !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-image):not(.has-studio-logo) {
+	gap: 4px !important;
+	padding: 8px 10px !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-image):not(.has-studio-logo) .me-term-card-icon {
+	width: 26px !important;
+	height: 26px !important;
+	margin: 0 !important;
+	font-size: 12px !important;
+	flex-shrink: 0 !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-image):not(.has-studio-logo) .me-term-card-content {
+	height: auto !important;
+	flex: 0 0 auto !important;
+	justify-content: center !important;
+	padding: 0 !important;
+}
+
+.hmestyle-style-two .me-term-card.me-studio-card:not(.has-studio-logo) .me-term-name {
+	margin: 0 !important;
+	font-size: 13px !important;
+	font-weight: 600 !important;
+	line-height: 1.25 !important;
+	color: #fff !important;
+	text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85) !important;
+	display: -webkit-box !important;
+	-webkit-line-clamp: 2 !important;
+	-webkit-box-orient: vertical !important;
+	overflow: hidden !important;
+}

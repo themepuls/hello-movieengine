@@ -48,7 +48,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string[]
 	 */
 	public static function get_tmdb_type_options() {
-		return array( 'day', 'week', 'now_playing', 'popular', 'top_rated', 'upcoming' );
+		return Hello_Movie_Engine_Section_Builder_Helpers::get_tmdb_type_options();
 	}
 
 	/**
@@ -58,34 +58,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return array{type: string, tmdb_attr: string}
 	 */
 	public static function library_query_shortcode_parts( $section ) {
-		$section   = is_array( $section ) ? $section : array();
-		$ids       = trim( $section['ids'] ?? '' );
-		$query_type = $section['query_type'] ?? 'trending';
-
-		if ( $ids !== '' ) {
-			return array(
-				'type'      => $query_type,
-				'tmdb_attr' => '',
-			);
-		}
-
-		$source = isset( $section['query_source'] ) ? (string) $section['query_source'] : 'site';
-		if ( 'tmdb' !== $source ) {
-			return array(
-				'type'      => $query_type,
-				'tmdb_attr' => '',
-			);
-		}
-
-		$tmdb_type = isset( $section['tmdb_type'] ) ? sanitize_key( $section['tmdb_type'] ) : '';
-		if ( ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
-			$tmdb_type = 'day';
-		}
-
-		return array(
-			'type'      => '',
-			'tmdb_attr' => sprintf( ' tmdb_type="%s"', esc_attr( $tmdb_type ) ),
-		);
+		return Hello_Movie_Engine_Section_Builder_Helpers::library_query_shortcode_parts( $section );
 	}
 
 	/**
@@ -95,33 +68,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return array{type: string, extra: string}
 	 */
 	public static function hero_query_shortcode_parts( $section ) {
-		$section = is_array( $section ) ? $section : array();
-		$ids     = trim( $section['hero_ids'] ?? '' );
-
-		if ( $ids !== '' ) {
-			return array(
-				'type'  => $section['hero_type'] ?? 'trending',
-				'extra' => '',
-			);
-		}
-
-		$source = isset( $section['hero_query_source'] ) ? (string) $section['hero_query_source'] : 'site';
-		if ( 'tmdb' !== $source ) {
-			return array(
-				'type'  => $section['hero_type'] ?? 'trending',
-				'extra' => '',
-			);
-		}
-
-		$tmdb_type = isset( $section['hero_tmdb_type'] ) ? sanitize_key( $section['hero_tmdb_type'] ) : '';
-		if ( ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
-			$tmdb_type = 'day';
-		}
-
-		return array(
-			'type'  => '',
-			'extra' => sprintf( ' tmdb_type="%s"', esc_attr( $tmdb_type ) ),
-		);
+		return Hello_Movie_Engine_Section_Builder_Helpers::hero_query_shortcode_parts( $section );
 	}
 
 	/**
@@ -130,106 +77,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return array
 	 */
 	public static function get_default_sections() {
-		return array(
-			array(
-				'id'          => 'hero_billboard',
-				'type'        => 'hero',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'Featured Spotlight', 'hello-movieengine' ),
-				'hero_style'  => 'style1',
-				'hero_type'   => 'trending',
-				'hero_height' => '70vh',
-				'hero_limit'  => 5,
-				'autoplay'    => 1,
-				'hero_speed'  => 5000,
-				'hero_loop'   => 1,
-				'hero_nav'    => 1,
-				'hero_dots'   => 1,
-				'show_imdb'   => 1,
-				'show_desc'   => 1,
-				'show_trailer'=> 1,
-				'show_watchlist' => 1,
-			),
-			array(
-				'id'          => 'studio_chips',
-				'type'        => 'studios',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'Popular Studios', 'hello-movieengine' ),
-				'studio_layout'  => 'grid',
-				'studio_columns' => 6,
-				'studio_limit'   => 12,
-			),
-			array(
-				'id'          => 'trending_movies',
-				'type'        => 'library',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'Trending Movies', 'hello-movieengine' ),
-				'query_type'  => 'trending',
-				'post_type'   => 'movie_engine_movie',
-				'count'       => 12,
-				'columns'     => 6,
-				'slider'      => 1,
-				'show_view_all' => 1,
-			),
-			array(
-				'id'           => 'top10_movies',
-				'type'         => 'top10',
-				'enabled'      => 1,
-				'title'        => esc_html__( 'Top 10 in Movies Today', 'hello-movieengine' ),
-				'post_type'    => 'movie_engine_movie',
-				'query_source' => 'tmdb',
-				'tmdb_type'    => 'day',
-				'count'        => 10,
-				'slider'       => 1,
-			),
-			array(
-				'id'          => 'popular_series',
-				'type'        => 'library',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'Trending TV Shows', 'hello-movieengine' ),
-				'query_type'  => 'trending',
-				'post_type'   => 'movie_engine_series',
-				'count'       => 12,
-				'columns'     => 6,
-				'slider'      => 1,
-				'show_view_all' => 1,
-			),
-			array(
-				'id'           => 'top10_series',
-				'type'         => 'top10',
-				'enabled'      => 1,
-				'title'        => esc_html__( 'Top 10 in TV Today', 'hello-movieengine' ),
-				'post_type'    => 'movie_engine_series',
-				'query_source' => 'tmdb',
-				'tmdb_type'    => 'day',
-				'count'        => 10,
-				'slider'       => 1,
-			),
-			array(
-				'id'          => 'new_releases',
-				'type'        => 'library',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'New Releases', 'hello-movieengine' ),
-				'query_type'  => 'new_releases',
-				'post_type'   => 'movie_engine_movie',
-				'count'       => 12,
-				'columns'     => 6,
-				'slider'      => 1,
-				'show_view_all' => 1,
-			),
-			array(
-				'id'          => 'upcoming_movies',
-				'type'        => 'library',
-				'enabled'     => 1,
-				'title'       => esc_html__( 'Coming Soon to Theaters', 'hello-movieengine' ),
-				'query_type'  => 'upcoming',
-				'post_type'   => 'movie_engine_movie',
-				'count'       => 12,
-				'columns'     => 6,
-				'slider'      => 1,
-				'show_view_all' => 1,
-			),
-		);
+		return Hello_Movie_Engine_Section_Builder_Helpers::get_default_sections();
 	}
 
 	/**
@@ -239,18 +87,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_responsive_columns_shortcode_attrs( array $sec ) {
-		$out = '';
-		foreach ( array( 'columns_laptop', 'columns_tablet', 'columns_mobile' ) as $key ) {
-			if ( ! isset( $sec[ $key ] ) || ! is_numeric( $sec[ $key ] ) ) {
-				continue;
-			}
-			$val = absint( $sec[ $key ] );
-			if ( $val < 1 ) {
-				continue;
-			}
-			$out .= sprintf( ' %s="%d"', esc_attr( $key ), $val );
-		}
-		return $out;
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_responsive_columns_shortcode_attrs( $sec );
 	}
 
 	/**
@@ -258,10 +95,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_gap_shortcode_attr( array $sec ) {
-		if ( empty( $sec['gap'] ) ) {
-			return '';
-		}
-		return sprintf( ' gap="%d"', absint( $sec['gap'] ) );
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_gap_shortcode_attr( $sec );
 	}
 
 	/**
@@ -270,15 +104,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_view_all_shortcode_attrs( array $sec, $default_show = true ) {
-		$show = ! isset( $sec['show_view_all'] ) ? $default_show : ! empty( $sec['show_view_all'] );
-		$out  = sprintf( ' show_view_all="%s"', $show ? 'true' : 'false' );
-		if ( ! empty( $sec['view_all_url'] ) ) {
-			$out .= sprintf( ' view_all_url="%s"', esc_url( $sec['view_all_url'] ) );
-		}
-		if ( ! empty( $sec['view_all_text'] ) ) {
-			$out .= sprintf( ' view_all_text="%s"', esc_attr( $sec['view_all_text'] ) );
-		}
-		return $out;
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_view_all_shortcode_attrs( $sec, $default_show );
 	}
 
 	/**
@@ -286,19 +112,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_slider_shortcode_attrs( array $sec ) {
-		$autoplay = ! empty( $sec['slider_autoplay'] ) ? 'true' : 'false';
-		$loop     = ! empty( $sec['slider_loop'] ) ? 'true' : 'false';
-		$pause    = ! isset( $sec['slider_pause'] ) || ! empty( $sec['slider_pause'] ) ? 'true' : 'false';
-		$dots     = ! empty( $sec['slider_dots'] ) ? 'true' : 'false';
-		$speed    = absint( $sec['slider_speed'] ?? 3000 );
-		return sprintf(
-			' autoplay="%s" autoplay_speed="%d" loop="%s" pause_on_hover="%s" show_dots="%s"',
-			esc_attr( $autoplay ),
-			$speed,
-			esc_attr( $loop ),
-			esc_attr( $pause ),
-			esc_attr( $dots )
-		);
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_slider_shortcode_attrs( $sec );
 	}
 
 	/**
@@ -308,20 +122,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_taxonomy_pick_shortcode_attrs( array $sec ) {
-		$out = '';
-		if ( ! empty( $sec['term_include'] ) ) {
-			$out .= sprintf( ' include="%s"', esc_attr( $sec['term_include'] ) );
-		}
-		if ( ! empty( $sec['term_exclude'] ) ) {
-			$out .= sprintf( ' exclude="%s"', esc_attr( $sec['term_exclude'] ) );
-		}
-		if ( ! empty( $sec['tax_orderby'] ) ) {
-			$out .= sprintf( ' orderby="%s"', esc_attr( sanitize_key( $sec['tax_orderby'] ) ) );
-		}
-		if ( ! empty( $sec['tax_order'] ) ) {
-			$out .= sprintf( ' order="%s"', esc_attr( strtoupper( $sec['tax_order'] ) === 'ASC' ? 'ASC' : 'DESC' ) );
-		}
-		return $out;
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_taxonomy_pick_shortcode_attrs( $sec );
 	}
 
 	/**
@@ -331,12 +132,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * @return string
 	 */
 	public static function builder_logo_ratio_shortcode_attrs( array $sec ) {
-		$ratio = ! empty( $sec['logo_ratio'] ) ? sanitize_key( $sec['logo_ratio'] ) : 'custom';
-		$out   = sprintf( ' ratio="%s"', esc_attr( $ratio ) );
-		if ( 'custom' === $ratio && ! empty( $sec['logo_custom_ratio'] ) ) {
-			$out .= sprintf( ' custom_ratio="%s"', esc_attr( $sec['logo_custom_ratio'] ) );
-		}
-		return $out;
+		return Hello_Movie_Engine_Section_Builder_Helpers::builder_logo_ratio_shortcode_attrs( $sec );
 	}
 
 	/**
@@ -621,10 +417,10 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 					$person_loop     = ! empty( $section['person_loop'] );
 
 					// Studios parameters
-					$studio_layout  = isset( $section['studio_layout'] ) ? $section['studio_layout'] : 'grid';
-					$studio_columns = isset( $section['studio_columns'] ) ? absint( $section['studio_columns'] ) : 6;
-					$studio_limit   = isset( $section['studio_limit'] ) ? absint( $section['studio_limit'] ) : 12;
-					$studio_title   = ! empty( $section['studio_title'] );
+					$studio_layout    = isset( $section['studio_layout'] ) ? $section['studio_layout'] : 'grid';
+					$studio_columns   = isset( $section['studio_columns'] ) ? absint( $section['studio_columns'] ) : 6;
+					$studio_limit     = isset( $section['studio_limit'] ) ? absint( $section['studio_limit'] ) : 12;
+					$studio_only_logo = ! empty( $section['studio_only_logo'] );
 
 					// Genres parameters
 					$genre_layout   = isset( $section['genre_layout'] ) ? $section['genre_layout'] : 'pills';
@@ -1127,8 +923,8 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 									</div>
 									<div class="hello-movieengine-builder-field hello-movieengine-builder-toggle-field" style="margin-top: 20px;">
 										<label>
-											<input type="checkbox" class="hello-movieengine-section-studio-title" value="1" <?php checked( $studio_title, 1 ); ?> />
-											<?php esc_html_e( 'Show Name Text', 'hello-movieengine' ); ?>
+											<input type="checkbox" class="hello-movieengine-section-studio-only-logo" value="1" <?php checked( $studio_only_logo, 1 ); ?> />
+											<?php esc_html_e( 'Only Brand Logos', 'hello-movieengine' ); ?>
 										</label>
 									</div>
 								</div>

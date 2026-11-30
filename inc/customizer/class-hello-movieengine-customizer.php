@@ -12,8 +12,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-/* Sanitize callbacks & helpers (no WP_Customize_Control dependency) */
+/* Sanitize callbacks & shared section-builder helpers (no WP_Customize_Control dependency) */
 require_once HELLO_MOVIEENGINE_DIR . '/inc/customizer/sanitize.php';
+require_once HELLO_MOVIEENGINE_DIR . '/inc/customizer/class-hello-movieengine-section-builder-helpers.php';
 
 /**
  * Register the main panel and delegate to section classes.
