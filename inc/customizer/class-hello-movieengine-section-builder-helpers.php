@@ -34,6 +34,9 @@ class Hello_Movie_Engine_Section_Builder_Helpers {
 		$section    = is_array( $section ) ? $section : array();
 		$ids        = trim( $section['ids'] ?? '' );
 		$query_type = $section['query_type'] ?? 'trending';
+		if ( 'all' === $query_type ) {
+			$query_type = '';
+		}
 
 		if ( '' !== $ids ) {
 			return array(
@@ -51,6 +54,12 @@ class Hello_Movie_Engine_Section_Builder_Helpers {
 		}
 
 		$tmdb_type = isset( $section['tmdb_type'] ) ? sanitize_key( $section['tmdb_type'] ) : '';
+		if ( 'all' === $tmdb_type ) {
+			return array(
+				'type'      => '',
+				'tmdb_attr' => '',
+			);
+		}
 		if ( ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
 			$tmdb_type = 'day';
 		}
@@ -68,12 +77,16 @@ class Hello_Movie_Engine_Section_Builder_Helpers {
 	 * @return array{type: string, extra: string}
 	 */
 	public static function hero_query_shortcode_parts( $section ) {
-		$section = is_array( $section ) ? $section : array();
-		$ids     = trim( $section['hero_ids'] ?? '' );
+		$section   = is_array( $section ) ? $section : array();
+		$ids       = trim( $section['hero_ids'] ?? '' );
+		$hero_type = $section['hero_type'] ?? 'trending';
+		if ( 'all' === $hero_type ) {
+			$hero_type = '';
+		}
 
 		if ( '' !== $ids ) {
 			return array(
-				'type'  => $section['hero_type'] ?? 'trending',
+				'type'  => $hero_type,
 				'extra' => '',
 			);
 		}
@@ -81,12 +94,18 @@ class Hello_Movie_Engine_Section_Builder_Helpers {
 		$source = isset( $section['hero_query_source'] ) ? (string) $section['hero_query_source'] : 'site';
 		if ( 'tmdb' !== $source ) {
 			return array(
-				'type'  => $section['hero_type'] ?? 'trending',
+				'type'  => $hero_type,
 				'extra' => '',
 			);
 		}
 
 		$tmdb_type = isset( $section['hero_tmdb_type'] ) ? sanitize_key( $section['hero_tmdb_type'] ) : '';
+		if ( 'all' === $tmdb_type ) {
+			return array(
+				'type'  => '',
+				'extra' => '',
+			);
+		}
 		if ( ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
 			$tmdb_type = 'day';
 		}

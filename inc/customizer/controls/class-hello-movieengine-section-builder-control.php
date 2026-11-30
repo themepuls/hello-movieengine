@@ -415,7 +415,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 						$hero_query_source = 'site';
 					}
 					$hero_tmdb_type = isset( $section['hero_tmdb_type'] ) ? sanitize_key( $section['hero_tmdb_type'] ) : 'day';
-					if ( ! in_array( $hero_tmdb_type, self::get_tmdb_type_options(), true ) ) {
+					if ( 'all' !== $hero_tmdb_type && ! in_array( $hero_tmdb_type, self::get_tmdb_type_options(), true ) ) {
 						$hero_tmdb_type = 'day';
 					}
 					$hero_ids       = isset( $section['hero_ids'] ) ? $section['hero_ids'] : '';
@@ -454,7 +454,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 						$query_source = 'site';
 					}
 					$tmdb_type      = isset( $section['tmdb_type'] ) ? sanitize_key( $section['tmdb_type'] ) : 'day';
-					if ( ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
+					if ( 'all' !== $tmdb_type && ! in_array( $tmdb_type, self::get_tmdb_type_options(), true ) ) {
 						$tmdb_type = 'day';
 					}
 					$post_type      = isset( $section['post_type'] ) ? $section['post_type'] : 'movie_engine_movie';
@@ -577,6 +577,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 									<div class="hello-movieengine-builder-field">
 										<label><?php esc_html_e( 'Website preset (type)', 'hello-movieengine' ); ?></label>
 										<select class="hello-movieengine-section-query">
+											<option value="all" <?php selected( $query_type, 'all' ); ?>><?php esc_html_e( 'All', 'hello-movieengine' ); ?></option>
 											<option value="trending" <?php selected( $query_type, 'trending' ); ?>><?php esc_html_e( 'Trending Now', 'hello-movieengine' ); ?></option>
 											<option value="new_releases" <?php selected( $query_type, 'new_releases' ); ?>><?php esc_html_e( 'New Releases', 'hello-movieengine' ); ?></option>
 											<option value="upcoming" <?php selected( $query_type, 'upcoming' ); ?>><?php esc_html_e( 'Upcoming Releases', 'hello-movieengine' ); ?></option>
@@ -590,6 +591,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 									<div class="hello-movieengine-builder-field">
 										<label><?php esc_html_e( 'TMDb list (tmdb_type)', 'hello-movieengine' ); ?></label>
 										<select class="hello-movieengine-section-tmdb-type">
+											<option value="all" <?php selected( $tmdb_type, 'all' ); ?>><?php esc_html_e( 'All', 'hello-movieengine' ); ?></option>
 											<option value="day" <?php selected( $tmdb_type, 'day' ); ?>><?php esc_html_e( 'Trending today', 'hello-movieengine' ); ?></option>
 											<option value="week" <?php selected( $tmdb_type, 'week' ); ?>><?php esc_html_e( 'Trending this week', 'hello-movieengine' ); ?></option>
 											<option value="now_playing" <?php selected( $tmdb_type, 'now_playing' ); ?>><?php esc_html_e( 'Now playing / On the air', 'hello-movieengine' ); ?></option>
@@ -780,6 +782,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 									<div class="hello-movieengine-builder-field">
 										<label><?php esc_html_e( 'Website preset (type)', 'hello-movieengine' ); ?></label>
 										<select class="hello-movieengine-section-hero-type">
+											<option value="all" <?php selected( $hero_type, 'all' ); ?>><?php esc_html_e( 'All', 'hello-movieengine' ); ?></option>
 											<option value="trending" <?php selected( $hero_type, 'trending' ); ?>><?php esc_html_e( 'Trending Spotlight', 'hello-movieengine' ); ?></option>
 											<option value="new_releases" <?php selected( $hero_type, 'new_releases' ); ?>><?php esc_html_e( 'Latest Releases', 'hello-movieengine' ); ?></option>
 											<option value="popular" <?php selected( $hero_type, 'popular' ); ?>><?php esc_html_e( 'Most Popular', 'hello-movieengine' ); ?></option>
@@ -793,6 +796,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 									<div class="hello-movieengine-builder-field">
 										<label><?php esc_html_e( 'TMDb list (tmdb_type)', 'hello-movieengine' ); ?></label>
 										<select class="hello-movieengine-section-hero-tmdb-type">
+											<option value="all" <?php selected( $hero_tmdb_type, 'all' ); ?>><?php esc_html_e( 'All', 'hello-movieengine' ); ?></option>
 											<option value="day" <?php selected( $hero_tmdb_type, 'day' ); ?>><?php esc_html_e( 'Trending today', 'hello-movieengine' ); ?></option>
 											<option value="week" <?php selected( $hero_tmdb_type, 'week' ); ?>><?php esc_html_e( 'Trending this week', 'hello-movieengine' ); ?></option>
 											<option value="now_playing" <?php selected( $hero_tmdb_type, 'now_playing' ); ?>><?php esc_html_e( 'Now playing / On the air', 'hello-movieengine' ); ?></option>
