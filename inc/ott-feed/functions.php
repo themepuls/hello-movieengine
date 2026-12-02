@@ -269,6 +269,29 @@ function hello_movieengine_enqueue_single_watch() {
 add_action( 'wp_enqueue_scripts', 'hello_movieengine_enqueue_single_watch' );
 
 /**
+ * Style Two archive filter bar — custom dark dropdown & mobile bottom sheet.
+ */
+function hello_movieengine_enqueue_filter_dropdown() {
+	if ( 'style-two' !== hello_movieengine_get_active_style() ) {
+		return;
+	}
+
+	$path = Hello_Movie_Engine_Style_Registry::style_path( 'js/filter-dropdown.js' );
+	if ( ! file_exists( $path ) ) {
+		return;
+	}
+
+	wp_enqueue_script(
+		'hello-movieengine-filter-dropdown',
+		Hello_Movie_Engine_Style_Registry::style_uri( 'js/filter-dropdown.js' ),
+		array(),
+		filemtime( $path ),
+		true
+	);
+}
+add_action( 'wp_enqueue_scripts', 'hello_movieengine_enqueue_filter_dropdown', 25 );
+
+/**
  * Style Two only: swap plugin watch heroes for theme wrappers that inject Back (plugin files untouched).
  *
  * @param string $template Resolved template path.

@@ -70,6 +70,36 @@ class Hello_Movie_Engine_Single_Movie_Section {
 			),
 		) ) );
 
+		// Sections Content Mode (Default vs Drag & Drop Builder)
+		$wp_customize->add_setting( 'hello_movieengine_single_movie_content_mode', array(
+			'default'           => 'default',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Button_Group_Control( $wp_customize, 'hello_movieengine_single_movie_content_mode', array(
+			'label'       => esc_html__( 'Below-Hero Sections Mode', 'hello-movieengine' ),
+			'description' => esc_html__( 'Default preserves plugin sections. Section Builder lets you drag, reorder, and add any carousel/shortcode.', 'hello-movieengine' ),
+			'section'     => $section_id,
+			'priority'    => 11,
+			'choices'     => array(
+				'default' => esc_html__( 'Default', 'hello-movieengine' ),
+				'builder' => esc_html__( 'Section Builder', 'hello-movieengine' ),
+			),
+		) ) );
+
+		$wp_customize->add_setting( 'hello_movieengine_single_movie_sections', array(
+			'default'           => wp_json_encode( Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_movie_sections() ),
+			'sanitize_callback' => 'hello_movieengine_sanitize_sections_json',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Section_Builder_Control( $wp_customize, 'hello_movieengine_single_movie_sections', array(
+			'label'           => esc_html__( 'Single Movie Section Manager', 'hello-movieengine' ),
+			'description'     => esc_html__( 'Used when Sections Mode is set to Section Builder.', 'hello-movieengine' ),
+			'section'         => $section_id,
+			'priority'        => 11,
+			'builder_context' => 'single_movie',
+		) ) );
+
 		// Hero Action Buttons
 		$wp_customize->add_setting( 'movie_engine_design_settings[show_hero_like]', array(
 			'type'              => 'option',

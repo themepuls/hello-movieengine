@@ -34,9 +34,9 @@ class Hello_Movie_Engine_Tv_Series_Section {
 		$section_id = 'hello_movieengine_tv_series_section';
 
 		$wp_customize->add_section( $section_id, array(
-			'title'           => esc_html__( 'TV Series & Episodes', 'hello-movieengine' ),
+			'title'           => esc_html__( 'Single TV Series', 'hello-movieengine' ),
 			'description'     => esc_html__( 'Manage season tabs, episode grids, and recommendation rows for web series and TV shows.', 'hello-movieengine' ),
-			'priority'        => 26,
+			'priority'        => 25,
 			'active_callback' => array( __CLASS__, 'is_active' ),
 		) );
 
@@ -52,6 +52,36 @@ class Hello_Movie_Engine_Tv_Series_Section {
 		/* --------------------------------------------------------
 		   GENERAL: Seasons & Episodes Architecture
 		   -------------------------------------------------------- */
+
+		// Sections Content Mode (Default vs Drag & Drop Builder)
+		$wp_customize->add_setting( 'hello_movieengine_tv_series_content_mode', array(
+			'default'           => 'default',
+			'sanitize_callback' => 'sanitize_text_field',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Button_Group_Control( $wp_customize, 'hello_movieengine_tv_series_content_mode', array(
+			'label'       => esc_html__( 'Below-Hero Sections Mode', 'hello-movieengine' ),
+			'description' => esc_html__( 'Default preserves plugin sections. Section Builder lets you drag, reorder, and add any carousel/shortcode.', 'hello-movieengine' ),
+			'section'     => $section_id,
+			'priority'    => 9,
+			'choices'     => array(
+				'default' => esc_html__( 'Default', 'hello-movieengine' ),
+				'builder' => esc_html__( 'Section Builder', 'hello-movieengine' ),
+			),
+		) ) );
+
+		$wp_customize->add_setting( 'hello_movieengine_tv_series_sections', array(
+			'default'           => wp_json_encode( Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_series_sections() ),
+			'sanitize_callback' => 'hello_movieengine_sanitize_sections_json',
+			'transport'         => 'refresh',
+		) );
+		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Section_Builder_Control( $wp_customize, 'hello_movieengine_tv_series_sections', array(
+			'label'           => esc_html__( 'TV Series Section Manager', 'hello-movieengine' ),
+			'description'     => esc_html__( 'Used when Sections Mode is set to Section Builder.', 'hello-movieengine' ),
+			'section'         => $section_id,
+			'priority'        => 9,
+			'builder_context' => 'single_series',
+		) ) );
 
 		// Show Seasons Section
 		$wp_customize->add_setting( 'movie_engine_design_settings[series_show_seasons]', array(
@@ -135,47 +165,6 @@ class Hello_Movie_Engine_Tv_Series_Section {
 			'label'    => esc_html__( 'Series Share Button', 'hello-movieengine' ),
 			'section'  => $section_id,
 			'priority' => 24,
-		) ) );
-
-		// Single Episode Layout
-		$wp_customize->add_setting( 'movie_engine_design_settings[episode_single_layout]', array(
-			'type'              => 'option',
-			'default'           => 'sidebar',
-			'sanitize_callback' => 'sanitize_text_field',
-			'transport'         => 'refresh',
-		) );
-		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Button_Group_Control( $wp_customize, 'movie_engine_design_settings[episode_single_layout]', array(
-			'label'    => esc_html__( 'Single Episode Page Layout', 'hello-movieengine' ),
-			'section'  => $section_id,
-			'priority' => 30,
-			'choices'  => array(
-				'sidebar'   => esc_html__( 'Player with Sidebar', 'hello-movieengine' ),
-				'fullwidth' => esc_html__( 'Fullwidth Cinema', 'hello-movieengine' ),
-			),
-		) ) );
-
-		$wp_customize->add_setting( 'movie_engine_design_settings[episode_show_views]', array(
-			'type'              => 'option',
-			'default'           => 1,
-			'sanitize_callback' => 'absint',
-			'transport'         => 'refresh',
-		) );
-		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Toggle_Control( $wp_customize, 'movie_engine_design_settings[episode_show_views]', array(
-			'label'    => esc_html__( 'Show Episode Views Count', 'hello-movieengine' ),
-			'section'  => $section_id,
-			'priority' => 32,
-		) ) );
-
-		$wp_customize->add_setting( 'movie_engine_design_settings[episode_show_comments]', array(
-			'type'              => 'option',
-			'default'           => 1,
-			'sanitize_callback' => 'absint',
-			'transport'         => 'refresh',
-		) );
-		$wp_customize->add_control( new Hello_Movie_Engine_Customize_Toggle_Control( $wp_customize, 'movie_engine_design_settings[episode_show_comments]', array(
-			'label'    => esc_html__( 'Show Episode Comments', 'hello-movieengine' ),
-			'section'  => $section_id,
-			'priority' => 34,
 		) ) );
 
 		// Series Rows

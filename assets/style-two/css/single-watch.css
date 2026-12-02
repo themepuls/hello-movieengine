@@ -39,15 +39,13 @@
 	height: 62%;
 	pointer-events: none;
 	z-index: 0;
-	background: linear-gradient(
-		to top,
-		var(--hme-watch-hero-floor) 0%,
-		var(--hme-watch-hero-floor) 12%,
-		color-mix(in srgb, var(--hme-watch-hero-floor) 98%, transparent) 22%,
-		color-mix(in srgb, var(--hme-watch-hero-floor) 88%, transparent) 38%,
-		color-mix(in srgb, var(--hme-watch-hero-floor) 55%, transparent) 52%,
-		transparent 100%
-	);
+	background: linear-gradient(to top,
+			var(--hme-watch-hero-floor) 0%,
+			var(--hme-watch-hero-floor) 12%,
+			color-mix(in srgb, var(--hme-watch-hero-floor) 98%, transparent) 22%,
+			color-mix(in srgb, var(--hme-watch-hero-floor) 88%, transparent) 38%,
+			color-mix(in srgb, var(--hme-watch-hero-floor) 55%, transparent) 52%,
+			transparent 100%);
 }
 
 .hmestyle-style-two .hme-watch-hero__back,
@@ -83,19 +81,15 @@
 	pointer-events: none;
 	z-index: 0;
 	background:
-		linear-gradient(
-			90deg,
+		linear-gradient(90deg,
 			var(--hme-watch-hero-floor) 0%,
 			color-mix(in srgb, var(--hme-watch-hero-floor) 92%, transparent) 16%,
 			color-mix(in srgb, var(--hme-watch-hero-floor) 50%, transparent) 38%,
-			transparent 68%
-		),
-		linear-gradient(
-			180deg,
+			transparent 68%),
+		linear-gradient(180deg,
 			rgba(0, 0, 0, 0.42) 0%,
 			transparent 20%,
-			transparent 55%
-		);
+			transparent 55%);
 }
 
 .hmestyle-style-two .hme-watch-hero__inner {
@@ -382,9 +376,11 @@
 		scrollbar-width: none !important;
 		-webkit-overflow-scrolling: touch !important;
 	}
+
 	.hmestyle-style-two .hme-watch-player .movie-engine-affiliate-buttons::-webkit-scrollbar {
 		display: none !important;
 	}
+
 	.hmestyle-style-two .hme-watch-player .movie-engine-affiliate-buttons .movie-engine-affiliate-btn {
 		flex: 0 0 auto !important;
 	}
@@ -394,14 +390,14 @@
 	padding: 8px 12px 12px;
 }
 
-.hmestyle-style-two .hme-single-cinema > .me-inline-below {
+.hmestyle-style-two .hme-single-cinema>.me-inline-below {
 	margin-top: var(--hme-single-section-gap, 50px);
 }
 
 @media (min-width: 768px) {
 	body.hello-movieengine-has-side-rail .hme-watch-hero__inner {
 		padding-left: var(--hm-ott-content-x, calc(80px + 56px));
-		padding-right: var(--hm-ott-row-inset, 56px);
+		padding-right: 30px;
 		max-width: min(820px, 58vw);
 	}
 
@@ -413,6 +409,25 @@
 	body.hello-movieengine-has-side-rail .hme-watch-player-stage.is-open {
 		padding-left: var(--hm-ott-row-inset, 56px);
 		padding-right: var(--hm-ott-row-inset, 56px);
+	}
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+	body.hello-movieengine-has-side-rail .hme-watch-hero__inner {
+		padding-left: 20px;
+		padding-right: 20px;
+		max-width: 95%;
+	}
+
+	body.hello-movieengine-has-side-rail .hme-watch-hero__back,
+	body.hello-movieengine-has-side-rail .movie-engine-movie-hero .hme-watch-hero__back {
+		left: 20px;
+	}
+
+	body.hello-movieengine-has-side-rail.hmestyle-style-two .movie-engine-page-template.me-template-fluid .movie-engine-container-fluid,
+	.hmestyle-style-two .movie-engine-library-content {
+		padding-left: 20px;
+		padding-right: 20px;
 	}
 }
 
@@ -428,6 +443,10 @@
 	.hmestyle-style-two .hme-watch-hero__play {
 		flex: 1 1 100%;
 		justify-content: center;
+	}
+
+	.hmestyle-style-two .hme-watch-hero__synopsis {
+		display: none;
 	}
 }
 

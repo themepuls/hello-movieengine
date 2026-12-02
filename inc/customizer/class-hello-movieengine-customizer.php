@@ -45,6 +45,7 @@ function hello_movieengine_customize_register( $wp_customize ) {
 	require_once $dir . '/sections/ott-feed/class-hello-movieengine-ott-feed-section.php';
 	require_once $dir . '/sections/class-hello-movieengine-single-movie-section.php';
 	require_once $dir . '/sections/class-hello-movieengine-tv-series-section.php';
+	require_once $dir . '/sections/class-hello-movieengine-episode-section.php';
 	require_once $dir . '/sections/class-hello-movieengine-movie-archive-section.php';
 	require_once $dir . '/sections/class-hello-movieengine-player-section.php';
 	require_once $dir . '/sections/class-hello-movieengine-header-section.php';
@@ -82,6 +83,7 @@ function hello_movieengine_customize_register( $wp_customize ) {
 	Hello_Movie_Engine_Ott_Feed_Section::register( $wp_customize );
 	Hello_Movie_Engine_Single_Movie_Section::register( $wp_customize );
 	Hello_Movie_Engine_Tv_Series_Section::register( $wp_customize );
+	Hello_Movie_Engine_Episode_Section::register( $wp_customize );
 	Hello_Movie_Engine_Movie_Archive_Section::register( $wp_customize );
 	Hello_Movie_Engine_Player_Section::register( $wp_customize );
 	Hello_Movie_Engine_Bottom_Nav_Section::register( $wp_customize );

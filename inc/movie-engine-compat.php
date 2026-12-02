@@ -377,3 +377,86 @@ function hello_movieengine_watch_hero_root_vars() {
 add_filter( 'option_movie_engine_design_settings', 'hello_movieengine_sanitize_design_settings' );
 add_filter( 'default_option_movie_engine_design_settings', 'hello_movieengine_sanitize_design_settings' );
 
+/**
+ * Render Single Movie or Single TV Series sections from the Customizer Section Builder.
+ *
+ * @param string $context 'movie' or 'series'.
+ */
+function hello_movieengine_render_single_builder( $context = 'movie' ) {
+	if ( ! class_exists( 'Hello_Movie_Engine_Section_Builder_Helpers' ) ) {
+		return;
+	}
+
+	if ( 'series' === $context ) {
+		$mod_key = 'hello_movieengine_tv_series_sections';
+	} elseif ( 'episode' === $context ) {
+		$mod_key = 'hello_movieengine_episode_sections';
+	} else {
+		$mod_key = 'hello_movieengine_single_movie_sections';
+	}
+	$raw      = get_theme_mod( $mod_key, '' );
+	$sections = json_decode( (string) $raw, true );
+
+	if ( ! is_array( $sections ) || empty( $sections ) ) {
+		if ( 'series' === $context ) {
+			$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_series_sections();
+		} elseif ( 'episode' === $context ) {
+			$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_episode_sections();
+		} else {
+			$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_movie_sections();
+		}
+	}
+
+	Hello_Movie_Engine_Section_Builder_Helpers::render_single_builder_sections( $sections, $context );
+}
+
+/**
+ * Render Single Movie builder sections.
+ */
+function hello_movieengine_render_single_movie_builder_sections() {
+	hello_movieengine_render_single_builder( 'movie' );
+}
+
+/**
+ * Render Single TV Series builder sections.
+ */
+function hello_movieengine_render_single_series_builder_sections() {
+	hello_movieengine_render_single_builder( 'series' );
+}
+
+/**
+ * Render Single Episode builder sections.
+ */
+function hello_movieengine_render_single_episode_builder_sections() {
+	hello_movieengine_render_single_builder( 'episode' );
+}
+
+/**
+ * Override plugin single movie / series / episode content hooks when Section Builder mode is active.
+ */
+function hello_movieengine_maybe_use_single_builder() {
+	if ( is_singular( 'movie_engine_movie' ) && 'builder' === get_theme_mod( 'hello_movieengine_single_movie_content_mode', 'default' ) ) {
+		remove_all_actions( 'movie_engine_single_movie_content' );
+		if ( class_exists( '\MovieEngine\Frontend\TemplateHooks' ) ) {
+			add_action( 'movie_engine_single_movie_content', array( '\MovieEngine\Frontend\TemplateHooks', 'render_ad_before_content' ), 5 );
+			add_action( 'movie_engine_single_movie_content', array( '\MovieEngine\Frontend\TemplateHooks', 'render_ad_after_content' ), 90 );
+		}
+		add_action( 'movie_engine_single_movie_content', 'hello_movieengine_render_single_movie_builder_sections', 10 );
+	}
+
+	if ( is_singular( 'movie_engine_series' ) && 'builder' === get_theme_mod( 'hello_movieengine_tv_series_content_mode', 'default' ) ) {
+		remove_all_actions( 'movie_engine_single_series_content' );
+		if ( class_exists( '\MovieEngine\Frontend\TemplateHooks' ) ) {
+			add_action( 'movie_engine_single_series_content', array( '\MovieEngine\Frontend\TemplateHooks', 'render_ad_before_content' ), 5 );
+			add_action( 'movie_engine_single_series_content', array( '\MovieEngine\Frontend\TemplateHooks', 'render_ad_after_content' ), 90 );
+		}
+		add_action( 'movie_engine_single_series_content', 'hello_movieengine_render_single_series_builder_sections', 10 );
+	}
+
+	if ( is_singular( 'movie_engine_episode' ) && 'builder' === get_theme_mod( 'hello_movieengine_episode_content_mode', 'default' ) ) {
+		remove_all_actions( 'movie_engine_single_episode_sections' );
+		add_action( 'movie_engine_single_episode_sections', 'hello_movieengine_render_single_episode_builder_sections', 10 );
+	}
+}
+add_action( 'wp', 'hello_movieengine_maybe_use_single_builder', 20 );
+

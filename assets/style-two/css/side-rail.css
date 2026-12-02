@@ -1295,4 +1295,29 @@ body.is-fullscreen .hello-movieengine-side-rail {
 		width: 100% !important;
 		max-width: 100% !important;
 	}
+
+	html.hmestyle-style-two body .movie-engine-single-movie-wrapper.me-single-episode > .me-main-content,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content {
+		display: block !important;
+		width: 100% !important;
+		padding: 15px !important;
+		padding-left: 15px !important;
+		padding-right: 15px !important;
+		box-sizing: border-box !important;
+	}
+
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content > .me-py-40 {
+		display: flex !important;
+		flex-direction: column !important;
+	}
+
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content .movie-engine-episode-info-section,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content .movie-engine-related-section,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content .movie-engine-trending-section,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content .movie-engine-reviews-section,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content #comments,
+	.movie-engine-single-movie-wrapper.me-single-episode .me-main-content .movie-engine-content-right-col {
+		padding-left: 0 !important;
+		padding-right: 0 !important;
+	}
 }

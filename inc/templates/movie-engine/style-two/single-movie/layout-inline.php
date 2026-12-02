@@ -173,31 +173,36 @@ $movie_engine_hero_title = get_the_title();
 
 	<div class="me-inline-below me-main-content">
 		<?php
-		$movie_engine_sections_order = isset( $movie_engine_design['movie_sections_order'] ) ? $movie_engine_design['movie_sections_order'] : 'related,trending,new_releases,upcoming,cast';
-		$movie_engine_sections       = array_map( 'trim', explode( ',', $movie_engine_sections_order ) );
+		if ( 'builder' === get_theme_mod( 'hello_movieengine_single_movie_content_mode', 'default' ) && function_exists( 'hello_movieengine_render_single_movie_builder_sections' ) ) {
+			hello_movieengine_render_single_movie_builder_sections();
+			do_action( 'movie_engine_ad_after_content' );
+		} else {
+			$movie_engine_sections_order = isset( $movie_engine_design['movie_sections_order'] ) ? $movie_engine_design['movie_sections_order'] : 'related,trending,new_releases,upcoming,cast';
+			$movie_engine_sections       = array_map( 'trim', explode( ',', $movie_engine_sections_order ) );
 
-		foreach ( $movie_engine_sections as $movie_engine_section ) {
-			switch ( $movie_engine_section ) {
-				case 'trending':
-					\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-trending' );
-					break;
-				case 'related':
-					\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-related' );
-					break;
-				case 'cast':
-					\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-cast' );
-					break;
-				case 'new_releases':
-					\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-new-releases' );
-					break;
-				case 'upcoming':
-					\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-upcoming' );
-					break;
+			foreach ( $movie_engine_sections as $movie_engine_section ) {
+				switch ( $movie_engine_section ) {
+					case 'trending':
+						\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-trending' );
+						break;
+					case 'related':
+						\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-related' );
+						break;
+					case 'cast':
+						\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-cast' );
+						break;
+					case 'new_releases':
+						\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-new-releases' );
+						break;
+					case 'upcoming':
+						\MovieEngine\Utils\TemplateLoader::get_template_part( 'single-movie/section-upcoming' );
+						break;
+				}
 			}
-		}
 
-		do_action( 'movie_engine_ad_after_content' );
-		\MovieEngine\Frontend\TemplateHooks::render_reviews_section();
+			do_action( 'movie_engine_ad_after_content' );
+			\MovieEngine\Frontend\TemplateHooks::render_reviews_section();
+		}
 		?>
 	</div>
 </div>

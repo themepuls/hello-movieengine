@@ -687,13 +687,74 @@
 				}
 			}
 		} );
+
+		applySingleBuilderModeVisibility( $section, activeTab );
+	}
+
+	function applySingleBuilderModeVisibility( $section, activeTab ) {
+		if ( ! $section || ! $section.length || activeTab === 'design' ) {
+			return;
+		}
+		var secId = $section.attr( 'id' ) || '';
+		var modeSettingId = '';
+		var builderCtrlId = '';
+		var defaultOnlyRegex = null;
+
+		if ( secId.indexOf( 'hello_movieengine_single_movie_section' ) !== -1 ) {
+			modeSettingId    = 'hello_movieengine_single_movie_content_mode';
+			builderCtrlId    = 'customize-control-hello_movieengine_single_movie_sections';
+			defaultOnlyRegex = /^customize-control-movie_engine_design_settings-(movie_show_comments|movie_show_cast|movie_cast_title|movie_cast_count|movie_show_trending|movie_trending_title|movie_trending_count|movie_show_new_releases|movie_new_releases_title|movie_new_releases_count|movie_show_upcoming|movie_upcoming_title|movie_upcoming_count|movie_show_related|movie_related_title|movie_related_count|movie_related_logic)$/;
+		} else if ( secId.indexOf( 'hello_movieengine_tv_series_section' ) !== -1 ) {
+			modeSettingId    = 'hello_movieengine_tv_series_content_mode';
+			builderCtrlId    = 'customize-control-hello_movieengine_tv_series_sections';
+			defaultOnlyRegex = /^customize-control-movie_engine_design_settings-(series_show_cast|series_cast_title|series_cast_count|series_show_trending|series_trending_title|series_trending_count|series_show_new_releases|series_new_releases_title|series_new_releases_count|series_show_upcoming|series_upcoming_title|series_upcoming_count|series_show_related|series_related_title|series_related_count|series_related_logic)$/;
+		} else if ( secId.indexOf( 'hello_movieengine_episode_section' ) !== -1 ) {
+			modeSettingId    = 'hello_movieengine_episode_content_mode';
+			builderCtrlId    = 'customize-control-hello_movieengine_episode_sections';
+			defaultOnlyRegex = /^customize-control-movie_engine_design_settings-(episode_show_comments)$/;
+		} else {
+			return;
+		}
+
+		var mode = 'default';
+		if ( typeof wp !== 'undefined' && wp.customize && wp.customize( modeSettingId ) ) {
+			mode = wp.customize( modeSettingId ).get() || 'default';
+		} else {
+			var $checked = $section.find( '#customize-control-' + modeSettingId + ' input:checked' );
+			if ( $checked.length ) {
+				mode = $checked.val() || 'default';
+			}
+		}
+
+		var isBuilder = ( mode === 'builder' );
+		$section.find( '#' + builderCtrlId ).css( 'display', isBuilder ? '' : 'none' );
+
+		$section.find( 'li.customize-control' ).each( function () {
+			var id = $( this ).attr( 'id' ) || '';
+			if ( defaultOnlyRegex.test( id ) ) {
+				$( this ).css( 'display', isBuilder ? 'none' : '' );
+			}
+		} );
+	}
+
+	if ( typeof wp !== 'undefined' && wp.customize ) {
+		[ 'hello_movieengine_single_movie_content_mode', 'hello_movieengine_tv_series_content_mode', 'hello_movieengine_episode_content_mode' ].forEach( function ( settingId ) {
+			wp.customize( settingId, function ( setting ) {
+				setting.bind( function () {
+					var ctrl = wp.customize.control( settingId );
+					if ( ctrl && ctrl.container ) {
+						applySectionTabs( ctrl.container.closest( '.customize-pane-child, .control-section' ) );
+					}
+				} );
+			} );
+		} );
 	}
 
 	$( document ).on( 'click', '.hello-movieengine-section-tab-btn', function ( e ) {
 		e.preventDefault();
 		var $btn     = $( this );
 		var $nav     = $btn.closest( '.hello-movieengine-section-tabs-nav' );
-		var $section = $btn.closest( '.control-section' );
+		var $section = $btn.closest( '.customize-pane-child, .control-section' );
 
 		$nav.find( '.hello-movieengine-section-tab-btn' ).removeClass( 'is-active' ).attr( 'aria-selected', 'false' );
 		$btn.addClass( 'is-active' ).attr( 'aria-selected', 'true' );
@@ -703,18 +764,22 @@
 
 	// Initialize tabs when a section opens
 	$( document ).on( 'click', '.accordion-section-title', function () {
-		var $section = $( this ).closest( '.control-section' );
+		var $li    = $( this ).closest( '.control-section' );
+		var liId   = $li.attr( 'id' ) || '';
+		var secKey = liId.replace( /^accordion-section-/, '' );
 		setTimeout( function () {
-			applySectionTabs( $section );
+			var $pane = secKey ? $( '#sub-accordion-section-' + secKey ) : $();
+			applySectionTabs( $pane.length ? $pane : $li );
 		}, 60 );
 	} );
 
 	if ( typeof wp !== 'undefined' && wp.customize && wp.customize.section ) {
 		wp.customize.section.each( function ( section ) {
 			section.expanded.bind( function ( isExpanded ) {
-				if ( isExpanded && section.container ) {
+				if ( isExpanded ) {
+					var $pane = section.contentContainer && section.contentContainer.length ? section.contentContainer : section.container;
 					setTimeout( function () {
-						applySectionTabs( section.container );
+						applySectionTabs( $pane );
 					}, 60 );
 				}
 			} );
@@ -750,7 +815,12 @@
 			studios: '.hello-movieengine-fields-studios',
 			genres: '.hello-movieengine-fields-genres',
 			history: '.hello-movieengine-fields-history',
-			years: '.hello-movieengine-fields-years'
+			years: '.hello-movieengine-fields-years',
+			single_cast: '.hello-movieengine-fields-single-native',
+			single_related: '.hello-movieengine-fields-single-native',
+			single_trending: '.hello-movieengine-fields-single-native',
+			single_new_releases: '.hello-movieengine-fields-single-native',
+			single_upcoming: '.hello-movieengine-fields-single-native'
 		};
 		var sel = scopes[ type ] || '';
 		if ( sel ) {
@@ -786,9 +856,11 @@
 			var type = $row.find( '.hello-movieengine-section-type' ).val() || 'library';
 			var isEnabled = $row.find( '.hello-movieengine-builder-eye' ).data( 'enabled' ) == 1;
 
-			var sectionCount  = parseInt( $row.find( '.hello-movieengine-section-count' ).val(), 10 ) || 12;
-			var sectionCols   = parseInt( $row.find( '.hello-movieengine-section-columns' ).val(), 10 ) || 6;
-			var sectionSlider = $row.find( '.hello-movieengine-section-slider' ).is( ':checked' ) ? 1 : 0;
+			var $fieldScope = builderFieldsScope( $row, type );
+
+			var sectionCount  = parseInt( $fieldScope.find( '.hello-movieengine-section-count' ).val(), 10 ) || 12;
+			var sectionCols   = parseInt( $fieldScope.find( '.hello-movieengine-section-columns' ).val(), 10 ) || 6;
+			var sectionSlider = $fieldScope.find( '.hello-movieengine-section-slider' ).is( ':checked' ) ? 1 : 0;
 			if ( type === 'person_list' ) {
 				var personCountVal = parseInt( $row.find( '.hello-movieengine-section-person-count' ).val(), 10 );
 				var personColsVal  = parseInt( $row.find( '.hello-movieengine-section-person-columns' ).val(), 10 );
@@ -796,8 +868,6 @@
 				sectionCols   = ! isNaN( personColsVal ) ? personColsVal : 6;
 				sectionSlider = $row.find( '.hello-movieengine-section-person-slider' ).is( ':checked' ) ? 1 : 0;
 			}
-
-			var $fieldScope = builderFieldsScope( $row, type );
 
 			if ( type === 'history' ) {
 				var histCountVal = parseInt( $fieldScope.find( '.hello-movieengine-section-history-count' ).val(), 10 );
@@ -892,6 +962,13 @@
 				year_layout: $row.find( '.hello-movieengine-section-year-layout' ).val() || 'pills',
 				year_limit: parseInt( $row.find( '.hello-movieengine-section-year-limit' ).val(), 10 ) || 10,
 				year_columns: parseInt( $row.find( '.hello-movieengine-section-year-columns' ).val(), 10 ) || 6,
+				episodes_layout: $row.find( '.hello-movieengine-section-episodes-layout' ).val() || 'list',
+				episodes_order: $row.find( '.hello-movieengine-section-episodes-order' ).val() || 'asc',
+				episodes_count: parseInt( $row.find( '.hello-movieengine-section-episodes-count' ).val(), 10 ) || 20,
+				episodes_columns: parseInt( $row.find( '.hello-movieengine-section-episodes-columns' ).val(), 10 ) || 4,
+				episodes_columns_laptop: parseInt( $row.find( '.hello-movieengine-section-episodes-columns-laptop' ).val(), 10 ) || 4,
+				episodes_columns_tablet: parseInt( $row.find( '.hello-movieengine-section-episodes-columns-tablet' ).val(), 10 ) || 3,
+				episodes_columns_mobile: parseInt( $row.find( '.hello-movieengine-section-episodes-columns-mobile' ).val(), 10 ) || 1,
 				shortcode: $row.find( '.hello-movieengine-section-shortcode' ).val() || ''
 			};
 			data.push( sec );
@@ -975,6 +1052,12 @@
 		$row.find( '.hello-movieengine-fields-years' ).toggle( type === 'years' );
 		$row.find( '.hello-movieengine-fields-shortcode' ).toggle( type === 'shortcode' );
 		$row.find( '.hello-movieengine-fields-page-content' ).toggle( type === 'page_content' );
+		$row.find( '.hello-movieengine-fields-single-native' ).toggle( type.indexOf( 'single_' ) === 0 );
+		var hasSingleLayout = [ 'single_cast', 'single_related', 'single_trending', 'single_new_releases', 'single_upcoming' ].indexOf( type ) !== -1;
+		var isSingleEpisodes = ( type === 'single_episodes' );
+		$row.find( '.hello-movieengine-single-episodes-fields' ).toggle( isSingleEpisodes );
+		$row.find( '.hello-movieengine-single-native-layout-fields' ).toggle( hasSingleLayout );
+		$row.find( '.hello-movieengine-single-native-note' ).toggle( type.indexOf( 'single_' ) === 0 && ! hasSingleLayout && ! isSingleEpisodes );
 
 		updateRowQuerySourceUI( $row );
 		syncSectionBuilder( $row.closest( '.hello-movieengine-section-builder-control' ) );
@@ -1082,10 +1165,32 @@
 	// Add Section Row
 	$( document ).on( 'click', '.hello-movieengine-builder-add-btn', function ( e ) {
 		e.preventDefault();
-		var $wrap      = $( this ).closest( '.hello-movieengine-section-builder-control' );
-		var $container = $wrap.find( '.hello-movieengine-section-builder-items' );
-		var taxOptions = $wrap.data( 'tax-options' ) || {};
-		var id         = 'sec_' + Date.now();
+		var $wrap        = $( this ).closest( '.hello-movieengine-section-builder-control' );
+		var $container   = $wrap.find( '.hello-movieengine-section-builder-items' );
+		var taxOptions   = $wrap.data( 'tax-options' ) || {};
+		var sectionTypes = $wrap.data( 'section-types' ) || {};
+		var id           = 'sec_' + Date.now();
+
+		var typeOptionsHtml = '';
+		if ( sectionTypes && typeof sectionTypes === 'object' && Object.keys( sectionTypes ).length ) {
+			Object.keys( sectionTypes ).forEach( function ( key ) {
+				var label = String( sectionTypes[ key ] || key ).replace( /&/g, '&amp;' ).replace( /</g, '&lt;' );
+				var sel   = ( key === 'library' ) ? ' selected' : '';
+				typeOptionsHtml += '<option value="' + String( key ).replace( /"/g, '&quot;' ) + '"' + sel + '>' + label + '</option>';
+			} );
+		} else {
+			typeOptionsHtml =
+				'<option value="library" selected>Movie / Series Carousel (Slider)</option>' +
+				'<option value="hero">Hero Billboard / Banner</option>' +
+				'<option value="top10">Top 10 (Rank Numbers)</option>' +
+				'<option value="person_list">Cast & Stars (Celebrities)</option>' +
+				'<option value="studios">Studio / Brand Chips</option>' +
+				'<option value="genres">Genre Category Bar</option>' +
+				'<option value="history">Continue Watching (User History)</option>' +
+				'<option value="years">Release Years Filter</option>' +
+				'<option value="page_content">Page Content (From Editor)</option>' +
+				'<option value="shortcode">Custom Shortcode</option>';
+		}
 
 		var tpl = '<div class="hello-movieengine-builder-row is-enabled" data-id="' + id + '">' +
 			'<div class="hello-movieengine-builder-header">' +
@@ -1098,18 +1203,7 @@
 				'</div>' +
 			'</div>' +
 			'<div class="hello-movieengine-builder-body" style="display: block;">' +
-				'<div class="hello-movieengine-builder-field"><label>Section Type</label><select class="hello-movieengine-section-type">' +
-					'<option value="library" selected>Movie / Series Carousel (Slider)</option>' +
-					'<option value="hero">Hero Billboard / Banner</option>' +
-					'<option value="top10">Top 10 (Rank Numbers)</option>' +
-					'<option value="person_list">Cast & Stars (Celebrities)</option>' +
-					'<option value="studios">Studio / Brand Chips</option>' +
-					'<option value="genres">Genre Category Bar</option>' +
-					'<option value="history">Continue Watching (User History)</option>' +
-					'<option value="years">Release Years Filter</option>' +
-					'<option value="page_content">Page Content (From Editor)</option>' +
-					'<option value="shortcode">Custom Shortcode</option>' +
-				'</select></div>' +
+				'<div class="hello-movieengine-builder-field"><label>Section Type</label><select class="hello-movieengine-section-type">' + typeOptionsHtml + '</select></div>' +
 				'<div class="hello-movieengine-builder-field"><label>Section Title / Heading</label><input type="text" class="hello-movieengine-section-title" value="New Section Row" placeholder="e.g. Popular Movies" /></div>' +
 
 				'<!-- 1. Library & Top10 -->' +
@@ -1303,6 +1397,39 @@
 				'<!-- 10. Page Content -->' +
 				'<div class="hello-movieengine-fields-page-content" style="display: none;">' +
 					'<p class="description" style="margin: 4px 0 8px; font-size: 11.5px; color: #64748b;">This block will render any text, Gutenberg blocks, or Elementor content written inside your homepage editor.</p>' +
+				'</div>' +
+				'<!-- 11. Single Movie / Series Native -->' +
+				'<div class="hello-movieengine-fields-single-native" style="display: none;">' +
+					'<div class="hello-movieengine-single-episodes-fields" style="display: none;">' +
+						'<div class="hello-movieengine-builder-group-title"><span class="dashicons dashicons-playlist-video"></span>Episodes &amp; Seasons Layout</div>' +
+						'<div class="hello-movieengine-builder-row-grid">' +
+							'<div class="hello-movieengine-builder-field"><label>Layout Style</label><select class="hello-movieengine-section-episodes-layout"><option value="list" selected>List View</option><option value="grid">Grid View</option></select></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Episodes Order</label><select class="hello-movieengine-section-episodes-order"><option value="asc" selected>Ascending (Ep 1, 2, 3...)</option><option value="desc">Descending (Latest First)</option></select></div>' +
+						'</div>' +
+						'<div class="hello-movieengine-builder-row-grid">' +
+							'<div class="hello-movieengine-builder-field"><label>Episodes Per Page</label><input type="number" class="hello-movieengine-section-episodes-count" value="20" min="1" max="100" step="1" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Desktop)</label><input type="number" class="hello-movieengine-section-episodes-columns" value="4" min="1" max="8" step="1" /></div>' +
+						'</div>' +
+						'<div class="hello-movieengine-builder-row-grid hello-movieengine-builder-row-grid-3">' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Laptop)</label><input type="number" class="hello-movieengine-section-episodes-columns-laptop" value="4" min="1" max="8" step="1" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Tablet)</label><input type="number" class="hello-movieengine-section-episodes-columns-tablet" value="3" min="1" max="6" step="1" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Mobile)</label><input type="number" class="hello-movieengine-section-episodes-columns-mobile" value="1" min="1" max="4" step="1" /></div>' +
+						'</div>' +
+					'</div>' +
+					'<div class="hello-movieengine-single-native-layout-fields">' +
+						'<div class="hello-movieengine-builder-group-title"><span class="dashicons dashicons-layout"></span>Layout &amp; Display</div>' +
+						'<div class="hello-movieengine-builder-row-grid">' +
+							'<div class="hello-movieengine-builder-field"><label>Items Count</label><input type="number" class="hello-movieengine-section-count" value="12" min="1" max="40" step="1" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Desktop)</label><input type="number" class="hello-movieengine-section-columns" value="6" min="1" max="10" step="1" /></div>' +
+						'</div>' +
+						'<div class="hello-movieengine-builder-row-grid hello-movieengine-builder-row-grid-3">' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Laptop)</label><input type="number" class="hello-movieengine-section-columns-laptop" value="0" min="0" max="10" step="1" placeholder="0 = auto" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Tablet)</label><input type="number" class="hello-movieengine-section-columns-tablet" value="0" min="0" max="8" step="1" placeholder="0 = auto" /></div>' +
+							'<div class="hello-movieengine-builder-field"><label>Columns (Mobile)</label><input type="number" class="hello-movieengine-section-columns-mobile" value="0" min="0" max="6" step="1" placeholder="0 = auto" /></div>' +
+						'</div>' +
+						'<div class="hello-movieengine-builder-field hello-movieengine-builder-toggle-field"><label><input type="checkbox" class="hello-movieengine-section-slider" value="1" checked /> Slider Carousel</label></div>' +
+					'</div>' +
+					'<p class="description hello-movieengine-single-native-note" style="display: none; margin: 4px 0 8px; font-size: 11.5px; color: #64748b;">Renders this native Single Movie / TV Series section.</p>' +
 				'</div>' +
 			'</div>' +
 		'</div>';

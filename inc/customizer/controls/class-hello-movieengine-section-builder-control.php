@@ -23,11 +23,60 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	public $type = 'hello-movieengine-section-builder';
 
 	/**
-	 * Available section types.
+	 * Builder context: 'front_page', 'single_movie', or 'single_series'.
 	 *
+	 * @var string
+	 */
+	public $builder_context = 'front_page';
+
+	/**
+	 * Available section types for a given builder context.
+	 *
+	 * @param string $context Builder context.
 	 * @return array
 	 */
-	public static function get_section_types() {
+	public static function get_section_types( $context = 'front_page' ) {
+		if ( 'single_movie' === $context ) {
+			return array(
+				'single_related'      => esc_html__( 'Related Movies (Native)', 'hello-movieengine' ),
+				'single_cast'         => esc_html__( 'Top Cast (Native)', 'hello-movieengine' ),
+				'single_trending'     => esc_html__( 'Trending Movies (Native)', 'hello-movieengine' ),
+				'single_new_releases' => esc_html__( 'New Releases (Native)', 'hello-movieengine' ),
+				'single_upcoming'     => esc_html__( 'Upcoming Movies (Native)', 'hello-movieengine' ),
+				'single_reviews'      => esc_html__( 'Reviews & Comments (Native)', 'hello-movieengine' ),
+				'hero'                => esc_html__( 'Hero Billboard / Banner', 'hello-movieengine' ),
+				'library'             => esc_html__( 'Movie / Series Carousel (Slider)', 'hello-movieengine' ),
+				'top10'               => esc_html__( 'Top 10 (Rank Numbers)', 'hello-movieengine' ),
+				'person_list'         => esc_html__( 'Cast & Stars (Celebrities)', 'hello-movieengine' ),
+				'studios'             => esc_html__( 'Studio / Brand Chips', 'hello-movieengine' ),
+				'genres'              => esc_html__( 'Genre Category Bar', 'hello-movieengine' ),
+				'history'             => esc_html__( 'Continue Watching (User History)', 'hello-movieengine' ),
+				'years'               => esc_html__( 'Release Years Filter', 'hello-movieengine' ),
+				'shortcode'           => esc_html__( 'Custom Shortcode', 'hello-movieengine' ),
+			);
+		}
+
+		if ( 'single_series' === $context || 'single_episode' === $context ) {
+			return array(
+				'single_episodes'     => esc_html__( 'Episodes & Seasons (Native)', 'hello-movieengine' ),
+				'single_cast'         => esc_html__( 'Top Cast (Native)', 'hello-movieengine' ),
+				'single_related'      => esc_html__( 'Related TV Series (Native)', 'hello-movieengine' ),
+				'single_trending'     => esc_html__( 'Trending TV Series (Native)', 'hello-movieengine' ),
+				'single_new_releases' => esc_html__( 'New Releases (Native)', 'hello-movieengine' ),
+				'single_upcoming'     => esc_html__( 'Upcoming Series (Native)', 'hello-movieengine' ),
+				'single_reviews'      => esc_html__( 'Reviews & Comments (Native)', 'hello-movieengine' ),
+				'hero'                => esc_html__( 'Hero Billboard / Banner', 'hello-movieengine' ),
+				'library'             => esc_html__( 'Movie / Series Carousel (Slider)', 'hello-movieengine' ),
+				'top10'               => esc_html__( 'Top 10 (Rank Numbers)', 'hello-movieengine' ),
+				'person_list'         => esc_html__( 'Cast & Stars (Celebrities)', 'hello-movieengine' ),
+				'studios'             => esc_html__( 'Studio / Brand Chips', 'hello-movieengine' ),
+				'genres'              => esc_html__( 'Genre Category Bar', 'hello-movieengine' ),
+				'history'             => esc_html__( 'Continue Watching (User History)', 'hello-movieengine' ),
+				'years'               => esc_html__( 'Release Years Filter', 'hello-movieengine' ),
+				'shortcode'           => esc_html__( 'Custom Shortcode', 'hello-movieengine' ),
+			);
+		}
+
 		return array(
 			'hero'         => esc_html__( 'Hero Billboard / Banner', 'hello-movieengine' ),
 			'library'      => esc_html__( 'Movie / Series Carousel (Slider)', 'hello-movieengine' ),
@@ -368,11 +417,20 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 	 * Render control content.
 	 */
 	public function render_content() {
+		$context  = in_array( $this->builder_context, array( 'front_page', 'single_movie', 'single_series', 'single_episode' ), true ) ? $this->builder_context : 'front_page';
 		$value    = $this->value();
 		$sections = json_decode( (string) $value, true );
 
 		if ( ! is_array( $sections ) || empty( $sections ) ) {
-			$sections = self::get_default_sections();
+			if ( 'single_movie' === $context ) {
+				$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_movie_sections();
+			} elseif ( 'single_series' === $context ) {
+				$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_series_sections();
+			} elseif ( 'single_episode' === $context ) {
+				$sections = Hello_Movie_Engine_Section_Builder_Helpers::get_default_single_episode_sections();
+			} else {
+				$sections = self::get_default_sections();
+			}
 		}
 
 		$sections = array_values(
@@ -384,7 +442,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 			)
 		);
 
-		$types       = self::get_section_types();
+		$types       = self::get_section_types( $context );
 		$tax_options = array(
 			'genre'    => self::get_taxonomy_dropdown_options( 'movie_engine_genre', 'ASC' ),
 			'year'     => self::get_taxonomy_dropdown_options( 'movie_engine_year', 'DESC' ),
@@ -392,7 +450,7 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 			'country'  => self::get_taxonomy_dropdown_options( 'movie_engine_country', 'ASC' ),
 		);
 		?>
-		<div class="hello-movieengine-section-builder-control" data-tax-options="<?php echo esc_attr( wp_json_encode( $tax_options ) ); ?>">
+		<div class="hello-movieengine-section-builder-control" data-builder-context="<?php echo esc_attr( $context ); ?>" data-section-types="<?php echo esc_attr( wp_json_encode( $types ) ); ?>" data-tax-options="<?php echo esc_attr( wp_json_encode( $tax_options ) ); ?>">
 			<?php if ( $this->label ) : ?>
 				<span class="customize-control-title"><?php echo esc_html( $this->label ); ?></span>
 			<?php endif; ?>
@@ -1143,6 +1201,105 @@ class Hello_Movie_Engine_Customize_Section_Builder_Control extends WP_Customize_
 							<div class="hello-movieengine-fields-page-content" style="<?php echo ( 'page_content' === $type ) ? '' : 'display: none;'; ?>">
 								<p class="description" style="margin: 4px 0 8px; font-size: 11.5px; color: #64748b;">
 									<?php esc_html_e( 'This block will render any text, Gutenberg blocks, or Elementor content written inside your homepage editor.', 'hello-movieengine' ); ?>
+								</p>
+							</div>
+
+							<!-- ==============================
+							     11. Single Movie / Series Native Section Controls
+							     ============================== -->
+							<?php
+							$single_native_has_layout = in_array( $type, array( 'single_cast', 'single_related', 'single_trending', 'single_new_releases', 'single_upcoming' ), true );
+							$is_single_episodes       = ( 'single_episodes' === $type );
+							$sn_laptop                = isset( $section['columns_laptop'] ) ? absint( $section['columns_laptop'] ) : 0;
+							$sn_tablet                = isset( $section['columns_tablet'] ) ? absint( $section['columns_tablet'] ) : 0;
+							$sn_mobile                = isset( $section['columns_mobile'] ) ? absint( $section['columns_mobile'] ) : 0;
+							$ep_layout                = isset( $section['episodes_layout'] ) && in_array( $section['episodes_layout'], array( 'list', 'grid' ), true ) ? $section['episodes_layout'] : 'list';
+							$ep_order                 = isset( $section['episodes_order'] ) && in_array( $section['episodes_order'], array( 'asc', 'desc' ), true ) ? $section['episodes_order'] : 'asc';
+							$ep_count                 = isset( $section['episodes_count'] ) ? absint( $section['episodes_count'] ) : 20;
+							$ep_cols                  = isset( $section['episodes_columns'] ) ? absint( $section['episodes_columns'] ) : 4;
+							$ep_cols_laptop           = isset( $section['episodes_columns_laptop'] ) ? absint( $section['episodes_columns_laptop'] ) : 4;
+							$ep_cols_tablet           = isset( $section['episodes_columns_tablet'] ) ? absint( $section['episodes_columns_tablet'] ) : 3;
+							$ep_cols_mobile           = isset( $section['episodes_columns_mobile'] ) ? absint( $section['episodes_columns_mobile'] ) : 1;
+							?>
+							<div class="hello-movieengine-fields-single-native" style="<?php echo ( 0 === strpos( $type, 'single_' ) ) ? '' : 'display: none;'; ?>">
+								<div class="hello-movieengine-single-episodes-fields" style="<?php echo $is_single_episodes ? '' : 'display: none;'; ?>">
+									<div class="hello-movieengine-builder-group-title"><span class="dashicons dashicons-playlist-video"></span><?php esc_html_e( 'Episodes & Seasons Layout', 'hello-movieengine' ); ?></div>
+									<div class="hello-movieengine-builder-row-grid">
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Layout Style', 'hello-movieengine' ); ?></label>
+											<select class="hello-movieengine-section-episodes-layout">
+												<option value="list" <?php selected( $ep_layout, 'list' ); ?>><?php esc_html_e( 'List View', 'hello-movieengine' ); ?></option>
+												<option value="grid" <?php selected( $ep_layout, 'grid' ); ?>><?php esc_html_e( 'Grid View', 'hello-movieengine' ); ?></option>
+											</select>
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Episodes Order', 'hello-movieengine' ); ?></label>
+											<select class="hello-movieengine-section-episodes-order">
+												<option value="asc" <?php selected( $ep_order, 'asc' ); ?>><?php esc_html_e( 'Ascending (Ep 1, 2, 3...)', 'hello-movieengine' ); ?></option>
+												<option value="desc" <?php selected( $ep_order, 'desc' ); ?>><?php esc_html_e( 'Descending (Latest First)', 'hello-movieengine' ); ?></option>
+											</select>
+										</div>
+									</div>
+									<div class="hello-movieengine-builder-row-grid">
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Episodes Per Page', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-episodes-count" value="<?php echo esc_attr( $ep_count ); ?>" min="1" max="100" step="1" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Desktop)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-episodes-columns" value="<?php echo esc_attr( $ep_cols ); ?>" min="1" max="8" step="1" />
+										</div>
+									</div>
+									<div class="hello-movieengine-builder-row-grid hello-movieengine-builder-row-grid-3">
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Laptop)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-episodes-columns-laptop" value="<?php echo esc_attr( $ep_cols_laptop ); ?>" min="1" max="8" step="1" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Tablet)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-episodes-columns-tablet" value="<?php echo esc_attr( $ep_cols_tablet ); ?>" min="1" max="6" step="1" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Mobile)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-episodes-columns-mobile" value="<?php echo esc_attr( $ep_cols_mobile ); ?>" min="1" max="4" step="1" />
+										</div>
+									</div>
+								</div>
+								<div class="hello-movieengine-single-native-layout-fields" style="<?php echo $single_native_has_layout ? '' : 'display: none;'; ?>">
+									<div class="hello-movieengine-builder-group-title"><span class="dashicons dashicons-layout"></span><?php esc_html_e( 'Layout & Display', 'hello-movieengine' ); ?></div>
+									<div class="hello-movieengine-builder-row-grid">
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Items Count', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-count" value="<?php echo esc_attr( $count ); ?>" min="1" max="40" step="1" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Desktop)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-columns" value="<?php echo esc_attr( $columns ); ?>" min="1" max="10" step="1" />
+										</div>
+									</div>
+									<div class="hello-movieengine-builder-row-grid hello-movieengine-builder-row-grid-3">
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Laptop)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-columns-laptop" value="<?php echo esc_attr( $sn_laptop ); ?>" min="0" max="10" step="1" placeholder="0 = auto" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Tablet)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-columns-tablet" value="<?php echo esc_attr( $sn_tablet ); ?>" min="0" max="8" step="1" placeholder="0 = auto" />
+										</div>
+										<div class="hello-movieengine-builder-field">
+											<label><?php esc_html_e( 'Columns (Mobile)', 'hello-movieengine' ); ?></label>
+											<input type="number" class="hello-movieengine-section-columns-mobile" value="<?php echo esc_attr( $sn_mobile ); ?>" min="0" max="6" step="1" placeholder="0 = auto" />
+										</div>
+									</div>
+									<div class="hello-movieengine-builder-field hello-movieengine-builder-toggle-field">
+										<label>
+											<input type="checkbox" class="hello-movieengine-section-slider" value="1" <?php checked( $slider, 1 ); ?> />
+											<?php esc_html_e( 'Slider Carousel', 'hello-movieengine' ); ?>
+										</label>
+									</div>
+								</div>
+								<p class="description hello-movieengine-single-native-note" style="<?php echo ( $single_native_has_layout || $is_single_episodes ) ? 'display: none;' : ''; ?>margin: 4px 0 8px; font-size: 11.5px; color: #64748b;">
+									<?php esc_html_e( 'Renders this native Single Movie / TV Series section.', 'hello-movieengine' ); ?>
 								</p>
 							</div>
 						</div>

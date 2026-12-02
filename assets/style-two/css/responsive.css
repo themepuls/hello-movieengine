@@ -25,9 +25,17 @@
 		--hello-movieengine-gap: 24px;
 	}
 
-	h1 { font-size: 2.5rem; }
-	h2 { font-size: 2rem; }
-	h3 { font-size: 1.5rem; }
+	h1 {
+		font-size: 2.5rem;
+	}
+
+	h2 {
+		font-size: 2rem;
+	}
+
+	h3 {
+		font-size: 1.5rem;
+	}
 
 	.hello-movieengine-single-content .entry-title {
 		font-size: 2.5rem;
@@ -47,7 +55,7 @@
 	}
 
 	.hello-movieengine-post-grid {
-		grid-template-columns: repeat( var(--hello-movieengine-blog-columns), 1fr );
+		grid-template-columns: repeat(var(--hello-movieengine-blog-columns), 1fr);
 	}
 
 	.hello-movieengine-content-area .hello-movieengine-sidebar {
