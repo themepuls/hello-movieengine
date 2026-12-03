@@ -67,6 +67,7 @@ Desktop shows a multi-column panel. Mobile keeps the accordion submenu.
 * Fix: Updated Style Two single movie and TV series watchlist icon labels to appear only on hover.
 * Fix: Fixed person and cast slider and responsive column controls across both Style One and Style Two, and removed extra vertical spacing on hero sliders.
 * Fix: Improved Style Two dashboard header layout responsiveness on mobile and tablet screens.
+* Fix: Added separate Single TV Series and Single Episode Customizer builders, mobile/tablet 15px section padding, and custom dark filter dropdown with mobile bottom sheet.
 
 = 1.1.0 =
 * New: Customizer → Header → Header Max Width (px) for boxed headers (0 uses Layout → Container Width).
